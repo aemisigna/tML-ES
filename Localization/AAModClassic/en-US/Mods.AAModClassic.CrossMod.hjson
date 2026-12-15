@@ -248,6 +248,11 @@ MusicDisplay: {
 
 	AkumaAwakened: {
 		Author: by Tyeski
+		DisplayName: Day Breaks
+	}
+
+	AkumaAwakenedLegacy: {
+		Author: by Tyeski
 		DisplayName: Dawn of the Dragon
 	}
 
@@ -495,6 +500,16 @@ MusicDisplay: {
 		Author: by MaestroVGM
 		DisplayName: Infinitum
 	}
+
+	Superancients_Pinch: {
+		Author: by SpectralAves
+		DisplayName: Bygone Battles
+	}
+
+	RajahEpilogue: {
+		Author: by Seeksery
+		DisplayName: Passing the Baton
+	}
 }
 
 CalamityMod: {
@@ -553,7 +568,7 @@ CalamityMod: {
 				'''
 				What? Are you truly concerned about the capabilties of this world's fungi? What a peculiar notion. Whilst it can be observed that they are capable of exerting influence over simple-minded organics, there is little reason to believe they are capable of amounting to anything more.
 
-				The most substantial hostiles they've managed to produce are larger creatures inhabited by their spores, and those two mushroom... creatures? You refer to them as the "Mushroom Monarch" and "Feudal Fungus". 
+				The most substantial hostiles they've managed to produce are larger creatures inhabited by their spores, and those two mushroom... creatures? You refer to them as the "Mushroom Monarch" and "Feudal Fungus".
 
 				I'll admit, I have given the mushrooms of this world very little attention in my research due to their pitiful results in the wild.
 

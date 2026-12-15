@@ -918,7 +918,7 @@ Lore: {
 			Lore:
 				'''
 				Even the simple beings have their kings.
-				For reasons I do not claim to know, the mushrooms of Terraria seek to expand their reach endlessly. 
+				For reasons I do not claim to know, the mushrooms of Terraria seek to expand their reach endlessly.
 				With leaders as weak as this, it is of no surprise that they have not managed that, even with the advantages my crusade might have provided.
 				'''
 		}
@@ -1280,4 +1280,36 @@ PortaProbe: {
 SchematicWand: {
 	DisplayName: Schematic Wand
 	Tooltip: ""
+}
+
+CrossMod: {
+	BogwoodCrossedTrellis: {
+		DisplayName: Crossed Bogwood Trellis
+		Tooltip: Apply Grass Seeds to grow vines
+	}
+
+	BogwoodTrellis: {
+		DisplayName: Bogwood Trellis
+		Tooltip: Apply Grass Seeds to grow vines
+	}
+
+	OuroborosWoodCrossedTrellis: {
+		DisplayName: Ouroboros Wood Crossed Trellis
+		Tooltip: ""
+	}
+
+	OuroborosWoodTrellis: {
+		DisplayName: Ouroboros Wood Trellis
+		Tooltip: ""
+	}
+
+	RazewoodCrossedTrellis: {
+		DisplayName: Razewood Crossed Trellis
+		Tooltip: ""
+	}
+
+	RazewoodTrellis: {
+		DisplayName: Razewood Trellis
+		Tooltip: ""
+	}
 }

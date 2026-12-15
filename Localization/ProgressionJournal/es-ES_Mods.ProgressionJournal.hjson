@@ -31,7 +31,7 @@ UI: {
 	ProfileManagerTooltip: Elegir perfil de progresión
 	ProfileManagerTitle: Perfiles de progresión
 	ProfileClose: Cerrar
-	ProfileVersionWarning: "[otra versión]"
+	ProfileVersionWarning: "[versión desactualizada]"
 	ProfileManagerWarning: Los perfiles son experimentales y pueden fallar, revisarse o cambiar. Algunos objetos pueden estar en etapas incorrectas. Si dudas, revisa fuentes fiables hasta que esté completo.
 	PresetsHeadline: Plan de conjuntos
 	ClassPageTitle: Elige una clase

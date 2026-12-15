@@ -3794,6 +3794,8 @@ Glyph: {
 	RightClick: Sostén este glifo y haz clic derecho en el arma que deseas encantar
 	Remove: Sostén este glifo y haz clic derecho en el objeto cuyo glifo deseas quitar
 	PriceText: "{0} {^0:glifo;glifos}"
+	# {0} - glyph prefix, {1} - item name
+	GlyphPrefixing: "{0} {1}"
 }
 
 NullGlyph: {

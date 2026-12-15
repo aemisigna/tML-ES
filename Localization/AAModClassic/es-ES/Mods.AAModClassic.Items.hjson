@@ -1281,3 +1281,35 @@ SchematicWand: {
 	DisplayName: Varita de Planos
 	Tooltip: ""
 }
+
+CrossMod: {
+	BogwoodCrossedTrellis: {
+		DisplayName: Enrejado Cruzado de Madera de Pantano
+		Tooltip: Aplica {$ItemName.GrassSeeds} para hacer crecer enredaderas
+	}
+
+	BogwoodTrellis: {
+		DisplayName: Enrejado de Madera de Pantano
+		Tooltip: Aplica {$ItemName.GrassSeeds} para hacer crecer enredaderas
+	}
+
+	OuroborosWoodCrossedTrellis: {
+		DisplayName: Enrejado Cruzado de Madera Ouroboros
+		Tooltip: ""
+	}
+
+	OuroborosWoodTrellis: {
+		DisplayName: Enrejado de Madera Ouroboros
+		Tooltip: ""
+	}
+
+	RazewoodCrossedTrellis: {
+		DisplayName: Enrejado Cruzado de Madera Afilada
+		Tooltip: ""
+	}
+
+	RazewoodTrellis: {
+		DisplayName: Enrejado de Madera Afilada
+		Tooltip: ""
+	}
+}

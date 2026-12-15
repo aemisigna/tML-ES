@@ -120,6 +120,11 @@ InfernoUndergroundBox: {
 
 AkumaAwakenedBox: {
 	DisplayName: Music Box (Oni Akuma)
+	Tooltip: Plays 'Day Breaks' by Tyeski
+}
+
+AkumaAwakenedLegacyBox: {
+	DisplayName: Music Box (Alt Oni Akuma)
 	Tooltip: Plays 'Dawn of the Dragon' by Tyeski
 }
 
@@ -251,4 +256,34 @@ SunkenShipPreSoCBox: {
 CthulhuBox: {
 	DisplayName: Music Box (Cthulhu)
 	Tooltip: Plays 'Recondite Rhapsody (Combat)' by MaestroVGM
-}
+}
+
+SuperancientsPinchBox: {
+	DisplayName: Music Box (Superancients Pinch)
+	Tooltip: Plays 'Bygone Battles' by SpectralAves
+}
+
+RajahEpilogueBox: {
+	DisplayName: Music Box (Champion of the Innocent - Epilogue)
+	Tooltip: Plays 'Passing the Baton' by Seeksery
+}
+
+EquinoxAltarBox: {
+	DisplayName: Music Box (Equinox Altar)
+	Tooltip: Plays 'Offerings' by ProduceVGM
+}
+
+BiomiteCoreBox: {
+	DisplayName: Music Box (Biomite Core)
+	Tooltip: Plays 'Restless Spirit' by ProduceVGM
+}
+
+LostKeepBox: {
+	DisplayName: Music Box (Lost Keep)
+	Tooltip: Plays 'Hall of Memories' by Saucecoie
+}
+
+TechnoTruffleBox: {
+	DisplayName: Music Box (Techno Truffle)
+	Tooltip: Plays 'Mechanical Mold Match' by SpectralAves
+}

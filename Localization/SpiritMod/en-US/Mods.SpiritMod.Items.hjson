@@ -1715,7 +1715,7 @@ Book_ArmorGuide: {
 	Content:
 		'''
 		[c/95a3ab:The following is a transcript of an informational speech made by renowned adventurer Aurelius Finch, Knight-Crusader.]
-		---	
+		---
 		Hey, folks! Are you ready to become a grand adventurer, just like myself? It seems like a good life up here, and it is! I'm rolling in sponsorship money, and my dating life has never been better!
 		But things weren't always this way. I was just like you all, once- dirt poor and owning nothing but the clothes on my back. It took everything I had to survive. But if you purchase my handy series of guides, you'll be just like me in no-time-flat! I can't wait for you to rise through the ranks, rookie.
 		[c/80deed:The Beginner's Guide to Armor]
@@ -1784,7 +1784,7 @@ Book_Lava: {
 	Tooltip: by Field Researcher Ocano
 	Content:
 		'''
-		Today's a very exciting day; it's the first time I've been authorized to do independent field research! I'm really excited to test out my unique hypothesis: Is lava hot? I mean, how do we know? No one I've ever talked to has touched or even seen lava. But I'm here in a deep cavern, and I'm going to make my mark on the scientific community today! I see some lava over there, so I'm going to touch it. WOW, that is hot! We're making real discoveries here! My left hand is all gone, and it really, really hurts! I'll try my right hand just to be sure and report back my findings. 
+		Today's a very exciting day; it's the first time I've been authorized to do independent field research! I'm really excited to test out my unique hypothesis: Is lava hot? I mean, how do we know? No one I've ever talked to has touched or even seen lava. But I'm here in a deep cavern, and I'm going to make my mark on the scientific community today! I see some lava over there, so I'm going to touch it. WOW, that is hot! We're making real discoveries here! My left hand is all gone, and it really, really hurts! I'll try my right hand just to be sure and report back my findings.
 		[c/ff0000:_--_--+--=&&^^ ^&&]
 		[c/ff0000:^&____/~~~\\_-]
 		'''
@@ -2024,7 +2024,7 @@ CragboundStaff: {
 	DisplayName: Cragbound Staff
 	Tooltip:
 		'''
-		A tiny Earthen Guardian rains down energy for you 
+		A tiny Earthen Guardian rains down energy for you
 		Occasionally inflicts foes with 'Unstable Affliction'
 		'''
 }
@@ -2078,7 +2078,7 @@ QuakeFist: {
 	DisplayName: Quake Fist
 	Tooltip:
 		'''
-		Launches Prismatic fire 
+		Launches Prismatic fire
 		Occasionally inflicts foes with 'Unstable Affliction'
 		'''
 }
@@ -2256,7 +2256,7 @@ EyeOfTheInferno: {
 	DisplayName: Eye of the Inferno
 	Tooltip:
 		'''
-		Hit foes combust, with successful hits increasing the power of the debuff. 
+		Hit foes combust, with successful hits increasing the power of the debuff.
 		Also shoots out a spiky ball
 		'''
 }
@@ -2303,7 +2303,7 @@ InfernalBreastplate: {
 	DisplayName: Pain Monger's Breastplate
 	Tooltip:
 		'''
-		Increases minion damage by 10% and maximum minion slots by 1 
+		Increases minion damage by 10% and maximum minion slots by 1
 		Increases whip range by 10%
 		'''
 }
@@ -3190,7 +3190,7 @@ MartianTransmitter: {
 	DisplayName: Martian Transmitter
 	Tooltip:
 		'''
-		Summons the martian invasion 
+		Summons the martian invasion
 		'Broadcasting on strange frequencies'
 		'''
 }
@@ -3675,7 +3675,7 @@ Obolos: {
 	DisplayName: Obolos
 	Tooltip:
 		'''
-		Summons a rideable Ethereal Boat for you to sail 
+		Summons a rideable Ethereal Boat for you to sail
 		'Payment recieved'
 		'''
 }
@@ -3794,6 +3794,8 @@ Glyph: {
 	RightClick: Hold this glyph and right-click the weapon you want to enchant
 	Remove: Hold this glyph and right-click the item whose glyph you want to remove
 	PriceText: "{0} {^0:glyph;glyphs}"
+	# {0} - glyph prefix, {1} - item name
+	GlyphPrefixing: "{0} {1}"
 }
 
 NullGlyph: {
@@ -3998,7 +4000,7 @@ MaskBlaze: {
 	DisplayName: Bla2e's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4007,7 +4009,7 @@ MaskGraydee: {
 	DisplayName: Graydee's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4016,7 +4018,7 @@ MaskIggy: {
 	DisplayName: Iggysaur's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4025,7 +4027,7 @@ MaskKachow: {
 	DisplayName: Kachow's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4034,7 +4036,7 @@ MaskLeemyy: {
 	DisplayName: Leemyy's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4043,7 +4045,7 @@ MaskLordCake: {
 	DisplayName: Lordcakespy's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4052,7 +4054,7 @@ MaskSchmo: {
 	DisplayName: Some Schmo's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4061,7 +4063,7 @@ MaskSvante: {
 	DisplayName: Svante's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4070,7 +4072,7 @@ MaskVladimier: {
 	DisplayName: Vladimier's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -4079,7 +4081,7 @@ MaskYuyutsu: {
 	DisplayName: Yuyutsu's Mask
 	Tooltip:
 		'''
-		Vanity item 
+		Vanity item
 		'Great for impersonating devs!'
 		'''
 }
@@ -6577,8 +6579,8 @@ Florang: {
 	DisplayName: Floran Cutter
 	Tooltip:
 		'''
-		Rolls along the ground, cutting up enemies 
-		Vines occasionally ensnare the foes, reducing their movement speed 
+		Rolls along the ground, cutting up enemies
+		Vines occasionally ensnare the foes, reducing their movement speed
 		'Sharp as a razorleaf'
 		'''
 }
@@ -6832,7 +6834,7 @@ RagingSunblade: {
 	DisplayName: Helios
 	Tooltip:
 		'''
-		Hold and release to throw 
+		Hold and release to throw
 		Right click to dash to it, destroying everything in your path
 		'''
 }
@@ -7100,7 +7102,7 @@ StopWatch: {
 	DisplayName: Astral Clock
 	Tooltip:
 		'''
-		Freezes time in a radius around the player 
+		Freezes time in a radius around the player
 		60 second cooldown
 		'''
 }
@@ -7324,7 +7326,7 @@ ArtemisHunt: {
 	DisplayName: Iokheira
 	Tooltip:
 		'''
-		Hit enemies to mark them 
+		Hit enemies to mark them
 		Right click to fire a volley of arrows at marked foes
 		'''
 }
@@ -7364,7 +7366,7 @@ DuelistLegacy: {
 	DisplayName: First Mate
 	Tooltip:
 		'''
-		Right click to fire a powerful shotgun blast 
+		Right click to fire a powerful shotgun blast
 		Charges up a super attack after 2 swings
 		Release this special attack as either a slash or a blast
 		'''
@@ -7848,7 +7850,7 @@ CoconutGun: {
 	DisplayName: Coconut Gun
 	Tooltip:
 		'''
-		'Fires in Spurts' 
+		'Fires in Spurts'
 		'If it shoots ya, it's gonna hurt!'
 		'''
 }
@@ -8074,7 +8076,7 @@ RealityQuill: {
 	DisplayName: Void Quill
 	Tooltip:
 		'''
-		Creates a tear in reality, damaging enemies 
+		Creates a tear in reality, damaging enemies
 			Write faster to deal more damage
 		'Write your own destiny'
 		'''
@@ -8293,7 +8295,7 @@ TargetCan: {
 	DisplayName: Target Can
 	Tooltip:
 		'''
-		Hit it with a bullet in the air to do extremely high damage 
+		Hit it with a bullet in the air to do extremely high damage
 		'Let's see what kind of a shot ya are, pilgrim!'
 		'''
 }

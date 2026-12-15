@@ -275,3 +275,12 @@ SpiritMusicConfig: {
 		Tooltip: Activa una pista única para el día después del evento de la Noche de Faroles
 	}
 }
+
+SpiritServerConfig: {
+	DisplayName: Configuración del servidor
+
+	LuminousOceanEnabled: {
+		Label: Océano Luminoso activado
+		Tooltip: Permite que ocurra el evento cosmético del Océano Luminoso. Desactivarlo puede mejorar el rendimiento; comprueba si tienes problemas antes de hacerlo.
+	}
+}

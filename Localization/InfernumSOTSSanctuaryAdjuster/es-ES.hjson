@@ -54,9 +54,21 @@ Mods: {
 
 			PositionMode: {
 				Tooltip: ""
-				Fraction.Label: Fracción
-				Tiles.Label: Bloques
-				Nudge.Label: Desplazamiento
+
+				Fraction: {
+					Label: Fracción
+					Tooltip: ""
+				}
+
+				Tiles: {
+					Label: Bloques
+					Tooltip: ""
+				}
+
+				Nudge: {
+					Label: Desplazamiento
+					Tooltip: ""
+				}
 			}
 		}
 	}

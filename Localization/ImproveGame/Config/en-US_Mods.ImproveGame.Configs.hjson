@@ -478,7 +478,7 @@ ImproveConfigs: {
 		Label: "[centeritem:ImproveGame/Autofisher] Bait Insufficient Warning"
 		Tooltip:
 			'''
-			If a Fishing Machine runs out of bait, a message will be displayed: 
+			If a Fishing Machine runs out of bait, a message will be displayed:
 			“\"The Fishing Machine at [horizontal position, depth] has no bait\"
 			'''
 	}
@@ -571,7 +571,7 @@ ImproveConfigs: {
 		Tooltip:
 			'''
 			All fishing pools will be deemed as full.
-			This disables fishing power reduction due to pool size for fishing in small pools 
+			This disables fishing power reduction due to pool size for fishing in small pools
 			You can even fish with 2 blocks of water.
 			'''
 	}
@@ -817,12 +817,12 @@ ImproveConfigs: {
 AvailableModItemConfigs: {
 	AvailablityHint:
 		'''
-		It is currently unusable. 
+		It is currently unusable.
 		Please modify the option in Mod Item Config.
 		'''
 	AvailablityDetailedHint:
 		'''
-		It is currently unusable. 
+		It is currently unusable.
 		Please modify the option {0} in Main Config.
 		'''
 	DisplayName: Mod Item Config
@@ -1055,7 +1055,7 @@ UIConfigs: {
 	}
 
 	MarkHive: {
-		Label: "[centeritem:ImproveGame/GraniteCaveGlobe] 蜂巢图标大小"
+		Label: "[centeritem:ImproveGame/HiveGlobe] 蜂巢图标大小"
 		Tooltip: 在地图上显示的已标记的蜂巢的图标的大小，设为0以隐藏图标
 	}
 

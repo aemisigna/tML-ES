@@ -248,6 +248,11 @@ MusicDisplay: {
 
 	AkumaAwakened: {
 		Author: por Tyeski
+		DisplayName: Rompe el Día
+	}
+
+	AkumaAwakenedLegacy: {
+		Author: por Tyeski
 		DisplayName: Amanecer del Dragón
 	}
 
@@ -494,6 +499,16 @@ MusicDisplay: {
 	InfinityZero: {
 		Author: por MaestroVGM
 		DisplayName: Infinitum
+	}
+
+	Superancients_Pinch: {
+		Author: por SpectralAves
+		DisplayName: Batallas Pasadas
+	}
+
+	RajahEpilogue: {
+		Author: por Seeksery
+		DisplayName: Pasando la Batuta
 	}
 }
 

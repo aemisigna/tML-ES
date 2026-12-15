@@ -1,0 +1,84 @@
+DhampirBounty: {
+	Dialogue: {
+		# For continuity's sake, these dialogue entries are read sequentially, one eye, one player - so it'd be Eye.0, then Player.0, then Eye.1, etc
+		Eye: {
+			0: ¡Sabes, una vez conocí a alguien como tú! ¡Alguien ágil, fuerte y fácil de usar! Pero ay de mí, ay de mí, solo pudo llegar hasta cierto punto antes de que la luz del sol lo dejara marcado... ¡así que con un poco de magia invertí su condición! ¡Un espécimen perfecto para misiones diurnas!
+			1: Eh... sí, o sea, tenía una rima más elaborada pero, sí, eso es más o menos lo que quiero. Ten en cuenta que es invisible, pero le encanta ver su propio reflejo. Toma, tengo un murciélago desnutrido al que pincho con un palo todas las noches en una jaulita, que puedes usar para sacarlo de su escondite.
+			2: Seguramente piensan que son demasiado geniales para andar con este pobre servidor. ¡Qué desagradecidos!
+		}
+
+		Player: {
+			0: ¿Y luego se fueron, verdad?
+			1: ...sí, ¡me pregunto por qué se irían!
+			2: Sí, ninguna otra razón, entendido.
+		}
+	}
+
+	RecoveryDialogue: {
+		Eye: {
+			0: ¡Has vuelto! ¿Ya has asesinado al desertor?
+			1: Oh, no te preocupes, tengo una gran pila de murciélagos desnutridos a los que pincho con un palo todas las noches en jaulitas diminutas. Los guardo para recordarme lo mucho mejor que soy que ese estúpido Dhampiro. Grr... estúpido y tonto Dhampiro...
+			2: ...ay de mí, ay de mí, muchas cosas, pero aun así me ayudas, no somos tan distintos... ¿verdad?
+		}
+
+		Player: {
+			0: No, Ojito, no. Estoy aquí porque perdí el murciélago.
+			1: ¡¿Qué te pasa?!
+			2: Aja. Solo dame ya el murciélago.
+		}
+	}
+
+	CompletionDialogue: {
+		Eye: {
+			0: ¿Ha quedado el desertor en las salinas?
+			1: ¡Felicidades, entonces! Toma, esta vieja capa. Se la probé al estúpido Dhampiro pero no era "lo bastante genial"... tonto Dhampiro...
+		}
+
+		Player: {
+			0: Das mucha inquietud, pero sí.
+			1: Si tú lo dices.
+		}
+	}
+}
+
+MummyBounty: {
+	Dialogue: {
+		Eye: {
+			0: ¡Ay de mí, ay de mí! Has vuelto. Hablando de volver, ¿has oído hablar de la momia? Tuve un proyectito durante un tiempo, ¡pero resultó ser un poco tonta!
+			1: Bueno... no. Se desmoronó, y parecía querer irse a... er... algo. No quería mantenerse unida, y se lamentaba de que debía "regresar a su tumba".
+			2: ¡Es tu alegría reunirla! Toma esto... cosa. Creo que a la tonta... digo, momia, le gustaba.
+		}
+
+		Player: {
+			0: Huyó a la primera oportunidad, ¿verdad?
+			1: ¿Y es mi trabajo reunirla?
+			2: ...vale.
+		}
+	}
+
+	RecoveryDialogue: {
+		Eye: {
+			0: ¡Ajá! ¿Has conseguido el botín de la momia?
+			1: ¡Qué suerte que ya la había clonado! Una gran forma de presumir de tu miserable creación a veces, ¿no?
+			2: Seguro que algún día lo entenderás. ¡Aquí tienes!
+		}
+
+		Player: {
+			0: No, perdí esa cosa de la corona.
+			1: Eso está tan lejos de lo que entiendo que es desconcertante.
+			2: Espero no tener que volver a hablar contigo.
+		}
+	}
+
+	CompletionDialogue: {
+		Eye: {
+			0: ¿Es eso un discreto fardo de vendas desgastadas lo que veo? Estaría tan feliz por ti y por mí.
+			1: ¡No te pongas tan sombrío! Toma, esto estaba en una pila al fondo del todo. ¡Ojalá no tenga demasiada carne pegada!
+		}
+
+		Player: {
+			0: ...sí.
+			1: ¡Qué asco!
+		}
+	}
+}

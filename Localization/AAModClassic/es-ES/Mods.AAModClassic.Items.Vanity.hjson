@@ -333,7 +333,7 @@ BigE: {
 	}
 
 	LittleES: {
-		DisplayName: Calamit E
+		DisplayName: Calamit-E
 		Tooltip: "'Oye, ¿te gusta Calamity Mod? {0}, hermano, sabía que te caería bien, amigo. Ven aquí, dame un abrazo. Vamos, hermano.'"
 	}
 }

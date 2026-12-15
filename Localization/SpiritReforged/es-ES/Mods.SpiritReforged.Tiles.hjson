@@ -1,4 +1,5 @@
 Records: {
+	# Reforged pots
 	CoinPortal:
 		'''
 		Siempre contiene un portal de monedas.
@@ -28,6 +29,52 @@ Records: {
 	Biome: Contiene una mayor variedad de botín que las macetas comunes.
 	Boulder: Rueda por el suelo cuando se perturba.
 	Wax: Imbuido de potentes energías mágicas.
+
+	# Spooky cross mod pots
+	SpookyForest: {
+		Name: Cubo Relleno
+		Entry: La vanguardia de los frágiles acarreadores de dulces.
+	}
+
+	SpiderGrotto: {
+		Name: Olla de Cocina con Telarañas
+		Entry: ...¿quién cocinó todo esto?
+	}
+
+	NoseTemple: {
+		Name: Nariz de Porcelana
+		Entry: La porcelana más fina para las narices más altivas.
+	}
+
+	FetidFarms: {
+		Name: Víveres
+		Entry: ¡Productos recién cosechados!
+	}
+
+	RottenDepths: {
+		Name: Esqueletos Cargados
+		Entry: Parece que estos peces se tragaron algo de mercancía.
+	}
+
+	TarPits: {
+		Name: Maceta Alquitrámica
+		Entry: Ornamentada, algo pegajosa, un poco agrietada.
+	}
+
+	Krampus: {
+		Name: Regalo Genial
+		Entry: Las cajas de regalo más geniales que hayas visto.
+	}
+
+	UpperCatacombs: {
+		Name: Maceta Tallada Antigua
+		Entry: Los grabados son preciosos, pero cuesta verlos.
+	}
+
+	LowerCatacombs: {
+		Name: Maceta Burlona
+		Entry: Se burlan de ti.
+	}
 }
 
 FablesGraves: {
@@ -47,3 +94,5 @@ DustyTomb.MapEntry: Tumba Polvorienta
 # Neither of the moss entries are used by Reforged, but rather used for Recipe Browser for another mod's, Everware's, functionality
 OganessonMoss.MapEntry: Musgo de Oganesón
 RadonMoss.MapEntry: Musgo de Radón
+StarscareSapling.MapEntry: Retoño de Starscare
+StarscareSaplingGreen.MapEntry: Retoño de Starscare Verde

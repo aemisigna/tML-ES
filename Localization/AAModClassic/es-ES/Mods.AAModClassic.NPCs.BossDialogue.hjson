@@ -734,6 +734,15 @@ InfinityZero: {
 	}
 
 	Defeat: {
+		Interceptions: {
+			0: ¡No sé cuándo parar de hablar!
+			1: Hablo demasiado.
+			2: Debería dejar de hablar.
+			3: ¡Me encanta hablar encima de los demás!
+			4: ¡No puedo dejar de interrumpir a la gente!!!
+			5: Mis padres nunca me enseñaron a callarme.
+		}
+
 		First: {
 			1: ...impresionante.
 			2: Derrotar mi cuerpo mecánico...

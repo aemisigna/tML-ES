@@ -257,12 +257,12 @@ Cartographer: {
 				1:
 					'''
 					Creo que fue... ¿aquí? Lo suficientemente cerca. Encuentras muchas cosas interesantes cuando exploras tanto como lo hago. A veces ves algo que vale la pena revisar.
-					Si fuera tú, me apuraría. ¿Quién sabe? ¡Alguien más podría encontrarlo antes que tú!
+					If I was you I'd make a break for it. Who knows, someone else might find it before you!
 					'''
 				2:
 					'''
 					Mira alrededor aquí. Soy cartógrafa, ¿verdad? Hago mapas. Y a veces pierdo la pista de todos mis alfileres... bueno, pinché este mapa aquí, y olvidé completamente por qué lo hice.
-					Bueno, después de ir todo el camino allá y volver todo el camino acá, volví a olvidar. Puedes tenerlo en su lugar, tal vez soy solo olvidadiza pero no quiero ningún chisme maldito.
+					Well after going all the way there, and coming all the way back, I forgot all over again. You can have it instead, maybe I'm just forgetful but I don't want no cursed doohickey.
 					'''
 			}
 
@@ -270,12 +270,12 @@ Cartographer: {
 				0:
 					'''
 					Checa este lugar justo aquí. Era una noche fría y espeluznante, una brisa fuerte sacó mis mapas de mi mochila.
-					Me tiré al suelo para recuperar mi obra maestra, cuando lo vi. ¡Un agujero del tamaño de un alfiler en el suelo, y estaba brillando púrpura! No creo que vaya a meterse con eso, pero pareces del tipo aventurero y valiente.
+					I dropped to the ground to retrieve my precious handiwork, when I saw it. A little pinhole sized hole in the ground, and it was glowing purple! I don't think I'm gonna go messing with that, but you seem like the brave adventurous type.
 					'''
 				1:
 					'''
 					¡Justo aquí, en este punto del mapa! No sé cómo introducir esto, pero ¿alguna vez tienes esos pequeños flotantes en el ojo? ¿Pequeñas luces que no puedes explicar?
-					Mejor que no te rías, pero juro que vi pequeñas mariposas rosadas rondando por aquí. ¡Pero no son reales! Intenté atraparlas pero están hechas de luz, ¡no puedo explicarlo!
+					You'd better not laugh, but I swear I've seen little pink butterflies hanging around this spot. But they ain't real! I tried to catch em' but they're made of light, I can't explain it!
 					'''
 				2: Este alfiler marca dónde sucedió. He tropezado con algunos agujeros en mis días. Pero nunca en mis días he visto uno brillando púrpura. Eso es pura basura de hechicería que no quiero nada que ver, sigue caminando.
 			}
@@ -295,7 +295,7 @@ Cartographer: {
 			SaltFlat: {
 				0: ¡No puedo olvidarlo! Ahí, justo ahí, es la primera vez que vi un espejo del cielo. Estaba mirando hacia abajo, como suelo hacer, ¡y PAM! ¡Nubes! Primero estaba preocupada, pero era solo una capa delgada de agua... probablemente. Asegúrate de que sea segura así no tengo que hacerlo.
 				1: ¡Justo ahí! ¿Alguna vez te encuentras deslizándote por las pendientes en esas áreas nevadas? ¿Como, con todo el hielo y eso? ¿No? Bueno, digamos que hace MUCHO más difícil saber qué pasa frente a ti cuando lo haces. Intencionalmente, por supuesto. Este lugar se ve increíble, lo recomendaría una vez que te saques la nieve.
-				2: Usualmente, una caída me lleva a un descubrimiento. Esta vez, fui diligente. Poco después de entrar en pánico por un terreno sorprendentemente mojado, la vista apareció ante mí. Fue impresionante. Mientras mantengas tus mapas en tus caderas, estás listo para un momento maravilloso.
+				2: Usualmente, una caída me lleva a un descubrimiento. Esta vez, fui diligente. Poco después de entrar en pánico por un terreno sorprendentemente mojado, la vista apareció ante mí... aquí. Fue impresionante. Mientras mantengas tus mapas en tus caderas, estás listo para un momento maravilloso.
 			}
 
 			Ziggurat: {
@@ -304,7 +304,32 @@ Cartographer: {
 				2: Aquí tienes. Es parte de mi trabajo encontrar la ruina ocasional. Sin preocupaciones, tenemos un protocolo por una razón. Pero hombre, ¿entrar y casi ser atravesado por el suelo? Un recordatorio gentil que a veces soy una excelente corredora.
 			}
 
+			Spooky_FetidFarms: {
+				0: Intento no meterme en la jungla, ¿sabes? Húmeda, traicionera, con abejas y aguijones por todas partes. Empezó a oler a podrido por aquí... creo. Vi un invernadero poco antes de caer, porque el suelo blando cedió. Fue horrible.
+				1: Debería ser por aquí... ejem. No tengo el estómago más fuerte, pero dicen que la miel cura lo que te aqueja. Pues déjame decirte que, si caminas lo bastante por la jungla subterránea, acabas cara a cara con una zanahoria enorme y podrida que se agita dentro de un invernadero... me ahorraré los detalles.
+				2: Es aquí o por los alrededores, la verdad es que no presté mucha atención. Levanté mi antorcha, iluminé ese invernadero tan raro, y había como un... fantasma vegetal intentando comerse el vidrio. Sin éxito. Bueno, quizá. No me quedé a comprobarlo.
+			}
+
+			Spooky_NoseCult: {
+				0: Vale, aquí, creo. No sé, recuerdo que olía fatal porque este lugar estaba cubierto de... no sé, ¿baba? Espero que sea baba. Un tipo enorme se giró a mirarme y su nariz era casi toda su cara, y simplemente no quise saber nada de eso.
+				1: Hazme caso: hay una zona del inframundo, más o menos... aquí en tu mapa, a la que no necesitas ir. ¿Un culto? Por supuesto. ¿Cubierto de ojos y como de carne y cosas así? Totalmente. ¿Un insecto volador con una nariz enorme que te grita? ¿Por qué no? Paso. Paso. No me gustó.
+				2: A menudo siento que el mundo me castiga por explorar. Aquí me dijo: oye, simplemente no necesitas estar aquí. Levanto la vista y el infierno está frente a mí. Bien, estoy acostumbrada. Dibujo en el mapa. Levanto la vista: ojos. Narices. Órganos y tejidos. Me doy la vuelta. Mejor mantenerlo simple.
+			}
+
+			Spooky_KrampusWorkshop: {
+				0: Aquí está. No exploro mucho en lo profundo de la nieve, es muy engorroso, pero cuando vi ese... enorme... azul... ¿laberinto? Sonreí, di media vuelta y seguí mi camino.
+				1: Estaba yo en el frío profundo, como te pasa cuando caes por un agujero muy largo, y por aquí vi a una bestia-hombre enorme que me miraba sorprendida a través de una ventana. Creo que intentó saludar, pero me giré demasiado rápido y me di de bruces contra la nieve.
+				2: Una pequeña fogata, algo de comida rica ya preparada y una pared. Me recosté otra vez, por aquí, y... mira tú por dónde, oigo un gemido mecánico y como engranajes o plástico golpeando paredes a través de la nieve. Creo que me quedé congelada ahí mismo -no literalmente, figuradamente- hasta que se calmó.
+			}
+
+			Spooky_RottenDepths: {
+				0: Aquí, ah... ¿lo dices en serio? ¿Quieres ir aquí? ¿Un enorme pozo de agua con como un ojo gigante devolviéndote la mirada? Yo lo reconsideraría. Aparte de eso, solo vi unos respiraderos explotando. ¿Quizá al menos hace calorcito?
+				1: Ah, la playa. Para ser sincera, solo adiviné dónde va el alfiler. ¡Ojalá esté bien! Estaba nadando tranquilamente, por fin soltando los 20 mapas que llevo siempre encima, ¿y debajo de mí? Peces esqueleto. ¡Jaja! Ah... puedo nadar más rápido de lo que pensaba.
+				2: Volví a salir en el océano el otro día, y había un edificio con un casco de buceo dentro, así que pensé... je, no me importa. Meto la cabeza en el agua, me asusto cuando la arena desaparece bajo mis pies, oigo un rugido estallar en el agua debajo de mí y luego un crujido nauseabundo. Por suerte, estaba a unos cuatro o cinco pies de la orilla.
+			}
+
 			FirstPin: He añadido este alfiler a tu "Colección de Alfileres". Puedes acceder a él en cualquier momento desde la esquina inferior izquierda de tu mapa.
+			NoValidPins: Oh, perdón, parece que no encuentro ningún alfiler. Juraría que tenía algunos... ¿se habrán soltado cuando caí...?
 		}
 	}
 
@@ -556,8 +581,8 @@ Scarabeus: {
 }
 
 TinyGrub: {
-	DisplayName: Larva Pequeña
 	Entry: Casi tan llena de potencial como de asquerosidad.
+	DisplayName: Larva Pequeña
 }
 
 CactusZombie: {
@@ -781,3 +806,36 @@ Enchanter: {
 }
 
 SealedKnight.DisplayName: Caballero Sellado
+
+DhampirNPC: {
+	DisplayName: Dhampiro
+	Entry: Desterrados por ser demasiado geniales para Ojito, los Dhampiros vagan por el mundo. En algún lugar con historia, encontraron el sitio más genial donde estar.
+}
+
+SpookyMummyNPC: {
+	DisplayName: Mummiath
+	Entry: Una momia gigante que fue revivida lo bastante bien para caminar, pero no para mantenerse de una pieza. Según Ojito, definitivamente no es culpa suya.
+	DropCondition: (Solo si no quedan otros miembros de Mummiath)
+}
+
+SpookyMummyHand: {
+	DisplayName: Mano de Mummiath
+	Entry: Seguro que corre rápido, pero deberías ver su habilidad con un lápiz. Un artista profundamente talentoso.
+}
+
+SpookyMummyHead: {
+	DisplayName: Cabeza de Mummiath
+	Entry: La cabecilla. La líder del grupo. El cerebro de la operación. Bueno, si todavía tuvieran cerebro.
+}
+
+SpookyMummyHeart: {
+	DisplayName: Corazón de Mummiath
+	Entry: ¡Yipes! ¡Tengo que salir de aquí!
+}
+
+SpookyMummyLegs: {
+	DisplayName: Piernas de Mummiath
+	Entry: Todo grupo tiene a alguien honesto, sencillo y trabajador. Literalmente.
+}
+
+PassiveGhost.DisplayName: Fantasma Pasivo

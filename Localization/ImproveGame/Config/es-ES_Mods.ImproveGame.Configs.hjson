@@ -1055,7 +1055,7 @@ UIConfigs: {
 	}
 
 	MarkHive: {
-		Label: "[centeritem:ImproveGame/GraniteCaveGlobe] Tamaño del icono de Colmena"
+		Label: "[centeritem:ImproveGame/HiveGlobe] Tamaño del icono de Colmena"
 		Tooltip: Tamaño de los iconos del mapa de colmenas marcadas; 0 para ocultar
 	}
 

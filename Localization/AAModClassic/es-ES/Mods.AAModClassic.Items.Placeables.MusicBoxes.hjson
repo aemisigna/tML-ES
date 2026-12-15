@@ -120,6 +120,11 @@ InfernoUndergroundBox: {
 
 AkumaAwakenedBox: {
 	DisplayName: Caja de Música (Oni Akuma)
+	Tooltip: Toca 'Day Breaks' de Tyeski
+}
+
+AkumaAwakenedLegacyBox: {
+	DisplayName: Caja de Música (Oni Akuma Alternativo)
 	Tooltip: Toca 'Dawn of the Dragon' de Tyeski
 }
 
@@ -251,4 +256,34 @@ SunkenShipPreSoCBox: {
 CthulhuBox: {
 	DisplayName: Caja de Música (Cthulhu)
 	Tooltip: Toca 'Recondite Rhapsody (Combat)' de MaestroVGM
+}
+
+SuperancientsPinchBox: {
+	DisplayName: Caja de Música (Superantiguos al Límite)
+	Tooltip: Toca 'Bygone Battles' de SpectralAves
+}
+
+RajahEpilogueBox: {
+	DisplayName: Caja de Música (Campeón de los Inocentes - Epílogo)
+	Tooltip: Toca 'Passing the Baton' de Seeksery
+}
+
+EquinoxAltarBox: {
+	DisplayName: Caja de Música (Altar Equinoccio)
+	Tooltip: Toca 'Offerings' de ProduceVGM
+}
+
+BiomiteCoreBox: {
+	DisplayName: Caja de Música (Núcleo de Biomita)
+	Tooltip: Toca 'Restless Spirit' de ProduceVGM
+}
+
+LostKeepBox: {
+	DisplayName: Caja de Música (Fortaleza Perdida)
+	Tooltip: Toca 'Hall of Memories' de Saucecoie
+}
+
+TechnoTruffleBox: {
+	DisplayName: Caja de Música (Trufa Tecnológica)
+	Tooltip: Toca 'Mechanical Mold Match' de SpectralAves
 }

@@ -3165,6 +3165,8 @@ ChromaticWax: {
 	Gain: El arma encantada obtendrá: [c/{0}:{1}]
 	Target: Solo se puede aplicar a armas
 	RightClick: Sostén este glifo y haz clic derecho en el objeto que quieras encantar
+	# {0} - glyph prefix, {1} - item name
+	GlyphPrefixing: "{0} {1}"
 }
 
 BlazeGlyph: {
@@ -3529,4 +3531,315 @@ ChromaticWaxShaderDummy: {
 WaxPlatformItem: {
 	DisplayName: Plataforma de Cera
 	Tooltip: ""
+}
+
+PinSpookyFarms: {
+	DisplayName: Pin de las Granjas Fétidas
+	Tooltip: ""
+}
+
+PinSpookyKrampus: {
+	DisplayName: Pin del Taller de Krampus
+	Tooltip: ""
+}
+
+PinSpookyNose: {
+	DisplayName: Pin del Templo de Moco
+	Tooltip: ""
+}
+
+PinSpookyRotten: {
+	DisplayName: Pin de las Profundidades Podridas
+	Tooltip: ""
+}
+
+StarGourdGreenCarvedItem: {
+	DisplayName: Calabaza Estelar Verde Tallada
+	Tooltip: ""
+}
+
+StarGourdLimeCarvedItem: {
+	DisplayName: Calabaza Estelar Lima Tallada
+	Tooltip: ""
+}
+
+StarGourdOrangeLimeCarvedItem: {
+	DisplayName: Calabaza Estelar Naranja-Lima Tallada
+	Tooltip: ""
+}
+
+StarGourdOrangeCarvedItem: {
+	DisplayName: Calabaza Estelar Naranja Tallada
+	Tooltip: ""
+}
+
+StarGourdRedCarvedItem: {
+	DisplayName: Calabaza Estelar Roja Tallada
+	Tooltip: ""
+}
+
+StarGourdRottenCarvedItem: {
+	DisplayName: Calabaza Estelar Podrida Tallada
+	Tooltip: ""
+}
+
+StarGourdWhiteCarvedItem: {
+	DisplayName: Calabaza Estelar Blanca Tallada
+	Tooltip: ""
+}
+
+StarGourdYellowCarvedItem: {
+	DisplayName: Calabaza Estelar Amarilla Tallada
+	Tooltip: ""
+}
+
+StarGourdYellowGreenCarvedItem: {
+	DisplayName: Calabaza Estelar Amarilla-Verde Tallada
+	Tooltip: ""
+}
+
+PumpkinPailOrange: {
+	DisplayName: Cubo de Calabaza
+	Tooltip:
+		'''
+		{$CommonTooltips.Backpack}
+		'Clásicamente espeluznante'
+		'''
+}
+
+PumpkinPailPurple: {
+	DisplayName: "{$PumpkinPailOrange.DisplayName}"
+	Tooltip:
+		'''
+		{$CommonTooltips.Backpack}
+		'Descaradamente espeluznante'
+		'''
+}
+
+PumpkinPailWhite: {
+	DisplayName: "{$PumpkinPailOrange.DisplayName}"
+	Tooltip:
+		'''
+		{$CommonTooltips.Backpack}
+		'De verdad espeluznante'
+		'''
+}
+
+TrellisOldBirchItem: {
+	DisplayName: Enrejado Cruzado de Abedul Viejo
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+TrellisOldBirchTwoItem: {
+	DisplayName: Enrejado de Abedul Viejo
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+TrellisSpookyWoodItem: {
+	DisplayName: Enrejado Cruzado de Madera Vieja
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+TrellisSpookyWoodTwoItem: {
+	DisplayName: Enrejado de Madera Vieja
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+DhampirQuestItem: {
+	DisplayName: Murciélago Triste
+	Tooltip:
+		'''
+		Sientes una necesidad instintiva de cuidarlo
+		Atrae a cierta criatura en las salinas mientras esté en tu inventario
+		'''
+}
+
+UncommonSpookyPotsLowerCatacombsItem: {
+	DisplayName: "{$Tiles.Records.LowerCatacombs.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsUpperCatacombsItem: {
+	DisplayName: "{$Tiles.Records.UpperCatacombs.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsKrampusItem: {
+	DisplayName: "{$Tiles.Records.Krampus.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsTarPitsItem: {
+	DisplayName: "{$Tiles.Records.TarPits.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsRottenDepthsItem: {
+	DisplayName: "{$Tiles.Records.RottenDepths.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsFetidFarmsItem: {
+	DisplayName: "{$Tiles.Records.FetidFarms.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsNoseTempleItem: {
+	DisplayName: "{$Tiles.Records.NoseTemple.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsSpiderGrottoItem: {
+	DisplayName: "{$Tiles.Records.SpiderGrotto.Name}"
+	Tooltip: ""
+}
+
+UncommonSpookyPotsSpookyForestItem: {
+	DisplayName: "{$Tiles.Records.SpookyForest.Name}"
+	Tooltip: ""
+}
+
+FruitBrownie: {
+	DisplayName: Brownie de Fruta
+	Tooltip: "'Es comestible, pero simplemente no es un brownie'"
+}
+
+SandBrownie: {
+	DisplayName: Brownie de Arena
+	Tooltip: "'¿Al menos no es de vidrio?'"
+}
+
+MummyQuestItem: {
+	DisplayName: Corona Antigua
+	Tooltip:
+		'''
+		Esta corona es desproporcionadamente pequeña
+		Atrae a cierta criatura en lo alto del zigurat mientras esté en tu inventario
+		'''
+}
+
+BallOfBandages: {
+	DisplayName: Bola de Vendas
+	Tooltip:
+		'''
+		A Ojito podría interesarle esto
+		'Extrañamente raro de sostener'
+		'''
+}
+
+DhampirCompletionItem: {
+	DisplayName: Oreja de Dhampiro
+	Tooltip:
+		'''
+		A Ojito podría interesarle esto
+		'¡Ay!'
+		'''
+}
+
+MummyBandageScrap: {
+	DisplayName: Retazo de Venda de Momia
+	Tooltip: Ojito quiere una bola de estos... por alguna razón
+}
+
+LookerClub: {
+	DisplayName: Observador
+	Tooltip:
+		'''
+		Los golpes cargados estallan en secuaces ojo temporales
+		Estos secuaces cuentan como daño cuerpo a cuerpo y de invocación
+		'''
+}
+
+PumpkinClub: {
+	DisplayName: Golpe de Linterna
+	Tooltip: Los golpes cargados se dividen en trozos en llamas
+}
+
+ShovelClub: {
+	DisplayName: Hacedor de Tumbas
+	Tooltip:
+		'''
+		Los golpes cargados desentierran restos esqueléticos
+		Apunta esos restos con el cursor
+		'''
+}
+
+DhampirPaintingItem: {
+	DisplayName: Dhampiro al Anochecer
+	Tooltip: "'S. Pookie'"
+}
+
+MummyPaintingItem: {
+	DisplayName: Calabazas Centelleantes
+	Tooltip: "'S. Pookie'"
+}
+
+DhampirCape: {
+	DisplayName: Capa Desgastada
+	Tooltip:
+		'''
+		Reduce la gravedad y elimina el daño por caída
+		Los enemigos tienen menos probabilidad de atacarte
+		Oculta al jugador cuando el accesorio está oculto
+		'Se ve tan bien como se siente al llevarla'
+		'''
+}
+
+DhampirRelic: {
+	DisplayName: Reliquia de Dhampiro
+	Tooltip: ""
+}
+
+MummyRelic: {
+	DisplayName: Reliquia de Mummiath
+	Tooltip: ""
+}
+
+GiantThornWallItem: {
+	DisplayName: Muro de Espinas Gigante
+	Tooltip: ""
+}
+
+StonePillarItem: {
+	DisplayName: Pilar de Piedra
+	Tooltip: ""
+}
+
+HerosMemorialStatueMossyItem: {
+	DisplayName: "{$Mods.SpiritReforged.Items.HerosMemorialStatueItem.DisplayName}"
+	Tooltip: "{$Mods.SpiritReforged.Items.HerosMemorialStatueItem.Tooltip}"
+}
+
+GloomyStatueItem: {
+	DisplayName: Estatua Sombría
+	Tooltip: ""
+}
+
+BoxOfSpareLimbs: {
+	DisplayName: Caja de Miembros de Repuesto
+	Tooltip:
+		'''
+		Al recibir un golpe, aparece un miembro de repuesto que lucha por ti
+		Una pierna saltará hacia los enemigos cercanos, y una mano los agarrará, y nada más
+		'''
+}
+
+LushWoodTrellisItem: {
+	DisplayName: Enrejado de Madera Frondosa
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+LushWoodTrellisTwoItem: {
+	DisplayName: Enrejado Cruzado de Madera Frondosa
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+TrellisSpookyWoodVanillaItem: {
+	DisplayName: Enrejado de Madera Espeluznante
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
+}
+
+TrellisTwoSpookyWoodVanillaItem: {
+	DisplayName: Enrejado Cruzado de Madera Espeluznante
+	Tooltip: "{$Mods.SpiritReforged.Items.TrellisItem.Tooltip}"
 }

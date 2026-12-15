@@ -172,3 +172,13 @@ RageGlyphBuff: {
 	DisplayName: Daño Iracundo [{0}]
 	Description: Daño almacenado: {0}
 }
+
+ColumbatBuff: {
+	DisplayName: Columbat
+	Description: El ser del murciélago
+}
+
+ColumbaldBuff: {
+	DisplayName: Columbald
+	Description: El ser de lo calvo
+}

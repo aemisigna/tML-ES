@@ -1,0 +1,71 @@
+RandomWorldName_Composition: {
+	9: "{Location} de {Noun}"
+	10: "{Noun} {Adjective}"
+}
+
+RandomWorldName_Adjective: {
+	Discordian1: Discordante
+	Discordian2: Discordante
+	Discordian3: Discordante
+	Discordian4: Discordante
+	Entropion1: Entropion
+	Entropion2: Entropion
+	Entropion3: Entropion
+	Entropion4: Entropion
+	Olympian1: Olímpico
+	Olympian2: Olímpico
+	Olympian3: Olímpico
+	Olympian4: Olímpico
+	Draconian1: Draconiano
+	Draconian2: Draconiano
+	Draconian3: Draconiano
+	Draconian4: Draconiano
+	Gilded1: Dorado
+	Gilded2: Dorado
+	Gilded3: Dorado
+	Gilded4: Dorado
+	Awakened1: Despierto
+	Awakened2: Despierto
+	Awakened3: Despierto
+	Awakened4: Despierto
+	Awakened5: Despierto
+	Awakened6: Despierto
+	Chungus: Chungus
+}
+
+RandomWorldName_Location: {
+	Inferno1: Infierno
+	Inferno2: Infierno
+	Inferno3: Infierno
+	Inferno4: Infierno
+	Chaos1: Caos
+	Chaos2: Caos
+	Chaos3: Caos
+	Chaos4: Caos
+	Pagoda: Pagoda
+}
+
+RandomWorldName_Noun: {
+	Akuma: Akuma
+	Yamata: Yamata
+	Shen: Shen Doragon
+	Rajah: Conejo Rajá
+	Zero: Zero
+	Enigma: Enigma
+	Monarch: Monarca
+	Legendscribe: Escriba de Leyendas
+	Doomsayer: Augur
+	Glutton: Glotón
+	Seraph: Serafín
+	Hydra: Hidra
+	Discord1: Discordia
+	Discord2: Discordia
+	Discord3: Discordia
+	Discord4: Discordia
+	Ancient1: Antiguo
+	Ancient2: Antiguo
+	Ancient3: Antiguo
+	Ancient4: Antiguo
+	Ancient5: Antiguo
+	Ancient6: Antiguo
+}
