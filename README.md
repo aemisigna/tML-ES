@@ -66,22 +66,22 @@ Los cambios aprobados aquí son integrados periódicamente al mod principal y pu
 | Ragnarok | ✅ | v1.6.0.10
 | Infernal Eclipse of Ragnarok | ✅ | v0.10.8
 | Split | ✅ | v1.0.12
-| Spirit Classic | ✅ | v1.5.0.48
-| Spirit Reforged | ✅ | v0.2.2.9
+| Spirit Classic | ✅ | v1.5.0.49
+| Spirit Reforged | ✅ | v0.2.3.3
 | Ancients Awakened | ✅ | v0.1.5.1
-| Ancients Awakened: Classic | ✅ | v1.0.27
+| Ancients Awakened: Classic | ✅ | v1.0.28
 | Calamity: Community Remix | ✅ | v1.3.14
 | Deterministic Chaos | ✅ | v1.14.95
-| Mod of Redemption | ✅ | v0.8.0.4501
+| Mod of Redemption | ✅ | v0.8.0.4502
 | Calamity Mod Music | ✅ | v2.1
 | Infernum Mode Music | ✅ | v2.0.1.8
 | AlchemistNPC Lite | ✅ | v1.9.9.3
-| Progression Journal | ✅ | v2.2.4
-| Quality of Terraria | ✅ | v1.8.2
+| Progression Journal | ✅ | v2.2.5
+| Quality of Terraria | ✅ | v1.8.3
 | LuiAFK Reborn | ✅ | v1.2.5
 | Revengeance+ | ✅ | v0.6.1
 | Thrower Unification | ✅ | v0.3.15.6
-| Infernum SOTS Sanctuary WorldGen Adjuster | ✅ | v1.1
+| Infernum SOTS Sanctuary WorldGen Adjuster | ✅ | v1.2
 | Unofficial Calamity Whips | ✅ | v1.2.2
 | Calamity Simple Whip Addon | ✅ | v1.20.3
 | Calamity: War Machine Invasion | ✅ | v0.1.6.2
