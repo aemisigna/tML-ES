@@ -1940,7 +1940,7 @@ Mods: {
 				SetBonus:
 					'''
 					Ocasionalmente engendras un tentáculo de energía abisal que ataca a los enemigos cercanos
-					Puedes tener hasta seis tentáculos, y su daño absorbe {0} de vida y {1} de maná del enemigo golpeado
+					Puedes tener hasta {0} tentáculos, y su daño absorbe vida y maná del enemigo golpeado
 					'''
 			}
 
@@ -8645,10 +8645,9 @@ Mods: {
 				DisplayName: Revivificar
 				Tooltip:
 					'''
-					Te permite revivir jugadores que murieron recientemente
+					'Te permite revivir jugadores que murieron recientemente'
 					Si está en tu inventario, los jugadores cercanos que mueren dejan un espíritu persistente
-					Canalizar sobre el espíritu durante {0} {^0:segundo;segundos} los resucitará con {1}% de vida
-					Los jugadores revividos estarán 'agotados' por {2} {^2:segundo;segundos} después de revivir
+					Los jugadores resucitados están 'agotados' durante el resto de su temporizador de muerte tras ser revividos
 					'''
 				ChannelTime: Canalizar sobre el espíritu durante [c/{0}:{1}] segundos los resucitará con [c/{2}:{3}%] de vida
 			}
