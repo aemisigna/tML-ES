@@ -52,13 +52,13 @@ Los cambios aprobados aquí son integrados periódicamente al mod principal y pu
 | Calamity Mod | ✅ | v2.2.4
 | Infernum Mode | ✅ | v2.0.1.35
 | Calamity: Wrath of the Gods | ✅ | v1.2.31
-| Fargo's Mutant Mod | ✅ | v3.3.6.7
-| Fargo's Souls Mod | ✅ | v1.7.3.9
-| Fargo's Souls DLC - Calamity | ✅ | v1.2.0.28
+| Fargo's Mutant Mod | ✅ | v3.4
+| Fargo's Souls Mod | ✅ | v2.0
+| Fargo's Souls DLC - Calamity | ✅ | v1.3
 | Calamity Overhaul | ✅ | v0.9209
 | Catalyst Mod | ✅ | v1.1.8
 | Calamity: Wrath of the Machines | ✅ | v1.0.5
-| The Stars Above | ✅ | v2.1.8.4
+| The Stars Above | ✅ | v2.2.0.0
 | Calamity's Vanities | ✅ | v11.4.2
 | Calamity: Hunt of the Old God | ✅ | v1.2.3
 | Secrets of the Shadows | ✅ | v0.25.1.9
