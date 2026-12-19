@@ -1,51 +1,39 @@
 AddedEffects: {
 	AngelTreads: Efectos de las Pisadas Angelicales
 	AeolusBoots: Efectos de las Botas de Eolo
-	CalamitySupersonic: Efectos del Fajín del Vacío de Statis
-	ThoriumSuperSonic: Efectos de Air Walkers, Survivalist Boots y Weighted Winglets
-	CalamityColossus: Efectos del Amalgama, la Égida Asgardiana y la Muralla de las Deidades
-	ThoriumColossus:
+	NoStack: ", no se acumula con las mejoras"
+	// if this is a problem for grammar in other languages, let me know.
+	CalBerserkerSoul0: "[i:CalamityMod/ElementalGauntlet] Los ataques y proyectiles cuerpo a cuerpo infligen [cbuff:CalamityMod/ElementalMix]"
+	CalBerserkerSoul1: 20% más de daño cuerpo a cuerpo verdadero y +5 de penetración de armadura cuerpo a cuerpo
+	CalSniperSoul0: "[i:CalamityMod/PlanebreakersPouch] 20% menos de consumo de munición, al pulsar [KEY] se intercambian las municiones de tus ranuras de munición"
+	CalConjuristsSoul0: Otorga inmunidad a Llama de Sombra e Irradiado
+	CalConjuristsSoul1: "[i:CalamityMod/Nucleogenesis] Los esbirros infligen diversos efectos negativos y generan chispas dañinas al golpear a los enemigos"
+	CalamityUniverse:
 		'''
-		Efectos de Sweet Vengeance, Obsidian Scale, Terrarium Defender,
-		Phylactery, Heart of Stone y Spiny Shell
+		[i:CalamityMod/Nanotech] Los proyectiles de pícaro crean nanohojas a su paso, los golpes de sigilo invocan nanohaces y chispas al golpear a los enemigos
+		[i:CalamityMod/Nanotech] Los golpes de sigilo roban vida, infligen más daño y otorgan probabilidad de crítico a los golpes sin sigilo durante 10 segundos
+		[i:CalamityMod/EclipseMirror] Los golpes de sigilo solo gastan el 50% de tu sigilo máximo y se generan más rápido
+		[i:CalamityMod/EclipseMirror] Otorga o mejora la capacidad de esquivar ataques, las esquivas restauran sigilo y liberan luz de sol oscuro
 		'''
-	CalamityBerserker: Efectos de la Insignia de Valor y el Guantelete Elemental
-	ThoriumBerserker: Efectos de Rapier Badge
-	CalamityWizard: Efectos del Talismán Etéreo
-	ThoriumWizard: Efectos de Murky Catalyst
-	CalamitySniper: Efectos de la Bolsa del Rompeplanos y el Carcaj de la Nulidad
-	Vagabond: Efectos de Nanotecnología y el Espejo del Eclipse
-	ThoriumSniper: Efectos de Concussive Warhead
-	CalamityConjurist: Efectos de Nucleogénesis
-	ThoriumConjurist: Efectos del Yuma's Pendant y Crystal Scorpion
-	CalamityTrawler: Efectos del Traje de Buceo Abisal
-	CalamityWorldShaper: Efectos del Encantamiento de Arquitecto de Marnita
-	ThoriumUniverse:
-		'''
-		15% más de velocidad de lanzamiento
-		Efectos de Guide to Expert Throwing Volume III,
-		Mermaid Canteen y Deadman's Patch
-		'''
-}
-
-OutlawsEssence: {
-	DisplayName: Esencia del Forajido
-	Tooltip:
-		'''
-		18% más de daño de pícaro
-		5% más de velocidad de proyectil de pícaro
-		5% más de probabilidad de ataque crítico de pícaro
-		'''
+	CalColossusSoul0: "[i:CalamityMod/AsgardianAegis] Otorga la capacidad de embestir con impacto"
+	CalSupersonicSoul0: "[i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] Otorga la capacidad de esquivar ataques con tiempo de recarga, [i:FargowiltasSouls/HallowedPendant] disparando rayos de luz a los enemigos cercanos"
+	CalTrawlerSoul0: "[i:CalamityMod/AbyssalDivingSuit] Convierte al portador en un buzo blindado bajo el agua, otorgando potentes bonificaciones y resistiendo la mayoría de los efectos del abismo"
+	CalWorldshaperSoul0: "[i:CalamityMod/ArchaicPowder] Otorga inmunidad a los bloques que caen y a las trampas de dardos, y 65% de resistencia a todo el daño de las trampas"
+	CalWorldshaperSoul1: "[i:FargowiltasCrossmod/MarniteEnchant] Los láseres golpean a los enemigos cercanos mientras no atacas o mientras usas herramientas"
+	CalDimensionsSoul0: "[i:PanicNecklace] Aumenta la velocidad de movimiento y [i:FargowiltasSouls/HallowedPendant] la duración de la invencibilidad tras recibir daño, [i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] esquivas ataques y [i:FargowiltasSouls/HallowedPendant] contraatacas con tiempo de recarga"
+	CalDimensionsSoul1: "[i:CalamityMod/ArchaicPowder] Otorga resistencia a las trampas y [i:FargowiltasCrossmod/MarniteEnchant] los láseres golpean a los enemigos cercanos mientras no atacas o mientras usas herramientas"
 }
 
 VagabondsSoul: {
 	DisplayName: Alma del Vagabundo
 	Tooltip:
 		'''
-		22% más de daño de pícaro
-		20% más de velocidad de proyectil de pícaro
-		10% más de probabilidad de ataque crítico de pícaro
-		Efectos de Nanotecnología y el Espejo del Eclipse
+		22% más de daño de pícaro y 10% más de probabilidad de crítico de pícaro
+		20% más de velocidad de proyectil de pícaro y +10 de sigilo
+		[i:CalamityMod/Nanotech] Los proyectiles de pícaro crean nanohojas a su paso, los golpes de sigilo invocan nanohaces y chispas al golpear a los enemigos
+		[i:CalamityMod/Nanotech] Los golpes de sigilo roban vida, infligen más daño y otorgan probabilidad de crítico a los golpes sin sigilo durante 10 segundos
+		[i:CalamityMod/EclipseMirror] Los golpes de sigilo solo gastan el 50% de tu sigilo máximo y se generan más rápido
+		[i:CalamityMod/EclipseMirror] Otorga o mejora la capacidad de esquivar ataques, las esquivas restauran sigilo y liberan luz de sol oscuro
 		'''
 }
 
@@ -147,11 +135,6 @@ OphiocordycipitaceaeSprout: {
 PolterplasmicBeacon: {
 	DisplayName: Baliza Polterplasmática
 	Tooltip: Invoca a Polterghast
-}
-
-RedStainedWormFood: {
-	DisplayName: Comida de Gusano Manchada de Rojo
-	Tooltip: Invoca a los Perforadores
 }
 
 RiftofKos: {
@@ -269,8 +252,11 @@ BrandoftheBrimstoneWitch: {
 	DisplayName: Marca de la Bruja de Azufre
 	Tooltip:
 		'''
-		Efectos del Corazón de los Elementos, el Resplandor, la Esponja y el Cáliz del Dios de Sangre
-		Efectos del Núcleo Nebuloso, el Regalo de Yharim, el Corazón de Draedon y la Calamidad
+		Aumenta el daño en un 20%, la regeneración de vida en +2 PV/s, la vida máxima en un 25% y reduce el tiempo de recarga de las pociones de curación en un 25%
+		[i:CalamityMod/Affliction] Otorga a tu equipo +0.5 PV/s de regeneración de vida, +10% de vida máxima, 7% de reducción de daño, 9 de defensa y +10% de daño
+		[i:CalamityMod/ChaliceOfTheBloodGod] El daño recibido se inflige con el tiempo en su lugar, y se reduce al usar pociones de curación
+		[i:CalamityMod/Calamity] Prende en llamas tu cursor, infligiendo un daño inmenso y aplicando Maleficio de Vulnerabilidad
+		[i:CalamityMod/BloodflareCore] Recuperar daño de defensa te cura y [i:CalamityMod/Apollyon] tus golpes críticos infligen [cbuff:CalamityMod/Bane]
 		'''
 }
 
@@ -278,21 +264,23 @@ AerospecEnchant: {
 	DisplayName: Encantamiento de Aerospec
 	Tooltip:
 		'''
-		Gana +5% de probabilidad de ataque crítico y daño de invocación cada vez que uses un salto o doble salto
+		Ganas +5% de probabilidad de ataque crítico y de daño de invocación cada vez que uses un salto o doble salto, hasta un 15%
 		Este bono dura hasta que tus saltos se reinicien o uses una montura
 		'''
 	CritUp: +{0}% de crítico
 	CritReset: -{0}% de crítico
+	WizardEffect: Bonificación de golpes críticos y daño duplicada
 }
 
 MarniteEnchant: {
 	DisplayName: Encantamiento de Arquitecto de Marnita
 	Tooltip:
 		'''
-		10% más de velocidad de colocación y +5 de alcance de colocación de bloques
-		Los láseres golpean enemigos cercanos cuando no atacas o mientras usas herramientas
-		[i:CalamityMod/MarniteRepulsionShield] Efectos del Escudo Repulsor de Marnita
+		25% más de velocidad de colocación y +5 de alcance de colocación de bloques
+		Los láseres golpean a los enemigos cercanos mientras no atacas o mientras usas herramientas
+		[i:CalamityMod/MarniteRepulsionShield] Los enemigos a tu espalda reciben el impacto de púas de luz sólida con gran retroceso
 		'''
+	WizardEffect: Daño y alcance de los láseres aumentados, bonificaciones de colocación duplicadas
 }
 
 DesertProwlerEnchant: {
@@ -305,6 +293,7 @@ DesertProwlerEnchant: {
 		Tanto el salto de carga como la zambullida repelen a los enemigos cercanos
 		Tocar el suelo poco después de una zambullida repele y daña a los enemigos
 		'''
+	WizardEffect: Saltos más fuertes, mayor retroceso y daño
 }
 
 WulfrumEnchant: {
@@ -315,8 +304,9 @@ WulfrumEnchant: {
 		El dron escanea a los enemigos con los que colisiona
 		Escanear enemigos te indica sus debilidades y resistencias a efectos negativos
 		Verde significa debilidad, rojo significa resistencia
-		Los enemigos escaneados también reciben daño plano adicional con el tiempo cuando sufren cualquier efecto negativo
+		Los enemigos escaneados también reciben 15 de daño adicional por segundo cuando sufren cualquier efecto negativo
 		'''
+	WizardEffect: Daño adicional por segundo con efectos negativos aumentado a 50
 }
 
 GaleForce: {
@@ -344,6 +334,7 @@ SnowRuffianEnchant: {
 		Presiona ARRIBA mientras caes lentamente para dirigir tu impulso hacia arriba
 		Presiona ABAJO mientras caes lentamente para acelerar más rápido
 		'''
+	WizardEffect: Mayor potencia de las alas
 }
 
 DaedalusEnchant: {
@@ -354,11 +345,17 @@ DaedalusEnchant: {
 		Tras un segundo en el aire, los ataques se acompañan de poderosas flechas del cielo
 		Recibir un golpe o aterrizar elimina este bono y reduce tu tiempo de vuelo a la mitad
 		'''
+	WizardEffect: Mayor daño, cantidad y velocidad de las flechas
 }
 
 PlagueReaperEnchant: {
 	DisplayName: Encantamiento del Segador de la Plaga
 	Tooltip: Todos los efectos negativos se propagan entre enemigos
+	WizardEffect:
+		'''
+		Los efectos negativos se propagan desde mayor distancia
+		Los enemigos propagan efectos negativos durante más tiempo
+		'''
 }
 
 PlaguebringerEnchant: {
@@ -370,11 +367,13 @@ PlaguebringerEnchant: {
 		Al alcanzar el tamaño máximo, la nube se expande rápidamente y deja de seguirte,
 		permaneciendo en su lugar durante un tiempo.
 		'''
+	WizardEffect: La nube de plaga inflige más daño y carga desde mayor distancia
 }
 
 ReaverEnchant: {
 	DisplayName: Encantamiento del Devastador
 	Tooltip: ""
+	WizardEffect: Defensa y reducción de daño aumentadas a 20 y 24%, mayor regeneración de vida y velocidad de movimiento, mayor daño de espinas y duración del efecto
 }
 
 HydrothermicEnchant: {
@@ -382,9 +381,10 @@ HydrothermicEnchant: {
 	Tooltip:
 		'''
 		Atacar acumula calor
-		Al máximo calor, deja de atacar para ventilarlo, aumentando la reducción de daño hasta un 30% y disparando destellos de caos hacia tu cursor durante hasta 3 segundos
+		Al máximo calor, deja de atacar para ventilarlo, aumentando la reducción de daño hasta un 20% y disparando destellos de caos hacia tu cursor durante hasta 3 segundos
 		Recibir un golpe también ventila el calor, independientemente del nivel de calor
 		'''
+	WizardEffect: El sobrecalentamiento dura más, la reducción de daño aumenta al 30%, mayor daño de los destellos
 }
 
 ElementsForce: {
@@ -392,11 +392,11 @@ ElementsForce: {
 	Tooltip:
 		'''
 		[c/E03131:Modo Magma:]
-		[i:FargowiltasCrossmod/ReaverEnchant] Reducción de daño aumentada un 30% y defensa en 30
 		[i:FargowiltasCrossmod/HydrothermicEnchant] Atacar acumula calor, deja de atacar al máximo calor o recibe un golpe para ventilarlo
-		[i:FargowiltasCrossmod/HydrothermicEnchant] Ventilar calor otorga Furia del Devastador e invoca poderosos destellos de caos durante hasta 3 segundos
+		[i:FargowiltasCrossmod/HydrothermicEnchant] Ventilar calor otorga Rabia del Saqueador e invoca poderosos destellos de caos durante hasta 3 segundos
+		[i:FargowiltasCrossmod/ReaverEnchant] Otorga inmunidad al retroceso, aumenta la defensa en 20, el calor almacenado aumenta la reducción de daño hasta un 30%
 		[c/45A8EF:Modo Ventisca:]
-		[i:FargowiltasCrossmod/ReaverEnchant] Mayor tiempo de vuelo y velocidad, regeneración de vida, velocidad de gancho y tiempo de reutilización de impulso reducido
+		[i:FargowiltasCrossmod/ReaverEnchant] Mayor tiempo de vuelo y velocidad, regeneración de vida, velocidad de gancho y tiempo de recarga de la embestida reducido
 		[i:FargowiltasCrossmod/AerospecEnchant] Otorga hasta +50% de daño cuanto más tiempo lleves en el aire
 		[i:FargowiltasCrossmod/DaedalusEnchant] Tras un segundo en el aire sin recibir golpes, los ataques se acompañan de poderosas flechas del cielo
 		'''
@@ -405,6 +405,7 @@ ElementsForce: {
 UmbraphileEnchant: {
 	DisplayName: Encantamiento Umbráfilo
 	Tooltip: ""
+	WizardEffect: Los murciélagos infligen más daño y curan más
 }
 
 TitanHeartEnchant: {
@@ -415,6 +416,7 @@ TitanHeartEnchant: {
 		Mientras la adrenalina está parcialmente cargada, recibes hasta un 15% de reducción de daño
 		Aumenta tu velocidad de movimiento máxima y aceleración un 5%
 		'''
+	WizardEffect: Reducción de daño duplicada, tasa de carga en tierra aumentada al 100% total
 }
 
 StatigelEnchant: {
@@ -423,8 +425,9 @@ StatigelEnchant: {
 		'''
 		Aumenta tu velocidad máxima
 		Reduce drásticamente tu aceleración y deceleración
-		Gana hasta +35% de daño adicional según la velocidad a la que te mueves
+		Ganas hasta un 25% más de daño según la velocidad a la que te muevas
 		'''
+	WizardEffect: Mayor velocidad máxima, bonificación de daño duplicada
 }
 
 SulphurEnchant: {
@@ -434,6 +437,7 @@ SulphurEnchant: {
 		Otorga un salto de azufre que genera una burbuja de azufre al usarlo
 		La burbuja libera gas dañino cuando la golpeas
 		'''
+	WizardEffect: Los saltos crean 3 burbujas
 }
 
 VictideEnchant: {
@@ -444,13 +448,13 @@ VictideEnchant: {
 		Ganas 4 de defensa mientras los pinchos están unidos a ti
 		Atacar carga los pinchos, que se lanzan hacia afuera cuando dejas de atacar
 		'''
+	WizardEffect: Las púas tienen un ligero efecto de rastreo, infligen más daño y aplican Veneno, defensa aumentada a 10
 }
 
 Lore: {
 	LoreDraedon: {
 		DisplayName: Draedon
 		Tooltip: ""
-		Lore: ""
 	}
 }
 
@@ -461,11 +465,13 @@ FathomSwarmerEnchant: {
 		Invoca un familiar de Pez Pescador que sigue tu ratón
 		La luz del pez pescador ralentiza a los enemigos y sus proyectiles
 		'''
+	WizardEffect: Luz más grande, pez más rápido
 }
 
 AstralEnchant: {
 	DisplayName: Encantamiento Astral
 	Tooltip: Una estela de estrellas astrales dañinas te sigue
+	WizardEffect: Estela más larga, más daño
 }
 
 BrimflameEnchant: {
@@ -479,6 +485,7 @@ BrimflameEnchant: {
 		'''
 	DefenseDown: -{0} de defensa
 	DefenseUp: +{0} de defensa
+	WizardEffect: Consume solo la mitad de tu defensa, pero conserva el efecto de toda tu defensa
 }
 
 MolluskEnchant: {
@@ -489,6 +496,7 @@ MolluskEnchant: {
 		Golpear a un enemigo con el impacto inflige daño masivo y otorga frames de inmunidad
 		Solo entra en tiempo de reutilización al golpear enemigos
 		'''
+	WizardEffect: Más daño, más fotogramas de inmunidad
 }
 
 # This is used to detect and remove lines, not displayed. Must match Cal's localization.
@@ -502,6 +510,7 @@ EmpyreanEnchant: {
 		Los golpes potenciados infligen el doble de daño, curan 20 PV, llenan la rabia y crean estrellas empíreas teledirigidas al colisionar
 		Este efecto tiene un tiempo de reutilización de 12 a 4 segundos, reduciéndose cuanto más rabia tengas
 		'''
+	WizardEffect: Aumenta el daño, la curación y la generación de Furia
 }
 
 Archmage: {

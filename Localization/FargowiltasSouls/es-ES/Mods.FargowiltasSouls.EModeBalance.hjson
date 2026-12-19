@@ -1,6 +1,3 @@
-Nerf: "[c/ff0000:Modo Eternidad: ]"
-Buff: "[c/00ff00:Modo Eternidad: ]"
-Neutral: "[c/ffff00:Modo Eternidad: ]"
 Damage: Daño reducido un {0}%
 DamagePositive: Daño aumentado un {0}%
 Speed: Velocidad reducida un {0}%
@@ -8,35 +5,32 @@ SpeedPositive: Velocidad aumentada un {0}%
 Scale: Tamaño reducido un {0}%
 ScalePositive: Tamaño aumentado un {0}%
 RodofDiscord: El Estado de Caos reduce tu daño, defensa y reducción de daño en un 40%
-ChaosState: Daño, defensa y reducción de daño reducidos en un 40%
-RodofHarmony: Solo se puede obtener tras derrotar a Mutant
+ChaosState: Modo Eternidad: Daño, defensa y reducción de daño reducidos en un 40%
+RodOfHarmony: Solo se puede obtener tras derrotar a Mutant
 Split: Frecuencia de división reducida
-ChlorophyteBullet: Velocidad y duración reducidas
-WaterBolt: No se puede usar hasta derrotar a Esqueletrón
-SpaceGun: No se puede usar hasta derrotar a un jefe maligno
-DemonScythe: Daño y velocidad reducidos un 40% hasta derrotar a un jefe maligno
-HolyDodge: Activar la Esquiva Sagrada reducirá temporalmente tu velocidad de ataque
-FrozenTurtleShell: La barrera congelada reduce ligeramente el daño que infliges
-BrainOfConfusion: Probabilidad de esquiva reducida a la mitad
+EarlyPotionsWrath: Bonificación de daño reducida al 5% hasta derrotar a un jefe del mal
+EarlyPotionsRage: Bonificación de probabilidad de golpe crítico reducida al 5% hasta derrotar a un jefe del mal
+EarlyPotionsInferno: Daño del Infierno reducido en un 60% e inflige ¡En llamas! en lugar del efecto negativo Fuego infernal hasta derrotar a un jefe del mal
+HolyDodge: Tiempo de recarga de la esquiva aumentado a 45 segundos
 ZenithNone: Sin penalizaciones activas
 ZenithHitRate: "Frecuencia de golpe enormemente reducida; mejora al derrotar a: "
 VampireKnives: Tasa de robo de vida reducida cuando tienes más del 50% de vida
-Zapinator: No puede acumular multiplicadores de daño
+Zapinator: No puede recibir multiplicadores de daño aleatorios
 CoinGun: Daño de las Monedas de Platino y Oro muy reducido, daño de las Monedas de Plata ligeramente reducido, y daño de las Monedas de Cobre aumentado
+OOAWaves: Progresión de oleadas de eventos rediseñada, las oleadas sueltan el doble de Medallas del Defensor
 OOASet: La bonificación de conjunto aumenta el daño de invocación mínimo cuando atacas usando otras clases
 MiningHelmet: Aumenta la tasa de aparición del Minero No Muerto
 MoonsDrops: Los jefes y minijefes no sueltan objetos hasta la oleada {0}
 MoonsWaves: Morir reduce el progreso de la oleada
-WhipSpeed: No se beneficia de las bonificaciones de velocidad cuerpo a cuerpo
 WhipStack: El daño de marca tiene un efecto reducido al acumularse
-DefensePrefix: Estadísticas de prefijo ajustadas: defensa reducida antes del Modo Difícil, +5 de vida máxima
-DefensePrefix_HM: Estadísticas de prefijo ajustadas: +5 de vida máxima
+DefensePrefix: Estadísticas de prefijo ajustadas: defensa reducida antes del Modo Difícil
+ArmoredPrefix: Estadísticas de prefijo ajustadas: se cambió defensa por reducción de daño
 ViolentPrefix: Estadísticas de prefijo ajustadas: otorga velocidad de ataque, no velocidad cuerpo a cuerpo
+Ironskin: Bonificación de defensa reducida a 4 antes del Modo Difícil
 ManaPots: No se puede usar durante el Mareo por Maná, pero la restauración aumenta un 50%
 MinionStack: El daño de los súbditos disminuye al invocar más de 3 copias (el efecto se limita a 12)
 SummonMulticlass: El daño de invocación disminuye cuando atacas usando otras clases (excepto en OOA)
-ShadowDodge: Modo Eternidad: Esquivar reducirá tu velocidad de ataque
-IceBarrier: Modo Eternidad: 10% menos de daño
+ShadowDodge: Modo Eternidad: Tiempo de recarga de la esquiva aumentado a 45 segundos
 SwordRework: Animación de giro de la espada ancha rediseñada
 SpearRework: Animación de giro de la lanza rediseñada
 PalladiumPikeRework: Aumenta enormemente la regeneración de vida y cura 1 PV (1/2 segundo de tiempo de reutilización)
@@ -45,19 +39,43 @@ MythrilHalberdRework: Tras no atacar durante 2 segundos, tu siguiente ataque inf
 OrichalcumHalberdRework: Inflige hasta el doble de daño a los enemigos que reciben daño con el tiempo, escalando con la cantidad
 SuperStarCannon: Perforación máxima reducida a 7
 WarmthPotionNerf: Efecto de reducción de daño reducido a la mitad y ahora se aplica tras la mitigación
+FeatherfallPotionNerf: Velocidad máxima de caída reducida mientras mantienes pulsado hacia abajo
 CrossNecklaceNerf: La invencibilidad prolongada no se activa con golpes sucesivos rápidos
 IceBladeFrostburn: El proyectil inflige Quemadura de Escarcha al golpear
-JungleRose: Aumenta la tasa de caída del Fruto de Plantera de los enemigos tipo Atrapador
-StarCloak: 33% de daño de estrella antes del Modo Difícil
+JungleRose: La comida favorita de todos los enemigos de tipo Atrapadora
 WeatherPain: Frecuencia de golpe y perforación aumentadas
-HoundiusShootius: Velocidad de bola de fuego aumentada
 SniperRifle: Inflige hasta el doble de daño a los enemigos cuanto más lejos estén
 ChlorophyteSaber: Proyectiles más rápidos que se ralentizan al golpear
 JackOLanternLauncher: Velocidad del proyectil aumentada un 50%
 GolemFist: Inflige hasta el triple de daño a los enemigos cuanto más extendido esté el puño
 Gladius: Frecuencia de golpe aumentada para igualar la velocidad de giro
 FlowerPow: Cadencia de pétalos triplicada
-PiranhaGun: El daño del proyectil se actualiza dinámicamente
-ProximityMineLauncher: El daño del proyectil se actualiza dinámicamente
+DynamicUpdating: El daño del proyectil se actualiza dinámicamente
 PygmyStaff: Las lanzas ahora pueden perforar una vez
 MedusaHead: Inflige hasta 2.25x de daño cuantos menos enemigos sean golpeados
+AerialBane: Daño contra enemigos aéreos reducido a 1.15x
+ChlorophyteBullet: Rango de rastreo reducido a 0.5x
+SporeSac: Fotogramas de inmunidad de proyectiles mejorados
+AvengerEmblem: Bonificación de daño aumentada en un 3%
+AmethystStaff: Los rayos son más rápidos y rebotan hacia los enemigos
+TopazStaff: Los golpes críticos causan una explosión, mayor probabilidad base de golpe crítico
+SapphireStaff: Dispara rayos rápidamente en abanico
+EmeraldStaff: Dispara un rayo grande con fuerte retroceso y perforación
+AmberStaff: Los rayos regresan como un búmeran
+RubyStaff: Los rayos se dividen por la mitad pasado un tiempo
+MeleeDamageBugFix: Se arregló que los proyectiles no infligían daño cuerpo a cuerpo
+VortexSet: El sigilo dura hasta 7 segundos antes de entrar en tiempo de recarga
+NebulaSet: Mayor tiempo de recarga de aparición de potenciadores de beneficios
+PossessedHatchet: Rebota en los enemigos y entre ellos
+BetsysCurse: Menor efectividad y duración de la Maldición de Betsy
+ScourgeoftheCorruptor: Los Mordiscos del Devorador que rozan a un enemigo a corta distancia se dividen prematuramente en Devoradores diminutos
+BookofSkulls: Las calaveras atraviesan bloques mientras rastrean a un enemigo
+AntiSpam: Los proyectiles controlados golpean más rápido
+Tipsy: El beneficio Achispado reduce además la defensa en 2
+SkyFracture: Mayor velocidad de proyectil
+FlameburstSentry: Prioriza objetivos aéreos, mayor precisión de proyectil
+TitaniumMelee: +25% de velocidad de ataque durante 4 segundos tras recibir daño
+AdamantiteMelee: +5% de velocidad de ataque al golpear, hasta un 25%, que decae con el tiempo
+ImprovedGroundMinion: Mejor comportamiento de selección de objetivos de los súbditos
+ManaRegenPotion: Parte del efecto ahora se otorga por defecto
+Cutlass: Los golpes lanzan un alfanje fantasmal

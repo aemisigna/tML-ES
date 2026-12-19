@@ -1,5 +1,3 @@
-MasochistModeUnlocked: "{$Mods.FargowiltasSouls.Items.Masochist.DisplayName} surge con un nuevo poder...!"
-
 WorldUpdatingSystem: {
 	EternityOn: ¡Modo Eternidad activado!
 	EternityOff: Modo Eternidad desactivado.
@@ -12,9 +10,26 @@ WorldUpdatingSystem: {
 	BloodMoonCancel: La Luna de Sangre cambió de opinión y se fue...
 	ShiftingSands: La arena está cambiando debajo de ti...
 	MightyFoe: Un enemigo poderoso se acerca...
+	TavernkeepPortal: Una energía repugnante irradia cerca...
+}
+
+VagrantSoul: {
+	VagrantSoul1: El espíritu se aleja apresuradamente, dejando susurros a su paso...
+	VagrantSoul2: Un estruendo resuena desde la pirámide...
+}
+
+WorldGen: {
+	Pyramid: Enterrando un sarcófago
+	SquirrelWorkshop: Construyendo un escondite
+	SnatcherDen: Excavando madrigueras
 }
 
 Revived: ¡Has sido revivido!
+NoMusic1: ¡No se encontró el Fargo's Music Mod!
+NoMusic2: ¡Instala el Fargo's Music Mod para disfrutar de la experiencia completa!
+NoDLC1: Detectamos que estás jugando Fargo's Souls Mod junto con {0}.
+NoDLC2: ¡Se recomienda usar el mod «Fargo's Souls DLC» para obtener compatibilidad y contenido entre estos mods!
 Wiki: ¡Consulta la Wiki oficial de Fargo en [c/3989FF:https://fargosmods.wiki.gg]!
 PatreonNameEffect: Tus efectos especiales de Patreon están activos
 MoonsDeathPenalty: El progreso de la ola ha regresado!
+DolvanSorry: Lo siento

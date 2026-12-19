@@ -1,54 +1,54 @@
 CalamitySoulHeader: Soul of Calamity
 VagabondsSoulHeader: Vagabond's Soul
-NanotechEffect: Nanotech
-EclipseMirrorEffect: Eclipse Mirror
+NanotechEffect: Nanobeams and Nanosparks
+EclipseMirrorEffect: Eclipse Dodge
 AmalgamEffect: The Amalgam
-AsgardianAegisEffect: Asgardian Aegis
+AsgardianAegisEffect: Asgardian Dash
 RampartofDeitiesEffect: Rampart of Deities
-ElementalGauntletEffect: Elemental Gauntlet
+ElementalGauntletEffect: Elemental Mix
 EtherealTalismanEffect: Ethereal Talisman
 CalamitySniperHeader: Calamity Sniper's Soul
 ElementalQuiverEffect: Elemental Quiver
 QuiverofNihilityEffect: Quiver of Nihility
-NucleogenesisEffect: Nucleogenesis
+NucleogenesisEffect: Nucleogenesis Debuffs
 StatisVoidSashEffect: Statis' Void Sash
-AbyssalDivingSuitEffect: Abyssal Diving Suit
+AbyssalDivingSuitEffect: Abyssal Diving
 BrandoftheBrimstoneWitchHeader: "{$Mods.FargowiltasCrossmod.Items.BrandoftheBrimstoneWitch.DisplayName}"
 HeartoftheElementsEffect: Heart of the Elements
 OccultSkullCrownEffect: Occult Skull Crown
 PurityEffect: Radiance
 TheSpongeEffect: The Sponge
-ChaliceOfTheBloodGodEffect: Chalice of the Blood God
+ChaliceOfTheBloodGodEffect: Chalice Health Drain
 NebulousCoreEffect: Nebulous Core
 YharimsGiftEffect: "{$Mods.CalamityMod.Items.Accessories.YharimsGift.DisplayName}"
 DraedonsHeartEffect: Draedons Heart
-CalamityEffect: "{$Mods.CalamityMod.Items.Accessories.Calamity.DisplayName}"
+CalamityEffect: Calamity Cursor
 // gale
 GaleHeader: Force of the Gale
-SnowRuffianEffect: Better Gliding
+SnowRuffianEffect: Ruffian Gliding
 GaleSlowfallEffect: Slowfall
 StatigelEffect: Statigel Movement
-SulphurEffect: Bubble Jump
-VictideEffect: Urchin Spikes
+SulphurEffect: Sulphurous Jump
+VictideEffect: Victide Spikes
 GaleSpineEffect: Spines
-DesertProwlerEffect: Charge Jump
-GaleJumpEffect: Infinite Jumps
+DesertProwlerEffect: Prowler Charge Jump
+GaleJumpEffect: Gale Infinite Jumps
 // elements
 ElementsHeader: Force of the Elements
 DaedalusEffect: Daedalus Arrows
 ReaverEffect: Reaver Stats
-HydrothermicEffect: Overheat
-AerospecJumpEffect: Aerospec Effect
+HydrothermicEffect: Hydrothermic Overheat
+AerospecJumpEffect: Aerospec Crits
 // world shaper
 MarniteRepulsionEffect: Marnite Repulsion
 MarniteLasersEffect: Marnite Lasers
 // others
 WulfrumEffect: Wulfrum Drone
-PlaguebringerEffect: Plague Cloud
-PlagueReaperEffect: Debuff Spread
+PlaguebringerEffect: Plaguebringer Clouds
+PlagueReaperEffect: Plague Reaper Spreading
 TitanHeartEffect: Titan Size
-UmbraphileEffect: Bat Mode
-FathomSwarmerEffect: Angler Fish
+UmbraphileEffect: Umbraphile Bat Swarm
+FathomSwarmerEffect: Fathom Swarmer Anglerfish
 BrimflameEffect: Brimflame Burst
 MolluskEffect: Mollusk Slam
-EmpyreanEffect: Empowered Hits
+EmpyreanEffect: Empyrean Empowerment

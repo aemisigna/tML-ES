@@ -1,0 +1,1633 @@
+AltarExterminator: {
+	DisplayName: Exterminador de altares
+	Tooltip:
+		'''
+		Destruye todos los Altares demoníacos y Altares carmesí naturales
+		'También conocido como el Forjaespectros 200'
+		'''
+}
+
+AutoHouse: {
+	DisplayName: InstaCasa
+	Tooltip: Coloca una casa para PNJ al instante
+}
+
+BoomShuriken: {
+	DisplayName: Shuriken Explosivo
+	Tooltip:
+		'''
+		Explota al instante al golpear el terreno, rompiendo bloques
+		Usa el poder de minado de tu mejor pico
+		La velocidad de lanzamiento aumenta con la velocidad de minado de tu mejor pico y otras bonificaciones de velocidad de minado
+		'¡La forma más rápida de cavar a través de cualquier cosa siempre es volarla!'
+		'''
+}
+
+CityBuster: {
+	DisplayName: Destructor de Ciudades
+	Tooltip:
+		'''
+		Destruye bloques en un área de 128x128 sobre la bomba
+		Usa el poder de minería de tu mejor pico
+		Tiene una mecha de 10 segundos. Se puede desactivar con <right>
+		Úsalo bajo tu propia responsabilidad.
+		'''
+}
+
+GraveBuster: {
+	DisplayName: Destructor de Tumbas
+	Tooltip: Destruye las lápidas en un área de 360x360
+}
+
+HalfInstavator: {
+	DisplayName: Medio InstaPozo
+	Tooltip:
+		'''
+		Suelta una bomba que crea medio pozo al Infierno al instante
+		No cavará por debajo de cierta profundidad
+		Usa el poder de minería de tu mejor pico
+		Úsalo bajo tu propia responsabilidad
+		'''
+}
+
+InstaBridge: {
+	DisplayName: InstaPuente
+	Tooltip:
+		'''
+		Crea un puente de plataformas en tu cursor sin límite de longitud
+		No romperá ningún bloque y se detiene al chocar con un bloque sólido
+		'''
+}
+
+InstaTrack: {
+	DisplayName: InstaVía
+	Tooltip:
+		'''
+		Crea una vía de vagoneta en tu cursor sin límite de longitud
+		No romperá ningún bloque y se detiene al chocar con un bloque sólido
+		'''
+}
+
+Instavator: {
+	DisplayName: InstaPozo
+	Tooltip:
+		'''
+		Suelta una bomba que crea un pozo al Infierno al instante
+		Usa el poder de minería de tu mejor pico
+		Úsalo bajo tu propia responsabilidad
+		'''
+}
+
+LihzahrdInstactuationBomb: {
+	DisplayName: Bomba InstaActuadora de lihzahrd
+	Tooltip:
+		'''
+		Despeja un espacio alrededor del Altar de lihzahrd cuando se usa frente a él
+		Actúa sobre el Ladrillo de lihzahrd y destruye los demás bloques
+		Solo funciona en el Templo de la selva y tras derrotar a Plantera
+		'''
+}
+
+MiniInstaBridge: {
+	DisplayName: Mini InstaPuente
+	Tooltip:
+		'''
+		Crea un puente de plataformas de hasta 400 bloques de largo en tu cursor
+		No romperá ningún bloque y se detiene al chocar con un bloque sólido
+		'''
+}
+
+ObsidianInstaBridge: {
+	DisplayName: InstaPuente de obsidiana
+	Tooltip:
+		'''
+		Crea un puente de plataformas de obsidiana en tu cursor sin límite de longitud
+		No romperá ningún bloque y se detiene al chocar con un bloque sólido
+		'''
+}
+
+OmniBridgifier: {
+	DisplayName: Omni-Puentificador
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Mejora la plataforma sobre la que estás para usar Omniestaciones
+		¡NO construye una plataforma!
+		'''
+}
+
+OmniBridgifier2: {
+	DisplayName: Omni-Puentificador
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Mejora la plataforma sobre la que estás para usar Omniestaciones
+		¡NO construye una plataforma!
+		'''
+}
+
+BattleCry: {
+	DisplayName: Cuerno de batalla
+	Tooltip:
+		'''
+		Clic izquierdo para alternar tasas de aparición aumentadas
+		Clic derecho para alternar tasas de aparición reducidas
+		Efecto reducido durante los eventos
+		No se acumula con [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
+		También se puede alternar entre modos haciendo clic derecho sobre el objeto en el inventario
+		'''
+	Battle: Batalla
+	Calming: Calma
+	Activated: activado
+	Deactivated: desactivado
+	// {Battle / Calming} Cry {activated / deactivated} for {playerName}{punctuation}
+	CryText: Grito de {0} {1} para {2}{3}
+}
+
+DeathFruit: {
+	DisplayName: Fruta de la Muerte
+	Tooltip:
+		'''
+		[c/ff0000:Objeto de depuración]
+		Clic izquierdo para reducir en 1 la cantidad de Cristales de vida, o de Frutas de la vida si tienes alguna
+		Si ambos son 0, reduce la salud máxima base en 20, hasta un mínimo de 20
+		Clic derecho para revertir 1 uso del último efecto; de lo contrario, elimina todas las Frutas de la vida
+		'''
+}
+
+InstantResearch: {
+	DisplayName: Investigación Instantánea
+	Tooltip:
+		'''
+		[c/ff0000:Objeto de depuración]
+		Investiga todo
+		'''
+	ResearchText: se investigaron {0} objetos
+}
+
+MapViewer: {
+	DisplayName: El Mapa del Antiguo Maestro de los Grandes Ancestros del Rey Perdido
+	Tooltip:
+		'''
+		Revela todo el mapa
+		Solo revela una pequeña parte del mapa en multijugador
+		'''
+}
+
+ModeToggle: {
+	DisplayName: Ficha del Mundo
+	Tooltip:
+		'''
+		Alterna entre los modos de dificultad con clic izquierdo
+		Activa el Modo Viaje con clic derecho (puede causar problemas en multijugador)
+		'''
+	Journey: ¡Ahora está activado el Modo Viaje!
+	Normal: ¡Ahora está activado el Modo Normal!
+	Expert: ¡Ahora está activado el Modo Experto!
+	Master: ¡Ahora está activado el Modo Maestro!
+}
+
+PortableSundial: {
+	DisplayName: Reloj de sol portátil
+	Tooltip:
+		'''
+		Clic izquierdo para cambiar la hora al instante
+		La hora alterna entre el amanecer, el mediodía, el anochecer y la medianoche
+		Clic derecho para activar el efecto del Reloj de sol encantado
+		El tiempo de recarga del efecto del Reloj de sol encantado es de 1 día
+		Velocidad de uso más lenta cuando hay un jefe vivo
+		Pasar al amanecer reiniciará la tienda del Mercader ambulante
+		'''
+}
+
+PylonCleaner: {
+	DisplayName: Limpiador de Torres
+	Tooltip:
+		'''
+		Purifica el área alrededor de cada torre
+		Usará Solución azul en la Torre sagrada y Solución verde en las demás
+		'''
+}
+
+SuperDummy: {
+	DisplayName: Súper Muñeco
+	Tooltip:
+		'''
+		Genera un súper muñeco en tu cursor
+		Los súbditos y los proyectiles teledirigidos pueden detectarlo, y puede activar efectos al golpear
+		<right> para eliminar todos los súper muñecos generados
+		Puede generar hasta 50 súper muñecos a la vez
+		Los súper muñecos se desactivan durante las peleas de jefes
+		'''
+}
+
+CorruptRenewal: {
+	DisplayName: Renovación de la Corrupción
+	Tooltip: Corrompe un gran radio
+}
+
+CorruptRenewalSupreme: {
+	DisplayName: Renovación de la Corrupción Suprema
+	Tooltip: Corrompe el mundo entero
+}
+
+CrimsonRenewal: {
+	DisplayName: Renovación del Carmesí
+	Tooltip: Extiende el Carmesí por un gran radio
+}
+
+CrimsonRenewalSupreme: {
+	DisplayName: Renovación del Carmesí Suprema
+	Tooltip: Extiende el Carmesí por el mundo entero
+}
+
+HallowRenewal: {
+	DisplayName: Renovación de la Bendición
+	Tooltip: Consagra un gran radio
+}
+
+HallowRenewalSupreme: {
+	DisplayName: Renovación de la Bendición Suprema
+	Tooltip: Consagra el mundo entero
+}
+
+MushroomRenewal: {
+	DisplayName: Renovación de Hongos
+	Tooltip: Llena de hongos un gran radio
+}
+
+MushroomRenewalSupreme: {
+	DisplayName: Renovación de Hongos Suprema
+	Tooltip: Llena de hongos el mundo entero
+}
+
+PurityRenewal: {
+	DisplayName: Renovación de la Pureza
+	Tooltip: Purifica un gran radio
+}
+
+PurityRenewalSupreme: {
+	DisplayName: Renovación de la Pureza Suprema
+	Tooltip: Purifica el mundo entero
+}
+
+SnowRenewal: {
+	DisplayName: Renovación de Nieve
+	Tooltip: Cubre de nieve un gran radio
+}
+
+SnowRenewalSupreme: {
+	DisplayName: Renovación de Nieve Suprema
+	Tooltip: Cubre de nieve el mundo entero
+}
+
+SandRenewal: {
+	DisplayName: Renovación del Desierto
+	Tooltip: Cubre de arena un gran radio
+}
+
+SandRenewalSupreme: {
+	DisplayName: Renovación del Desierto Suprema
+	Tooltip: Cubre de arena el mundo entero
+}
+
+DirtRenewal: {
+	DisplayName: Renovación del Bosque
+	Tooltip: Cubre de tierra un gran radio
+}
+
+DirtRenewalSupreme: {
+	DisplayName: Renovación del Bosque Suprema
+	Tooltip: Cubre de tierra el mundo entero
+}
+
+Anemometer: {
+	DisplayName: Anemómetro
+	Tooltip: Inicia un Día ventoso
+}
+
+BatteredClub: {
+	DisplayName: Garrote desgastado
+	Tooltip: Invoca al Ogro
+}
+
+BetsyEgg: {
+	DisplayName: Huevo de dragón antiguo
+	Tooltip:
+		'''
+		Invoca a Betsy
+		Solo se puede usar cerca de un Soporte del Cristal de Eternia
+		'''
+}
+
+FestiveOrnament: {
+	DisplayName: Adorno festivo
+	Tooltip:
+		'''
+		Invoca a Gritoeterno
+		Solo se puede usar de noche
+		'''
+}
+
+ForbiddenScarab: {
+	DisplayName: Escarabajo prohibido
+	Tooltip: Inicia una Tormenta de arena
+}
+
+ForbiddenTome: {
+	DisplayName: Tomo prohibido
+	Tooltip: Invoca a un Mago negro
+}
+
+HeadofMan: {
+	DisplayName: Cabeza de hombre
+	Tooltip:
+		'''
+		Invoca al Caballero sin cabeza
+		Solo se puede usar de noche
+		'''
+}
+
+IceKingsRemains: {
+	DisplayName: Restos del Rey del Hielo
+	Tooltip:
+		'''
+		Invoca a la Reina de Hielo
+		Solo se puede usar de noche
+		'''
+}
+
+MartianMemoryStick: {
+	DisplayName: Memoria USB marciana
+	Tooltip: Invoca al Platillo marciano
+}
+
+MatsuriLantern: {
+	DisplayName: Farolillo Matsuri
+	Tooltip: Convierte cada noche en una Noche de los farolillos cuando es posible
+}
+
+NaughtyList: {
+	DisplayName: Lista de traviesos
+	Tooltip:
+		'''
+		Invoca a Papá-NK1
+		Solo se puede usar de noche
+		'''
+}
+
+PartyInvite: {
+	DisplayName: Invitación de fiesta
+	Tooltip:
+		'''
+		¡Inicia una Fiesta!
+		Necesita al menos 5 PNJ del pueblo para usarse
+		'''
+}
+
+PillarSummon: {
+	DisplayName: Portal del Forastero
+	Tooltip: Invoca los Pilares Celestiales
+}
+
+RunawayProbe: {
+	DisplayName: Sonda fugitiva
+	Tooltip: Inicia la invasión marciana
+}
+
+SlimyBarometer: {
+	DisplayName: Barómetro baboso
+	Tooltip: Inicia la Lluvia de slime
+}
+
+SpentLantern: {
+	DisplayName: Farolillo gastado
+	Tooltip: Desactiva el efecto del Farolillo Matsuri
+}
+
+SpookyBranch: {
+	DisplayName: Rama espeluznante
+	Tooltip:
+		'''
+		Invoca al Árbol de luto
+		Solo se puede usar de noche
+		'''
+}
+
+SuspiciousLookingScythe: {
+	DisplayName: Guadaña de aspecto sospechoso
+	Tooltip:
+		'''
+		Invoca al Rey calabaza
+		Solo se puede usar de noche
+		'''
+}
+
+WeatherBalloon: {
+	DisplayName: Globo meteorológico
+	Tooltip: Inicia una Tormenta eléctrica
+}
+
+AmalgamatedSkull: {
+	DisplayName: Cráneo amalgamado
+	Tooltip: Aumenta enormemente la tasa de aparición de esqueletos artilleros de la mazmorra
+}
+
+AmalgamatedSpirit: {
+	DisplayName: Espíritu amalgamado
+	Tooltip: Aumenta enormemente la tasa de aparición de esqueletos magos de la mazmorra
+}
+
+AthenianIdol: {
+	DisplayName: Ídolo ateniense
+	Tooltip: Aumenta enormemente la tasa de aparición de Medusas
+}
+
+AttractiveOre: {
+	DisplayName: Mineral atractivo
+	Tooltip: Aumenta enormemente la tasa de aparición de Mineros no muertos
+}
+
+BloodSushiPlatter: {
+	DisplayName: Bandeja de sushi de sangre
+	Tooltip:
+		'''
+		Invoca al Nautilo terrible
+		Solo se puede usar durante la Luna de Sangre
+		'''
+}
+
+BloodUrchin: {
+	DisplayName: Erizo de sangre
+	Tooltip:
+		'''
+		Invoca a una Anguila de sangre
+		Solo se puede usar durante la Luna de Sangre
+		'''
+}
+
+CloudSnack: {
+	DisplayName: Aperitivo de nube
+	Tooltip: Aumenta enormemente la tasa de aparición de Guivernos
+}
+
+ClownLicense: {
+	DisplayName: Licencia de payaso
+	Tooltip: Aumenta enormemente la tasa de aparición de Payasos
+}
+
+CoreoftheFrostCore: {
+	DisplayName: Núcleo del Núcleo congelado
+	Tooltip: Aumenta enormemente la tasa de aparición de Gólems de hielo
+}
+
+CorruptChest: {
+	DisplayName: Cofre corrupto
+	Tooltip: Invoca a un Cofre falso corrupto
+}
+
+CrimsonChest: {
+	DisplayName: Cofre carmesí
+	Tooltip: Invoca a un Cofre falso carmesí
+}
+
+DemonicPlushie: {
+	DisplayName: Peluche demoníaco
+	Tooltip: Aumenta enormemente la tasa de aparición de Diablos rojos
+}
+
+DilutedRainbowMatter: {
+	DisplayName: Materia de arcoíris diluida
+	Tooltip: Aumenta enormemente la tasa de aparición de Slimes arcoíris
+}
+
+Eggplant: {
+	DisplayName: Berenjena
+	Tooltip: Aumenta enormemente la tasa de aparición de Doctor Látigo
+}
+
+ForbiddenForbiddenFragment: {
+	DisplayName: Fragmento prohibido prohibido
+	Tooltip: Aumenta enormemente la tasa de aparición de Elementales de arena
+}
+
+GnomeHat: {
+	DisplayName: Sombrero de gnomo
+	Tooltip: Aumenta enormemente la tasa de aparición de Gnomos
+}
+
+GoblinScrap: {
+	DisplayName: Galletas de Duende explorador
+	Tooltip: Aumenta enormemente la tasa de aparición de Duendes exploradores
+}
+
+GrandCross: {
+	DisplayName: Gran cruz
+	Tooltip: Aumenta enormemente la tasa de aparición de Paladines
+}
+
+HallowChest: {
+	DisplayName: Cofre sagrado
+	Tooltip: Invoca a un Cofre falso sagrado
+}
+
+HeartChocolate: {
+	DisplayName: Chocolate de corazón
+	Tooltip: Aumenta enormemente la tasa de aparición de Niñas perdidas
+}
+
+HemoclawCrab: {
+	DisplayName: Cangrejo hemogarra
+	Tooltip: Invoca a un Tiburón hemoduende o a una Anguila de sangre al usarse como cebo durante una Luna de Sangre
+}
+
+HolyGrail: {
+	DisplayName: Santo Grial
+	Tooltip: Aumenta enormemente la tasa de aparición de Tim
+}
+
+JungleChest: {
+	DisplayName: Cofre de la selva
+	Tooltip: Invoca a un Cofre falso de la selva
+}
+
+LeesHeadband: {
+	DisplayName: Cinta de Lee
+	Tooltip: Aumenta enormemente la tasa de aparición de Hueso Lee
+}
+
+MothLamp: {
+	DisplayName: Lámpara de polillas
+	Tooltip: Aumenta enormemente la tasa de aparición de Polillas
+}
+
+MothronEgg: {
+	DisplayName: Huevo de Polillón
+	Tooltip: Aumenta enormemente la tasa de aparición de Polillón
+}
+
+Pincushion: {
+	DisplayName: Alfiletero
+	Tooltip: Aumenta enormemente la tasa de aparición de Cabezaclavo
+}
+
+PinkSlimeCrown: {
+	DisplayName: Tiara de slime rosa
+	Tooltip: Aumenta enormemente la tasa de aparición de Slimes rosas
+}
+
+PirateFlag: {
+	DisplayName: Bandera pirata
+	Tooltip: Aumenta enormemente la tasa de aparición de Capitanes piratas
+}
+
+PlunderedBooty: {
+	DisplayName: Botín saqueado
+	Tooltip: Invoca al Holandés volador
+}
+
+RuneOrb: {
+	DisplayName: Orbe rúnico
+	Tooltip: Aumenta enormemente la tasa de aparición de Magos rúnicos
+}
+
+ShadowflameIdol: {
+	DisplayName: Ídolo de llama sombría
+	Tooltip: Aumenta enormemente la tasa de aparición de Duendes brujos
+}
+
+SlimyLockBox: {
+	DisplayName: Cerradura babosa
+	Tooltip: Aumenta enormemente la tasa de aparición de Slimes de las mazmorras
+}
+
+SuspiciousLookingChest: {
+	DisplayName: Cofre de aspecto sospechoso
+	Tooltip:
+		'''
+		Invoca a un Cofre falso
+		Invoca a un Cofre falso de hielo cuando se usa en el bioma de nieve
+		'''
+	HardmodeLock: Solo se puede usar en modo Difícil
+}
+
+SuspiciousLookingLure: {
+	DisplayName: Señuelo de aspecto sospechoso
+	Tooltip: Invoca a un Tritón zombi o a un Pez ojo errante al usarse como cebo durante una Luna de Sangre
+}
+
+CultistSummon: {
+	DisplayName: Posesión del Fanático
+	Tooltip:
+		'''
+		Invoca al Sectario lunático
+		No genera los pilares si ya se ha derrotado al Sectario lunático antes
+		'''
+}
+
+FleshyDoll: {
+	DisplayName: Muñeco del Guía y caja de cerillas
+	Tooltip:
+		'''
+		Invoca al Muro carnoso
+		Asegúrate de usarlo en el Inframundo
+		'''
+}
+
+PlanterasFruit: {
+	DisplayName: Fruto de Plantera
+	Tooltip: Invoca a Plantera
+}
+
+PrismaticPrimrose: {
+	DisplayName: Prímula prismática
+	Tooltip: Invoca a la Emperatriz de la luz
+}
+
+SuspiciousSkull: {
+	DisplayName: Cráneo sospechoso
+	Tooltip:
+		'''
+		Invoca a Esqueletrón sin matar al Sastre
+		Invoca al Guardián de la mazmorra durante el día
+		'''
+}
+
+EnergizerBee: {
+	DisplayName: Energizante zumbón
+	Tooltip:
+		'''
+		Se forma tras usar 10 Larvas coronadas
+		'Huele a que sabe a miel'
+		'''
+}
+
+EnergizerBetsy: {
+	DisplayName: Energizante Draco
+	Tooltip:
+		'''
+		Se forma tras usar 10 Bandejas de huevos de dragón
+		'Sientes que has esperado tres mil años'
+		'''
+}
+
+EnergizerBrain: {
+	DisplayName: Energizante sesudo
+	Tooltip:
+		'''
+		Se forma tras usar 10 Tormentas cerebrales
+		'Sigues sintiéndote tonto'
+		'''
+}
+
+EnergizerCultist: {
+	DisplayName: Energizante demente
+	Tooltip:
+		'''
+		Se forma tras usar 10 Locuras del Fanático
+		'Probablemente estés loco'
+		'''
+}
+
+EnergizerDarkMage: {
+	DisplayName: Energizante misterioso
+	Tooltip:
+		'''
+		Se forma tras usar 10 Tomos realmente prohibidos
+		'Sientes que has esperado mil años'
+		'''
+}
+
+EnergizerDeer: {
+	DisplayName: Energizante cervato
+	Tooltip:
+		'''
+		Se forma tras usar 10 Amalgamaciones de ciervo
+		'Te da hambre'
+		'''
+}
+
+EnergizerDestroy: {
+	DisplayName: Energizante destructivo
+	Tooltip:
+		'''
+		Se forma tras usar 10 Actuadores sísmicos
+		'Te dan ganas de romper a unos cuantos críos'
+		'''
+}
+
+EnergizerDG: {
+	DisplayName: Energizante extrahuesudo
+	Tooltip:
+		'''
+		Se forma tras usar 10 Collares de cadena de calaveras
+		'Te recuerda a una vaca malvada'
+		'''
+}
+
+EnergizerEmpress: {
+	DisplayName: Energizante de hada
+	Tooltip:
+		'''
+		Se forma tras usar 10 Tarros de crisopas
+		'Usa protección ocular al mirarlo'
+		'''
+}
+
+EnergizerEye: {
+	DisplayName: Energizante óptico
+	Tooltip:
+		'''
+		Se forma tras usar 10 Ojalgamaciones
+		'Sientes que te está observando'
+		'''
+}
+
+EnergizerFish: {
+	DisplayName: Energizante pescadoso
+	Tooltip:
+		'''
+		Se forma tras usar 10 Grupos de gusanos de trufa
+		'Te sientes satisfecho'
+		'''
+}
+
+EnergizerGolem: {
+	DisplayName: Energizante de lihzahrd
+	Tooltip:
+		'''
+		Se forma tras usar 10 Celdas de energía rúnicas
+		'Ojalá se escribiera "lagarto"'
+		'''
+}
+
+EnergizerMoon: {
+	DisplayName: Energizante lunar
+	Tooltip:
+		'''
+		Se forma tras usar 10 Inscripciones rúnicas
+		'Disfrutas del queso'
+		'''
+}
+
+EnergizerPlant: {
+	DisplayName: Energizante frondoso
+	Tooltip:
+		'''
+		Se forma tras usar 10 Corazones de la selva
+		'Ser una hoja suena divertido'
+		'''
+}
+
+EnergizerPrime: {
+	DisplayName: Energizante Prime
+	Tooltip:
+		'''
+		Se forma tras usar 10 Chips de control primigenios
+		'Te sientes como un nuevo tú'
+		'''
+}
+
+EnergizerQueenSlime: {
+	DisplayName: Energizante cristalino
+	Tooltip:
+		'''
+		Se forma tras usar 10 Gelatinas sobrecargadas
+		'Se siente muy baboso'
+		'''
+}
+
+EnergizerSkele: {
+	DisplayName: Energizante huesudo
+	Tooltip:
+		'''
+		Se forma tras usar 10 Collares de cadena de calaveras
+		'Te recuerda a una vaca'
+		'''
+}
+
+EnergizerSlime: {
+	DisplayName: Energizante baboso
+	Tooltip:
+		'''
+		Se forma tras usar 10 Órdenes reales personales
+		'Se siente un poco baboso'
+		'''
+}
+
+EnergizerTwins: {
+	DisplayName: Energizante fraternal
+	Tooltip:
+		'''
+		Se forma tras usar 10 Lentes omnifocales
+		'Ojalá tuvieras más'
+		'''
+}
+
+EnergizerWall: {
+	DisplayName: Energizante murete
+	Tooltip:
+		'''
+		Se forma tras usar 10 Fardos de muñecos
+		'Te sientes claustrofóbico'
+		'''
+}
+
+EnergizerWorm: {
+	DisplayName: Energizante gusaniento
+	Tooltip:
+		'''
+		Se forma tras usar 10 Pollos gusano
+		'Es un poco blandito'
+		'''
+}
+
+OverloadBee: {
+	DisplayName: Larva coronada
+	Tooltip: Invoca a una Abeja reina energizada
+}
+
+OverloadBetsy: {
+	DisplayName: Bandeja de huevos de dragón
+	Tooltip: Invoca a una Betsy energizada
+}
+
+OverloadBrain: {
+	DisplayName: Tormenta cerebral
+	Tooltip: Invoca a un Cerebro de Cthulhu energizado
+}
+
+OverloadCultist: {
+	DisplayName: Locura del Fanático
+	Tooltip: Invoca a un Sectario lunático energizado
+}
+
+OverloadDarkMage: {
+	DisplayName: Tomo realmente prohibido
+	Tooltip: Invoca a un Mago negro energizado
+}
+
+OverloadDeer: {
+	DisplayName: Amalgamación de ciervo
+	Tooltip: Invoca a un Ciervíclope energizado
+}
+
+OverloadDestroyer: {
+	DisplayName: Serpiente mecánica
+	Tooltip: Invoca a un Destructor energizado
+}
+
+OverloadEmpress: {
+	DisplayName: Tarro de crisopas
+	Tooltip: Invoca a una Emperatriz de la luz energizada
+}
+
+Overloader: {
+	DisplayName: Sobrecargador
+	Tooltip:
+		'''
+		Se usa para fabricar invocaciones energizadas
+		Al usarse, se consumirán todas las invocaciones del montón, hasta 10
+		Cuantas más se consuman, más fuerte será el jefe
+		El jefe limita tu movimiento al nivel correspondiente
+		Soltará 5 Bolsas del tesoro por cada objeto consumido
+		Soltará 1 Trofeo por cada 3 objetos consumidos
+		Soltará 1 Energizante por cada 10 objetos consumidos
+		'''
+}
+
+OverloaderRewards:
+	'''
+	Al usarse, se consumirán todas las invocaciones del montón, hasta 10
+	Cuantas más se consuman, más fuerte será el jefe
+	El jefe limita tu movimiento al nivel correspondiente
+	Al ser derrotado, el jefe soltará {0} bolsas del tesoro, {1} {^1:trofeo;trofeos} y {2} {^2:energizante;energizantes} (las recompensas aumentan con el tamaño del montón)
+	'''
+
+OverloadEye: {
+	DisplayName: Ojalgamación
+	Tooltip: Invoca a un Ojo de Cthulhu energizado
+}
+
+OverloadFish: {
+	DisplayName: Lata de gusanos de trufa
+	Tooltip: Invoca a un Duque Fishron energizado
+}
+
+OverloadGolem: {
+	DisplayName: Celda de energía rúnica
+	Tooltip: Invoca a un Gólem energizado
+}
+
+OverloadMoon: {
+	DisplayName: Inscripción rúnica
+	Tooltip: Invoca a un Señor de la Luna energizado
+}
+
+OverloadPlant: {
+	DisplayName: Corazón de la selva
+	Tooltip: Invoca a una Plantera energizada
+}
+
+OverloadPrime: {
+	DisplayName: Chip de control primigenio
+	Tooltip: Invoca a un Esqueletrón mayor energizado
+}
+
+OverloadQueenSlime: {
+	DisplayName: Gelatina sobrecargada
+	Tooltip: Invoca a una Reina slime energizada
+}
+
+OverloadSkele: {
+	DisplayName: Collar de cadena de calaveras
+	Tooltip:
+		'''
+		Invoca a un Esqueletrón energizado durante la noche
+		Invoca a un Guardián de la mazmorra energizado durante el día
+		'''
+}
+
+OverloadSlimeCrown: {
+	DisplayName: Orden real personal
+	Tooltip: Invoca a un Rey slime energizado
+}
+
+OverloadTwins: {
+	DisplayName: Lente omnifocal
+	Tooltip: Invoca a un conjunto de Gemelos energizados
+}
+
+OverloadWall: {
+	DisplayName: Fardo de muñecos
+	Tooltip: Invoca a un Muro carnoso energizado
+}
+
+OverloadWorm: {
+	DisplayName: Pollo gusano
+	Tooltip: Invoca a un Devoramundos energizado
+}
+
+TruffleWorm2: {
+	DisplayName: Aceite concentrado de gusano de trufa
+	Tooltip: Invoca al Duque Fishron sin pescar
+}
+
+LihzahrdPowerCell2: {
+	DisplayName: Paquete de baterías de lihzahrd
+	Tooltip: Invoca al Gólem sin un altar
+}
+
+CrimsonAltar: {
+	DisplayName: Altar carmesí
+	Tooltip: ""
+}
+
+CrucibleCosmos: {
+	DisplayName: Crisol del Cosmos
+	Tooltip:
+		'''
+		Funciona como todas las estaciones de fabricación
+		'Parece ocultar un poder magnífico'
+		'''
+}
+
+DemonAltar: {
+	DisplayName: Altar demoníaco
+	Tooltip: ""
+}
+
+MutantToilet: {
+	DisplayName: Inodoro de Mutant
+	Tooltip: No lo hagas.
+}
+
+EchPainting: {
+	DisplayName: Pintura de Ech
+	Tooltip: "'Groalt W. Fai'"
+}
+
+ElementalAssembler: {
+	DisplayName: Ensamblador Elemental
+	Tooltip:
+		'''
+		Funciona como varias estaciones de fabricación especiales
+		'Es como si la calavera te observara. ¡Qué miedo!'
+		'''
+}
+
+GoldenDippingVat: {
+	DisplayName: Cuba de Inmersión Dorada
+	Tooltip: Se usa para fabricar criaturas doradas
+}
+
+MultitaskCenter: {
+	DisplayName: Centro Multitarea
+	Tooltip:
+		'''
+		Funciona como varias estaciones de fabricación básicas
+		'Zumba y murmura con vida'
+		'''
+}
+
+Omnistation: {
+	DisplayName: Omniestación
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Efectos de todas las estaciones de bonificación vanilla
+		Aumenta mucho la suerte y otorga Subidón de azúcar cuando estás cerca
+		'''
+}
+
+Omnistation2: {
+	DisplayName: Omniestación
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Efectos de todas las estaciones de bonificación vanilla
+		Aumenta mucho la suerte y otorga Subidón de azúcar cuando estás cerca
+		'''
+}
+
+RegalStatue: {
+	DisplayName: Estatua Regia
+	Tooltip: Los PNJ del pueblo reaparecen muy rápido cuando estás cerca
+}
+
+Semistation: {
+	DisplayName: Semiestación
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Efectos de algunas estaciones de bonificación vanilla
+		'''
+}
+
+SpacePylon: {
+	DisplayName: Torre espacial
+	Tooltip:
+		'''
+		Te teletransporta a otra torre cuando Mutant, Abominationn y Deviantt están cerca
+		Solo puedes colocar una de cada tipo
+		'''
+}
+
+UnsafeGraniteWall: {
+	DisplayName: Pared de granito encantada
+	Tooltip: Una losa de piedra encantada que hará aparecer monstruos
+}
+
+UnsafeMarbleWall: {
+	DisplayName: Pared de mármol encantada
+	Tooltip: Una losa de piedra encantada que hará aparecer monstruos
+}
+
+WoodenToken: {
+	DisplayName: Ficha de madera
+	Tooltip: "'La marca de un verdadero amante de la madera'"
+}
+
+AbominationnBody: {
+	DisplayName: Abrigo abominable
+	Tooltip: ""
+}
+
+AbominationnMask: {
+	DisplayName: Fedora abominable
+	Tooltip: ""
+}
+
+AbominationnPants: {
+	DisplayName: Botas abominables
+	Tooltip: ""
+}
+
+AbominationnScythe: {
+	DisplayName: Guadaña de Abominationn
+	Tooltip: ""
+}
+
+Bloodress: {
+	DisplayName: Bloodress
+	Tooltip: ""
+}
+
+MatthewVanity: {
+	DisplayName: Matthew
+	Tooltip: "'Podría morder'"
+}
+
+LumberHat: {
+	DisplayName: Sombrero de Lumberjack
+	Tooltip: ""
+}
+
+LumberjackBody: {
+	DisplayName: Camisa de Lumberjack
+	Tooltip: ""
+}
+
+LumberjackMask: {
+	DisplayName: Máscara de Lumberjack
+	Tooltip: ""
+}
+
+LumberjackPants: {
+	DisplayName: Pantalones de Lumberjack
+	Tooltip: ""
+}
+
+MutantBody: {
+	DisplayName: Camisa de Mutant antiguo
+	Tooltip: ""
+}
+
+MutantMask: {
+	DisplayName: Máscara de Mutant antiguo
+	Tooltip: ""
+}
+
+MutantPants: {
+	DisplayName: Pantalones de Mutant antiguo
+	Tooltip: ""
+}
+
+LumberJaxe: {
+	DisplayName: El Leñahacha
+	Tooltip:
+		'''
+		Los enemigos golpeados pueden soltar madera al morir
+		'El antiguo arma de un verdadero héroe que blandía un hacha'
+		'''
+}
+
+Abominationn: {
+	DisplayName: Abominationn
+	Tooltip: "'Sigues lanzándote al peligro hasta salirte con la tuya a la fuerza, ya veo...'"
+}
+
+Angler: {
+	DisplayName: Pescador
+	Tooltip: "'¡Serías un gran súbdito ayudante!'"
+}
+
+ArmsDealer: {
+	DisplayName: Traficante de armas
+	Tooltip: "'¡Quita las manos de mi pistola, amigo!'"
+}
+
+Clothier: {
+	DisplayName: Sastre
+	Tooltip: "'Gracias de nuevo por liberarme de mi maldición.'"
+}
+
+Cyborg: {
+	DisplayName: Ciborg
+	Tooltip: "'Mi eficiencia de expedición se redujo críticamente cuando un proyectil impactó en mi actuador locomotor.'"
+}
+
+Demolitionist: {
+	DisplayName: Demoledor
+	Tooltip: "'¡Es un buen día para morir!'"
+}
+
+Deviantt: {
+	DisplayName: Deviantt
+	Tooltip: "'¿Que estoy en la bancarrota moral? ¡No, si el banco me adora!'"
+}
+
+Dryad: {
+	DisplayName: Dríada
+	Tooltip: "'Cuídate; ¡Terraria te necesita!'"
+}
+
+DyeTrader: {
+	DisplayName: Comerciante de tintes
+	Tooltip: "'Querido, lo que llevas puesto es demasiado soso.'"
+}
+
+GoblinTinkerer: {
+	DisplayName: Duende chapucero
+	Tooltip: "'¿Buscas un experto en artilugios? ¡Soy tu duende!'"
+}
+
+Golfer: {
+	DisplayName: Golfista
+	Tooltip: "'A quien madruga, Dios le ayuda, pero al hoyo madrugador le llega el birdie.'"
+}
+
+Guide: {
+	DisplayName: Guía
+	Tooltip: "'Dicen que hay una persona que te dirá cómo sobrevivir en estas tierras.'"
+}
+
+LumberJack: {
+	DisplayName: Lumberjack
+	Tooltip: "'Desayuno un tazón de virutas de madera... sin leche.'"
+}
+
+Mechanic: {
+	DisplayName: Mecánica
+	Tooltip: "'¡Compra siempre más cable del que necesitas!'"
+}
+
+Merchant: {
+	DisplayName: Mercader
+	Tooltip: "'¿Dijiste oro? Yo te lo quito de encima.'"
+}
+
+Mutant: {
+	DisplayName: Mutant
+	Tooltip: "'Tus ganas de volverte más fuerte... eso es lo que me gusta ver en la gente.'"
+}
+
+Nurse: {
+	DisplayName: Enfermera
+	Tooltip: "'Muéstrame dónde te duele.'"
+}
+
+Painter: {
+	DisplayName: Pintor
+	Tooltip: "'Sé la diferencia entre turquesa y verde azulado. Pero no te la diré.'"
+}
+
+PartyGirl: {
+	DisplayName: Chica fiestera
+	Tooltip: "'Tenemos que hablar. Es... es sobre fiestas.'"
+}
+
+Pirate: {
+	DisplayName: Pirata
+	Tooltip: "'¡Aleja las manos de mi botín, bribón!'"
+}
+
+SantaClaus: {
+	DisplayName: Papá Noel
+	Tooltip: "'¿Qué? ¿Creías que no era real?'"
+}
+
+SkeletonMerchant: {
+	DisplayName: Mercader esquelético
+	Tooltip: "'No te creerías algunas de las cosas que me lanzan... ¿Quieres comprar algunas?'"
+}
+
+Squirrel: {
+	DisplayName: Squirrel
+	Tooltip: *chillido*
+}
+
+Steampunker: {
+	DisplayName: Steampunker
+	Tooltip: "'¡Enséñame algunos engranajes!'"
+}
+
+Stylist: {
+	DisplayName: Estilista
+	Tooltip: "'¿Acaso intentaste peinarte hoy?'"
+}
+
+Tavernkeep: {
+	DisplayName: Tabernero
+	Tooltip: "'Qué hago yo aquí...'"
+}
+
+TaxCollector: {
+	DisplayName: Recaudador de impuestos
+	Tooltip: "'¿Tú otra vez? ¡¿Supongo que quieres más dinero?!'"
+}
+
+TravellingMerchant: {
+	DisplayName: Mercader ambulante
+	Tooltip: "'¡Vendo mercancías de lugares que quizá ni existan!'"
+}
+
+Truffle: {
+	DisplayName: Trufa
+	Tooltip: "'Todos en este pueblo parecen un poco raros.'"
+}
+
+WitchDoctor: {
+	DisplayName: Médico brujo
+	Tooltip: "'¿Qué médico soy? El Médico brujo soy.'"
+}
+
+Wizard: {
+	DisplayName: Mago
+	Tooltip: "'¿Quieres que saque una moneda de detrás de tu oreja? ¿No? Bueno.'"
+}
+
+Zoologist: {
+	DisplayName: Zoóloga
+	Tooltip: "'¡Amo a los animales, en serio, un montón!'"
+}
+
+Princess: {
+	DisplayName: Princesa
+	Tooltip: "'¡El rosa es el mejor color que se puede pedir!'"
+}
+
+TownDog: {
+	DisplayName: Perro
+	Tooltip: "'¡Guau!'"
+}
+
+TownCat: {
+	DisplayName: Gato
+	Tooltip: "'¡Miau!'"
+}
+
+TownBunny: {
+	DisplayName: Conejo
+	Tooltip: "'*ruidos de conejo*'"
+}
+
+SemiBridgifier: {
+	DisplayName: Semi-Puentificador
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Mejora la plataforma sobre la que estás para usar Semiestaciones
+		¡NO construye una plataforma!
+		'''
+}
+
+PurityTotem: {
+	DisplayName: Tótem de la Pureza
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Permite que los PNJ del pueblo habiten en biomas malignos
+		Evita que los bloques malignos formen un bioma maligno
+		Evita que las lápidas formen Cementerios
+		'''
+}
+
+InstaPond: {
+	DisplayName: InstaEstanque
+	Tooltip:
+		'''
+		Suelta una bomba que crea una masa de agua de 25x15 debajo de ella
+		Usa el poder de minería de tu mejor pico
+		Úsalo bajo tu propia responsabilidad
+		'''
+}
+
+KohaCrystal: {
+	DisplayName: Cristal Koha
+	Tooltip:
+		'''
+		[c/ff0000:Objeto de depuración]
+		Reduce en 1 la cantidad de Cristales de maná que tienes
+		'''
+}
+
+MiniDirtInstaBridge: {
+	DisplayName: Mini InstaPuente de tierra
+	Tooltip:
+		'''
+		Crea un pequeño puente de tierra en tu cursor
+		No romperá ningún bloque
+		'''
+}
+
+WiresPainting: {
+	DisplayName: Pintura de cables
+	Tooltip: Mira dentro
+}
+
+CrabSizedGlasses: {
+	DisplayName: Gafas del tamaño de un cangrejo
+	Tooltip: Invoca a un cangrejo genial
+}
+
+NerdySlime: {
+	DisplayName: Slime empollón
+	Tooltip: "'¿Burbuja burbujeo? ¡Hum!'"
+}
+
+CoolSlime: {
+	DisplayName: Slime molón
+	Tooltip: "'¡Eh, sorbo glup!'"
+}
+
+ElderSlime: {
+	DisplayName: Slime anciano
+	Tooltip: "'Puf... ¡ejem!'"
+}
+
+ClumsySlime: {
+	DisplayName: Slime patoso
+	Tooltip: "'*silencio incómodo*'"
+}
+
+DivaSlime: {
+	DisplayName: Slime superestrella
+	Tooltip: "'¡Brilla, tintinea!'"
+}
+
+SurlySlime: {
+	DisplayName: Slime malhumorado
+	Tooltip: "'¡Siseo! ¡Gárgaras! Grrrrr...'"
+}
+
+MysticSlime: {
+	DisplayName: Slime místico
+	Tooltip: "'¡Blobra Kaslobra!'"
+}
+
+SquireSlime: {
+	DisplayName: Slime escudero
+	Tooltip: "'¡Chof y plonc!'"
+}
+
+EnrageWarning.QueenBee: Se enfurece en la superficie
+
+WormSnack: {
+	DisplayName: Aperitivo de gusano
+	Tooltip:
+		'''
+		Aumenta enormemente la tasa de aparición de Gusanos gigantes
+		Aumenta enormemente la tasa de aparición de Excavadores en Modo Difícil
+		'''
+}
+
+EnchantedTree: {
+	DisplayName: Árbol encantado
+	Tooltip:
+		'''
+		Puede duplicar ciertos objetos y componentes complejos
+		Los objetos válidos están marcados con [s:Fargowiltas/DuplicatableAtTree] [c/AAAAAA:{$Mods.Fargowiltas.ExpandedTooltips.EnchantedTreeDupable}]
+		<right> usando un objeto duplicable
+		Duplicar cuesta monedas según la complejidad del objeto
+		'''
+}
+
+AutoSummoner: {
+	DisplayName: Varita embrujadora
+	Tooltip:
+		'''
+		Invoca súbditos automáticamente por ti
+		El efecto funciona de forma pasiva desde el inventario o las ranuras de vanidad
+		Usa el arma de súbditos que esté más a la izquierda en tu barra de acceso rápido
+		El maná se gasta con normalidad
+		'''
+}
+
+ChestWizard: {
+	DisplayName: Mago de cofres
+	Tooltip: Busca objetos específicos en los cofres cercanos y te los trae
+	Ruminate: "[c/FF3399:Mantén Mayús izquierda para ver más detalles]"
+	Rumination:
+		'''
+		Clic derecho en el bloque para usarlo
+		Usa la barra de búsqueda para encontrar objetos
+		Selecciona el objeto para recuperarlo
+		Clic derecho en la barra de búsqueda para reiniciar el texto
+		Coloca objetos en la ranura para insertarlos en los cofres cercanos
+		Los objetos se pueden mover rápidamente como en los cofres
+		'''
+}
+
+LuminiteOmniforge: {
+	DisplayName: Omniforja de luminita
+	Tooltip:
+		'''
+		Funciona como varias estaciones de fabricación avanzadas
+		'Es capaz de dar vida a posibilidades im[i:3460]ginables'
+		'''
+	SoulsTooltip: Se usa para fabricar Fuerzas y Almas
+}
+
+BlackHolePotion: {
+	DisplayName: Poción de agujero negro
+	Tooltip: Absorbe los objetos soltados a tu alrededor en un radio enorme
+}
+
+BridgeAtomizer: {
+	DisplayName: Atomizador de puentes
+	Tooltip: Destruye todas las plataformas conectadas horizontalmente
+}
+
+PotionCooler: {
+	DisplayName: Enfriador de pociones
+	Tooltip:
+		'''
+		Funciona desde el inventario
+		<right> para abrirlo
+		<right> en el inventario mientras sostienes una poción para depositarla directamente en el enfriador
+		Almacena pociones y te otorga sus bonificaciones
+		Las pociones almacenadas se comparten entre todos los jugadores
+		Los activadores no se comparten entre jugadores
+		'Abriendo una bien fría'
+		'''
+}
+
+GizmoParts: {
+	DisplayName: Piezas de artilugio
+	Tooltip: Se usan para fabricar gadgets y estaciones prácticos
+}
+
+PotionCoolerInactive: {
+	DisplayName: Enfriador de pociones (inactivo)
+	Tooltip:
+		'''
+		Funciona desde el inventario
+		Los efectos están inactivos actualmente, <right> para reactivarlos
+		Almacena pociones y te otorga sus bonificaciones
+		'Abriendo una bien fría'
+		'''
+}
+
+LucyTheAxe.Eaten: Espera, no lo hagas. Espera... ¡no lo hagas!
+
+GalacticReformer: {
+	DisplayName: Reformador galáctico
+	Tooltip:
+		'''
+		Destruye un área gigantesca de bloques
+		Tiene una mecha de 12 segundos. Se puede desactivar con <right>
+		Úsalo bajo tu propia responsabilidad.
+		'''
+}
+
+UniversalCollapse: {
+	DisplayName: Colapso universal
+	Tooltip:
+		'''
+		Destruye el universo
+		Tiene una mecha de 15 segundos. Se puede desactivar con <right>
+		Úsalo bajo tu propia responsabilidad.
+		'''
+}
+
+HerbFertilizer: {
+	DisplayName: Fertilizante de hierbas
+	Tooltip: Hace que las hierbas crezcan al instante
+}
+
+ShowtimeBow: {
+	DisplayName: Arco del espectáculo
+	Tooltip: ""
+}
+
+MiniObsidianInstaBridge: {
+	DisplayName: Mini InstaPuente de obsidiana
+	Tooltip:
+		'''
+		Crea un largo puente de plataformas de obsidiana en tu cursor
+		No romperá ningún bloque y se detiene al chocar con un bloque sólido
+		'''
+}
+
+ObsidianWreckingBall: {
+	DisplayName: Bola de demolición de obsidiana
+	Tooltip:
+		'''
+		Se puede reutilizar infinitamente
+		Demuele las Casas del Inframundo que haya debajo de ti hasta el nivel del suelo
+		'''
+}
+
+WarHorn: {
+	DisplayName: Cuerno de guerra
+	Tooltip:
+		'''
+		Clic izquierdo para alternar tasas de aparición muy aumentadas
+		Clic derecho para alternar tasas de aparición muy reducidas
+		No se acumula con [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
+		También se puede alternar entre modos haciendo clic derecho sobre el objeto en el inventario
+		'''
+	War: Guerra
+	Peace: Paz
+	Activated: activado
+	Deactivated: desactivado
+	// {War / Peace} Cry {activated / deactivated} for {playerName}{punctuation}
+	CryText2: Grito de {0} {1} para {2}{3}
+}
+
+CopperCoinBag: {
+	DisplayName: Caja fuerte de monedas de cobre eterna
+	Tooltip: ""
+}
+
+SilverCoinBag: {
+	DisplayName: Caja fuerte de monedas de plata eterna
+	Tooltip: ""
+}
+
+GoldCoinBag: {
+	DisplayName: Caja fuerte de monedas de oro eterna
+	Tooltip: ""
+}
+
+PlatinumCoinBag: {
+	DisplayName: Caja fuerte de monedas de platino eterna
+	Tooltip: ""
+}
+
+ShimmerDowser: {
+	DisplayName: Varita de zahorí de Éter
+	Tooltip: Al sostenerla, vibra y brilla más cuanto más cerca estés de un Lago de Éter [s:Fargowiltas/Shimmer]
+	NoShimmer: "[c/AAAAAA:[Parece que la varita no puede percibir] [s:Fargowiltas/Shimmer] [c/AAAAAA:El Éter en este mundo...][c/AAAAAA:]]"
+}

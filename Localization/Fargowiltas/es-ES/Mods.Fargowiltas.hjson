@@ -1,0 +1,54 @@
+// Used for TownNPCMood "{BiomeName}" Format (unused now)
+Biome.Sky: Cielo
+
+BuilderToggles: {
+	PlacementReachBuilderToggle: {
+		FullViewText: Vista previa completa del alcance de colocación
+		OutlineViewText: Vista previa del contorno del alcance de colocación
+		DisabledText: Vista previa del alcance de colocación desactivada
+		NormalOpacityText: Clic derecho para alternar: Opacidad normal
+		InverseOpacityText: Clic derecho para alternar: Opacidad inversa
+	}
+}
+
+InfoDisplays: {
+	PinnedStatDisplay0: {
+		DisplayName: Pantalla de estadística fijada 0
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay1: {
+		DisplayName: Pantalla de estadística fijada 1
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay2: {
+		DisplayName: Pantalla de estadística fijada 2
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay3: {
+		DisplayName: Pantalla de estadística fijada 3
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay4: {
+		DisplayName: Pantalla de estadística fijada 4
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay5: {
+		DisplayName: Pantalla de estadística fijada 5
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay6: {
+		DisplayName: Pantalla de estadística fijada 6
+		Empty: Ranura de fijado vacía
+	}
+
+	PinnedStatDisplay7: {
+		DisplayName: Pantalla de estadística fijada 7
+		Empty: Ranura de fijado vacía
+	}
+}

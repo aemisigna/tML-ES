@@ -3,8 +3,8 @@ ReaverEffect: {
 	Tooltip:
 		'''
 		Cambia entre el Modo Blindado y el Modo Rápido
-		Modo Blindado: Aumenta la defensa en 10, recibir daño otorga Rabia del Saqueador
-		Modo Rápido: Otorga +4 PV/s de regeneración de vida, aumenta el tiempo y la velocidad de las alas en un 10%, reduce el tiempo de recarga de la embestida y aumenta la velocidad del gancho
+		Modo Blindado: Otorga inmunidad al retroceso, aumenta la defensa en 10, recibir daño otorga Rabia del Saqueador
+		Modo Rápido: Otorga +2.5 PV/s de regeneración de vida, aumenta el tiempo y la velocidad de las alas en un 10%, reduce el tiempo de recarga de la embestida y aumenta la velocidad del gancho
 		'''
 }
 

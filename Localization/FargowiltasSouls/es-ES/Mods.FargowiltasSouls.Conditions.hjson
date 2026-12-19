@@ -2,11 +2,11 @@
 RoombaPetSold: Cuando la configuración de la Roomba está activada
 // ItemDropRuleConditions (used in NPC loot, etc)
 DownedEvilBoss: Después de derrotar a cualquier Jefe Maligno
-EMode: "[i:FargowiltasSouls/Masochist] Tasa de caída del Modo Eternidad"
-EModeEarlyBirdHM: "[i:FargowiltasSouls/Masochist] Tasa de caída del Modo Eternidad en Modo Difícil"
-EModeEarlyBirdPHM: "[i:FargowiltasSouls/Masochist] Tasa de caída del Modo Eternidad pre-Modo Difícil"
+EMode: "[s:FargowiltasSouls/EModeIcon] Tasa de caída del Modo Eternidad"
+EModeEarlyBirdHM: "[s:FargowiltasSouls/EModeIcon] Tasa de caída del Modo Eternidad en Modo Difícil"
+EModeEarlyBirdPHM: "[s:FargowiltasSouls/EModeIcon] Tasa de caída del Modo Eternidad pre-Modo Difícil"
 EModeNotMaster: Esta es una tasa de caída del Modo Maestro/Eternidad
-NotEMode: "[i:FargowiltasSouls/Masochist] Tasa de caída fuera del Modo Eternidad"
+NotEMode: Tasa de caída fuera del Modo Eternidad
 TimsConcoction: "[i:FargowiltasSouls/TimsConcoction] Tasa de caída del Brebaje de Tim"
 Patreon: "[i:FargowiltasSouls/RoombaPet] Botín de Patreon"
 PatreonEMode: "[i:FargowiltasSouls/RoombaPet] Botín de Patreon en Modo Eternidad"
@@ -14,3 +14,9 @@ PatreonPlant: "[i:FargowiltasSouls/RoombaPet] Botín de Patreon en la Selva dura
 FirstKill: Cae en el Modo Eternidad en la primera muerte
 DownedCursedCoffin: Después de derrotar al Ataúd Maldito
 PostEvilEternity: Modo Eternidad: Después de derrotar a cualquier Jefe del Bioma Maligno
+RabiesVaccine: Solo se suelta si no lo han consumido ya todos los jugadores
+Swarm: Tasa de caída de jefe energizado
+NotDownedSkeletron: Antes de derrotar a Skeletron
+SnatcherSeedDrop: En la selva subterránea, tras derrotar a cualquier jefe del mal
+MoROmega4thDefeat: Derrota al 4.º Prototipo Omega
+MoRNebuleusDefeat: Derrota a Nebuleus

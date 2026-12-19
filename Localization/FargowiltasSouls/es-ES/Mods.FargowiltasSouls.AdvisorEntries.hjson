@@ -1,0 +1,161 @@
+TrojanEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.TrojanSquirrel.DisplayName}"
+	DeviTip: ¿No puedes saltar por encima de la cabeza de esa cosa? Prepara un escenario con plataformas elevadas que te ayuden a subir. ¡Así podrás vencerla aunque lleves solo tus calcetines peludos!
+	SummonMethod: ""
+}
+
+KingSlimeEntry: {
+	EntryName: "{$NPCName.KingSlime}"
+	DeviTip: ¡Qué saltador tan vivaz! Cuanto más huyas, más grande será el salto, ¡y un gran lanzamiento por la regla de tres! Mantén firme tu movimiento, tramoyista, ¡hay belleza en una actuación tranquila y calculada!
+	SummonMethod: Se invoca usando [i:560]
+}
+
+EyeOfCthulhuEntry: {
+	EntryName: "{$NPCName.EyeofCthulhu}"
+	DeviTip: Me gusta esta cosa... ¡un ojo enorme cubierto de dientes carnosos! Durante su recital, acertar golpes puede ser difícil... ¡apunta a sus puntos de mira y córtale el paso! Y tampoco dejes escapar a esos sirvientes, que se unirán fácilmente y armarán jaleo en las butacas.
+	SummonMethod: Se invoca usando [i:43]
+}
+
+CursedCoffinEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.CursedCoffin.DisplayName}"
+	DeviTip: Artefacto prohibido por aquí, Ataúd Maldito por allá, todos intentan ponerte los pelos de punta, ¡y todo se desinfla cuando te das cuenta de que puedes tocarlos y pasar junto a ellos sin un rasguño! Te aviso, tramoyista, la cámara tiene muy mal aspecto; los golpes de este cofre podrían hacer caer escombros directamente sobre esa cabezota tuya.
+	SummonMethod: ""
+}
+
+BrainOfCthulhuEntry: {
+	EntryName: "{$NPCName.BrainofCthulhu}"
+	DeviTip: ¡Qué corteza tan enorme al mando de un torbellino de enredaderas, así que abre bien los ojos! Los enredaderos pueden ser fuertes en grupo, pero sus bailes los hacen muy vulnerables a los ataques de área y al equipo perforante. ¡Y no te dejes confundir por esa niebla mental! Ese brillo morado enfermizo te embrollará los nervios y te pillará desprevenido mientras luchas por orientarte... ¡Presta atención!
+	SummonMethod: Se invoca destruyendo 3 Corazones carmesí en el Carmesí, o usando [i:1331]
+}
+
+EaterOfWorldsEntry: {
+	EntryName: "{$NPCName.EaterofWorldsHead}"
+	DeviTip: ¡Los segmentos de este gusano tienen una coordinación sospechosamente buena, casi como si tuvieran una mente colmena! Fíjate en las formaciones que adoptan antes de atacar; si no, te sorprenderán con llamas malditas y saliva repugnante. Al menos casi nada va dirigido directamente a ti, así que a veces puedes salirte con la tuya moviéndote despacio.
+	SummonMethod: Se invoca destruyendo 3 Orbes de sombra en la Corrupción, o usando [i:70]
+}
+
+QueenBeeEntry: {
+	EntryName: "{$NPCName.QueenBee}"
+	DeviTip: ¿Envenenado? Nada por los estanques de miel con la boca abierta para contrarrestarlo, la mayoría de las colmenas gigantes están llenas de eso, aunque tengas que sacarlo a base de explosivos. En cuanto a la monarca en sí, es frágil pero endiabladamente escurridiza. ¡O adelanta tus disparos, o intenta golpearla con una espada mientras pasa a toda velocidad!
+	SummonMethod: Se invoca destruyendo una larva en la selva subterránea, o usando [i:1133]
+}
+
+DeerclopsEntry: {
+	EntryName: "{$NPCName.Deerclops}"
+	DeviTip: Desde luego no bromeaban cuando decían que viene de lo Constante, ¡su patrón es consistentemente predecible! Un uno-dos-golpe es todo lo que necesitas para esquivar a este terrible gigante del invierno. Sin embargo, más adelante intentará variar; cargando un ataque desde su ojo miope con un gran destello rojo. ¡No quieres estar frente a él cuando eso ocurra, tramoyista!
+	SummonMethod: Se invoca usando [i:5120]
+}
+
+SkeletronEntry: {
+	EntryName: "{$NPCName.SkeletronHead}"
+	DeviTip: Tienes que destruir sus manos originales para hacerlo vulnerable, pero más tarde obtiene un par de manos fantasma inmunes al daño. ¡Cuidado con sus puñetazos que rompen huesos!
+	SummonMethod: Se invoca al lanzar la maldición del Sastre
+}
+
+DevianttEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.DeviBoss.DisplayName}"
+	DeviTip: ¡Has trabajado duro; vamos a hacer el vago y a montar un duelo! Hasta cosas tan simples como la forma en que sostengo mis armas son importantes; si me lanzo hacia ti con el hacha extendida a mi izquierda, mejor no saltes a la izquierda a menos que quieras que te corten en dos. Y es una lástima que las ninfas hayan estado copiando mis trucos últimamente, así que los corazones mortales ya no son una gran sorpresa...
+	SummonMethod: ""
+}
+
+WallOfFleshEntry: {
+	EntryName: "{$NPCName.WallofFlesh}"
+	DeviTip: Es un autómata de carne animado por neurotransmisores, lo que significa que la boca recibe la mitad de daño cuando no está haciendo un ataque enorme, ¡y todos sus ataques siguen ciclos temporizados! Esto significa que puedes huir del icor y de las llamas malditas incluso antes de que aparezcan.
+	SummonMethod: Se invoca tras lanzar [i:267] a la lava en el Inframundo
+}
+
+QueenSlimeEntry: {
+	EntryName: "{$NPCName.QueenSlimeBoss}"
+	DeviTip: No usa combos de tres saltos como el Rey Slime, pero quedarse cerca y apenas moverse sigue funcionando. Le gusta hacer un salto horizontal antes de la mayoría de sus ataques, así que mantente un poco más lejos que con el Rey Slime. Luego, cuando le salgan alas, puedes volver a correr como loco.
+	SummonMethod: Se invoca usando [i:4988]
+}
+
+BanishedBaronEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.BanishedBaron.DisplayName}"
+	DeviTip: ¡Este tipo es listo! Sabe que estar a media distancia te da libertad para evitar muchos de sus ataques, así que combinará ataques para dificultar el movimiento u obligarte a una mala posición. Los láseres y las ondas de choque castigan el combate a larga distancia, y las embestidas son difíciles de evitar de cerca.
+	SummonMethod: ""
+}
+
+DestroyerEntry: {
+	EntryName: "{$NPCName.TheDestroyer}"
+	DeviTip: Asegúrate de llevar un arma potente mata-gusanos para este. Recorre sus ataques en un ciclo fijo, ¡casi como el Muro de carne! Su ataque más mortal es el ataque en espiral; salen orbes de su cara y te persiguen, así que intenta rodear por dentro mientras esquivas los láseres adicionales.
+	SummonMethod: Aparece raramente de noche tras romper un altar, o se invoca usando [i:556]
+}
+
+SkeletronPrimeEntry: {
+	EntryName: "{$NPCName.SkeletronPrime}"
+	DeviTip: ¡Ignora los brazos y apunta a la cabeza! Intenta también evitar que te encadenen golpes, porque el efecto negativo Indefenso reduce tu defensa cada vez que te golpean. Más adelante, cuando le crezca un segundo par de brazos, podrás predecir todos sus golpes de antemano, así que asegúrate de hacerlo constantemente.
+	SummonMethod: Aparece raramente de noche tras romper un altar, o se invoca usando [i:557]
+}
+
+TwinsEntry: {
+	EntryName: Los Gemelos
+	DeviTip: Sabes cómo provocar las embestidas de Spazmatism, ¿verdad? Muévete de forma que siempre estés en ángulo respecto a su próxima embestida, y mantén la distancia. Los gemelos tienen más adelante un ataque combinado en el que Retinazer dispara un láser gigante; quizá intenta empezar detrás del láser para no tener que rodear tan lejos.
+	SummonMethod: Aparece raramente de noche tras romper un altar, o se invoca usando [i:544]
+}
+
+LifelightEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.Lifelight.DisplayName}"
+	DeviTip: ¿Un horror incomprensible que comanda hadas? ¡A mí me parece comprensible! Los rayos de la muerte castigan quedarte a larga distancia, las embestidas apuntadas consecutivas deberían recordarte a Spazmatism, y el lanzamiento de jabalina tiene buenos puntos seguros. ¿Ves? Comprensible.
+	SummonMethod: ""
+}
+
+PlanteraEntry: {
+	EntryName: "{$NPCName.Plantera}"
+	DeviTip: Su anillo protector requiere buena puntería para esquivarlo si tu arma en particular no puede ignorarlo. En general, deberías intentar rodearla, excepto cuando es imposible por los peligrosos zarcillos de espinas que dispara. En ese caso, ¡zigzaguea a distancia!
+	SummonMethod: Rompe un Bulbo de Plantera en la selva subterránea
+}
+
+GolemEntry: {
+	EntryName: "{$NPCName.Golem}"
+	DeviTip: Oye... *sí* llevas equipados objetos que dan inmunidad a efectos negativos, ¿verdad? ¿O usas la habilidad de esa cosa que sacaste del cadáver de Plantera, verdad? Bien, solo comprobaba, porque no te conviene el efecto negativo Indefenso. Y recuerda, ¡algunos de sus ataques están sincronizados con su aterrizaje tras un salto!
+	SummonMethod: Se invoca usando [i:1293] en un Altar de lihzahrd
+}
+
+BetsyEntry: {
+	EntryName: "{$NPCName.DD2Betsy}"
+	DeviTip: Deviantt me pidió que hiciera este. Mi consejo es este: coloca centinelas, dispara tu arma de «mata diez tipos a la vez» o lo que sea, y mátalos a todos. No entiendo por qué es tan difícil.
+	SummonMethod: Aparece en la última oleada del Ejército del Antiguo tras derrotar al Gólem. Inicia el evento colocando [i:3828] en [i:3816]
+}
+
+DukeFishronEntry: {
+	EntryName: "{$NPCName.DukeFishron}"
+	DeviTip: ¡Le pedí dinero prestado al Duque y prefiero no devolvérselo! Hacer un círculo enorme alrededor del océano siempre es buena idea, ya que no tiene nada que castigue estar a larga distancia. Cuando está cerca de morir, usa siempre el mismo orden de ataques. Creo que es: ¿una embestida, dos embestidas, y luego tres embestidas turbo de pesadilla?
+	SummonMethod: Se invoca pescando en el Océano con [i:2673]
+}
+
+EmpressOfLightEntry: {
+	EntryName: "{$NPCName.HallowBoss}"
+	DeviTip: ¡Le hice un atuendo nuevo y nunca me pagó! Mátala a golpes, por favor. La movilidad horizontal ayuda mucho, así que prueba a usar el planeo con alas o una montura en algunas partes. Para el ataque con las dos filas de espadas, ¿quizá intenta esquivar una y luego la otra?
+	SummonMethod: Se invoca matando a un [i:4961]
+}
+
+LunaticCultistEntry: {
+	EntryName: "{$NPCName.CultistBoss}"
+	DeviTip: "No sé cómo lo hicieron, pero el Cultista lunático descubrió cómo hacer clones más fuertes de sí mismo. Todos tienen los mismos patrones de ataque, pero solo el real recibe daño, ¡así que apunta a ese!"
+	SummonMethod: Se invoca matando a los 4 cultistas de la Mazmorra
+}
+
+MoonLordEntry: {
+	EntryName: "{$NPCName.MoonLordHead}"
+	DeviTip: ¡Ahí está! ¡El grandullón! Ponte la Armadura de Gaia, coge un conjunto de armas de cada clase y aprovecha sus vulnerabilidades de daño cíclicas. ¿Y sabías que los ojos, estén dentro o fuera de su cuerpo, moverán su mirada de formas distintas según el ataque que vayan a hacer a continuación? ¡Tenlo en cuenta si te están partiendo en dos con rayos de la muerte!
+	SummonMethod: Se invoca derrotando a los 4 Pilares celestiales, o usando [i:3601]
+}
+
+MutantEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.MutantBoss.DisplayName}"
+	DeviTip: Buena suerte.
+	SummonMethod: ""
+}
+
+EridanusEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.CosmosChampion.DisplayName}"
+	DeviTip: ¡Mátalo! ¡Mátalo inmediatamente! ¡Ese es! ¡Odio a ese tipo! *Ejem*, ya que le gusta abusar de su Encantamiento de polvo estelar, ¿por qué no te vuelves loco con tus propias habilidades activas? Y al final, cuando entre en modo pánico, recuerda que hará sus ataques en el mismo orden durante el resto de la pelea.
+	SummonMethod: ""
+}
+
+AbominationnEntry: {
+	EntryName: "{$Mods.FargowiltasSouls.NPCs.AbomBoss.DisplayName}"
+	DeviTip: Es todo por diversión, y se verá genial en cámara, así que aquí tienes algunos consejos para mi hermano grande (pero no el más grande)... ¡Sí, he estado grabando todos tus combates! ¡Piensa en los ingresos por publicidad! No, no puedes quedarte con nada. No olvides usar tus habilidades activas, y si no confías en ti para no embestir contra el borde de la arena, hay varias formas de desactivar las embestidas o pasarlas a una tecla.
+	SummonMethod: ""
+}

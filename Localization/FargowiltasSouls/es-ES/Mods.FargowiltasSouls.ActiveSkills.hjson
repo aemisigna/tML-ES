@@ -12,15 +12,28 @@ SpecialDashEffect: {
 
 BetsyDashEffect: {
 	DisplayName: Embestida de Bola de Fuego
-	Tooltip: Realiza una corta embestida invencible de bola de fuego hacia el cursor
+	Tooltip:
+		'''
+		Realiza una corta embestida invencible de bola de fuego hacia tu cursor
+		Golpear enemigos con la Embestida de bola de fuego inflige 20 segundos de Maldición de Betsy y reduce el tiempo de recarga de tu embestida
+		'''
+}
+
+SupremeDashEffect: {
+	DisplayName: Embestida furiosa
+	Tooltip:
+		'''
+		[i:FargowiltasSouls/QueenStinger][i:FargowiltasSouls/NecromanticBrew][i:FargowiltasSouls/SlimyShield] Realiza una corta embestida de puñetazo esquelético hacia tu cursor, infligiendo un gran retroceso
+		[i:FargowiltasSouls/AgitatingLens] Golpear a un enemigo te enfurece, aumentando temporalmente la velocidad de ataque pero haciendo incontrolable tu movimiento
+		'''
 }
 
 DiveEffect: {
 	DisplayName: Caída en Picada
 	Tooltip:
 		'''
-		Activa en el aire para caer rápidamente
-		Por defecto usa Doble-ABAJO si no hay tecla asignada a la ranura de habilidad
+		Actívalo en el aire para caer en picado
+		Caer en picado contra el suelo crea una erupción ardiente masiva
 		'''
 }
 
@@ -36,11 +49,43 @@ GoldKeyEffect: {
 
 ParryEffect: {
 	DisplayName: Guardia y Parry
+	CombinedDisplayName: Parry de guardia y contraataque
 	Tooltip:
 		'''
-		Mantén presionado para defenderte
-		Defiéndete justo antes de recibir un golpe para hacer un parry
-		Por defecto usa Clic Derecho si no hay tecla asignada a la ranura de habilidad
+		Mantén pulsado para guardia, aumentando la defensa en 20
+		Defiéndete justo antes de recibir un golpe para hacer un parry, anulando el daño recibido
+		El tiempo de recarga aumenta cuanto más daño se anula
+		'''
+	PumpkingCape:
+		'''
+		Mantén pulsado para guardia, aumentando la defensa en 20 y la generación de vida masivamente
+		Defiéndete justo antes de recibir un golpe para hacer un parry, anulando el daño recibido
+		Roba vida según el daño bloqueado
+		El tiempo de recarga aumenta cuanto más daño se anula
+		'''
+	SilverDread:
+		'''
+		Mantén pulsado para guardia
+		Defiéndete justo antes de recibir un golpe para hacer un parry, anulando el daño recibido y provocando un contraataque masivo
+		El tiempo de recarga aumenta cuanto más daño se anula
+		'''
+	// silver + pumpking is just pumpking
+	DreadPumpking:
+		'''
+		Mantén pulsado para guardia, aumentando la generación de vida masivamente
+		Defiéndete justo antes de recibir un golpe para hacer un parry, anulando el daño recibido y provocando un contraataque masivo
+		Roba vida según el daño bloqueado
+		El tiempo de recarga aumenta cuanto más daño se anula
+		'''
+}
+
+DreadShellEffect: {
+	DisplayName: Parry de contraataque
+	Tooltip:
+		'''
+		Mantén pulsado para preparar el escudo, reduciendo la defensa en 20
+		Preparado antes de recibir un golpe, provoca un contraataque masivo y anula el daño recibido
+		El tiempo de recarga aumenta cuanto más daño se anula
 		'''
 }
 
@@ -48,22 +93,80 @@ StardustEffect: {
 	DisplayName: Estasis de Polvo Estelar
 	Tooltip:
 		'''
-		Congela el tiempo por unos segundos
-		Mientras el tiempo está congelado, tus súbditos seguirán atacando
+		Congela el tiempo durante 6 segundos
+		Mientras el tiempo está congelado, tú y tus súbditos pueden atacar
+		90 segundos de tiempo de recarga
 		'''
 }
 
-DebuffInstallKeyEffect: {
-	DisplayName: Instalar Efectos Negativos
-	Tooltip: Instálate efectos negativos, otorgando distintos efectos según el accesorio
-}
-
-FrigidGemstoneKeyEffect: {
-	DisplayName: Hechizo Gélido
+CosmosMoonEffect: {
+	DisplayName: Estasis de Polvo Estelar
 	Tooltip:
 		'''
-		Invoca un bloque de hielo en el cursor
-		Inflige Quemadura de hielo en el Modo Difícil
+		[i:FargowiltasSouls/StardustEnchant] Congela el tiempo durante 6 segundos
+		Mientras el tiempo está congelado, tus súbditos seguirán atacando
+		75 segundos de tiempo de recarga
+		'''
+}
+
+AgitatingLensInstall: {
+	DisplayName: Enfurecerse
+	Tooltip:
+		'''
+		Te enfurece, aumentando la velocidad de ataque en un 35% y la velocidad de movimiento
+		Mientras estás enfurecido, tus defensas se reducen enormemente y no puedes dejar de moverte
+		El estado de furia dura 5 segundos, 10 segundos de tiempo de recarga
+		'''
+}
+
+FusedLensInstall: {
+	DisplayName: Infundir
+	Tooltip:
+		'''
+		Pierdes 5 de defensa y recibes daño lentamente con el tiempo
+		Úsalo de nuevo para purgar el efecto
+		'''
+}
+
+RemoteLightningEffect: {
+	DisplayName: Impacto de rayo
+	Tooltip:
+		'''
+		Hace llover rayos sobre el cursor, infligiendo un daño masivo a enemigos y jugadores
+		Recibir daño de tu rayo te sobrecarga durante 20 segundos
+		Mientras estás cargado, aumentan la velocidad de movimiento y de ataque e invocas 3 sondas que luchan por ti
+		12 segundos de tiempo de recarga
+		'''
+}
+
+InstallLightningEffect: {
+	DisplayName: Rayo infundido
+	Tooltip:
+		'''
+		Hace llover rayos sobre el cursor, infligiendo un daño masivo a los enemigos
+		Recibir tu rayo inflige 1 de daño y te infunde durante 10 segundos
+		Mientras estás infundido, pierdes 5 de defensa y recibes daño lentamente con el tiempo, pero aumentan la velocidad de movimiento y de ataque
+		6 segundos de tiempo de recarga
+		'''
+}
+
+FreezingLungsKeyEffect: {
+	DisplayName: Aliento gélido
+	Tooltip:
+		'''
+		Expulsa una fila de bloques de hielo temporales en dirección a tu cursor
+		20 segundos de tiempo de recarga
+		'''
+}
+
+IceShieldEffect: {
+	DisplayName: Escudo de hielo
+	Tooltip:
+		'''
+		Mantén pulsado para generar un escudo de hielo apuntando hacia tu cursor
+		Al recibir un golpe, el escudo se hace añicos e inflige un daño masivo en un cono
+		Suelta el botón de habilidad antes de que el escudo se rompa para romperlo manualmente e infligir más daño
+		10 segundos de tiempo de recarga
 		'''
 }
 
@@ -80,40 +183,53 @@ BulbKeyEffect: {
 	DisplayName: Purga Mágica
 	Tooltip:
 		'''
-		Cúrate de la mayoría de efectos negativos con un largo tiempo de reutilización
-		Maldice a los enemigos, haciendo que reciban 100% más daño de efectos negativos
-		El tiempo de reutilización se reduce más rápido cuando no atacas
+		Te cura al instante de todos los efectos negativos
+		Maldice a los enemigos, haciendo que reciban un 500% más de daño de los efectos negativos durante 5 segundos
+		40 segundos de tiempo de recarga, que se agota más rápido mientras no atacas
 		'''
 }
 
 AmmoCycleEffect: {
 	DisplayName: Ciclar Munición
-	Tooltip: Cambia entre municiones (funciona desde el inventario y la casilla de vanidad)
+	Tooltip: Alterna entre las ranuras de munición
 }
 
 GladiatorBanner: {
 	DisplayName: Estandarte del Gladiador
 	Tooltip:
 		'''
-		Coloca un estandarte potenciador
-		Estar cerca del estandarte otorga inmunidad al retroceso, +8% de reducción de daño y +8% de daño
-		El estandarte solo puede reinvocarse cuando se agota
+		Coloca un estandarte potenciador en el suelo
+		Estar cerca del estandarte otorga inmunidad al retroceso y +8% de reducción de daño
+		El estandarte solo puede reinvocarse una vez cada 15 segundos
 		'''
 }
 
 PalmwoodEffect: {
 	DisplayName: Centinela de Palmera
-	Tooltip: Coloca un centinela de palmera que lanza nueces a los enemigos
+	Tooltip: Coloca un centinela de palmera que lanza fruta a los enemigos
+}
+
+SpookyEffect: {
+	DisplayName: Guadaña del cazador de la muerte
+	Tooltip:
+		'''
+		Hace girar a tu alrededor una gran guadaña que roba vida
+		Golpear a un enemigo le inflige Marcado para la Muerte durante 6 segundos, haciendo que reciba 1.15x de daño
+		Golpear a tus invocaciones hace que disparen una guadaña al enemigo más cercano
+		12 segundos de tiempo de recarga
+		'''
 }
 
 ForbiddenEffect: {
 	DisplayName: Tormenta Prohibida
 	Tooltip:
 		'''
-		Invoca una tormenta ancestral en la posición del cursor, que inflige daño mágico y de invocación
-		Cualquier proyectil disparado a través de tu tormenta inflige 1.2x de daño
-		Tócala tú mismo para recuperar el tiempo de vuelo perdido
-		La tormenta puede reinvocarse tras tocar el suelo
+		Invoca una tormenta ancestral en la posición del cursor
+		Los proyectiles disparados a través de la tormenta la potencian
+		Al máximo poder, la tormenta se desata sobre el enemigo más cercano
+		Vuelve a usar esta habilidad para desatar la tormenta antes de tiempo
+		Tócala tú mismo para restablecer tu tiempo de vuelo
+		18 segundos de tiempo de recarga
 		'''
 }
 
@@ -121,8 +237,41 @@ SpiritTornadoEffect: {
 	DisplayName: Tornado Espiritual
 	Tooltip:
 		'''
-		Invoca un tornado ancestral que inflige daño mágico y de invocación
-		Cualquier proyectil disparado a través del tornado inflige 1.4x de daño
-		El tornado sigue ligeramente al cursor
+		[i:FargowiltasSouls/ForbiddenEnchant] Invoca un tornado ancestral en la posición del cursor
+		[i:FargowiltasSouls/AncientHallowEnchant] El tornado sigue ligeramente tu ratón
+		Cualquier proyectil disparado a través de tu tornado lo potencia
+		Al máximo poder, el tornado se desata sobre el enemigo más cercano
+		Vuelve a usar esta habilidad para desatar el tornado antes de tiempo
+		10 segundos de tiempo de recarga
+		'''
+}
+
+SoulLanternEffect: {
+	DisplayName: Prisión de almas
+	Tooltip: Úsala en un enemigo para capturar una parte de su alma en la linterna
+}
+
+TimsInspectEffect: {
+	DisplayName: Sentido de pociones
+	Tooltip: Otorga un aura que revela las pociones soltadas por los enemigos cercanos
+}
+
+DCUEffect: {
+	DisplayName: Unidad de contención del Taladro
+	Tooltip: "[i:2768] Invoca una montura Taladro mejorada"
+}
+
+RunicCandleEffect: {
+	DisplayName: Ritual rúnico
+	Tooltip: Reúne maná de ti mismo y de los enemigos cercanos para potenciar el próximo golpe de tu arma
+}
+
+AncientShadowBolt: {
+	DisplayName: Explosión de sombra
+	Tooltip:
+		'''
+		Dispara un par de explosiones de sombra que describen un arco hacia tu cursor
+		Los enemigos alcanzados reciben un 40% más de daño de los efectos negativos dañinos durante 8 segundos
+		12 segundos de tiempo de recarga
 		'''
 }

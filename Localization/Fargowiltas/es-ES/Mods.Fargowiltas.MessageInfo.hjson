@@ -1,0 +1,50 @@
+Common: {
+	Exclamation: !
+	Period: .
+}
+
+SpacePylonNotNearSiblings: Esa torre necesita a los hermanos mutados para funcionar.
+NearbySpacePylonNotNearSiblings: La torre cercana necesita a los hermanos mutados para funcionar.
+NewItemUnlocked: ¡Se ha desbloqueado un nuevo objeto en la tienda de {0}!
+HaveAwoken: ¡{0} han despertado!
+// Cancel Event
+CancelEvent: ¡Los invasores se han marchado!
+CancelPumpkinMoon: La Luna calabaza se desvanece...
+CancelFrostMoon: La Luna Gélida se desvanece...
+CancelEclipse: ¡No hay ningún eclipse solar!
+CancelBloodMoon: La Luna de Sangre desciende...
+CancelWindyDay: ¡El viento ha cesado!
+CancelOOA: ¡El Ejército del Antiguo se retira!
+CancelSandstorm: ¡La tormenta de arena ha terminado!
+CancelLunarEvent: ¡No hay criaturas celestiales invadiendo!
+CancelRain: ¡La lluvia ha terminado!
+// Summons
+StartWindyDay: El viento empieza a aullar.
+StartSandStorm: Ha comenzado una tormenta de arena.
+StartLanternNight: ¡Aumentó la frecuencia de la Noche de los farolillos!
+StopLanternNight: Frecuencia de la Noche de los farolillos restablecida por defecto.
+StartLunarEvent: ¡Los Pilares Celestiales han despertado!
+StartRain: Nubes de lluvia cubren el cielo.
+// Swarm Summons
+OverloadBee: ¡Un zumbido ensordecedor te atraviesa!
+OverloadBetsy: ¡El verdadero Ejército del Antiguo está atacando!
+OverloadBrain: ¡El cerebro galáctico desciende de las estrellas!
+OverloadCultist: ¡Cánticos ensordecedores llenan tus oídos!
+OverloadDarkMage: ¡Sientes que has enfurecido a un bibliotecario!
+OverloadDeer: ¡La Constante se apodera de todo!
+OverloadDestroyer: ¡El suelo se desplaza con precisión calculada!
+OverloadEmpress: ¡Desciende el cielo de balas!
+OverloadEye: ¡Innumerables ojos fijos atraviesan el velo mientras se amalgaman en uno solo!
+OverloadFish: ¡El océano se convulsiona de terror!
+OverloadGolem: ¡Sientes que lo vas a pasar muy mal!
+OverloadMoon: ¡El viento susurra la llegada de la muerte!
+OverloadPlant: ¡La selva late al unísono!
+OverloadPrime: ¡Un frío enfermizo envuelve el mundo!
+OverloadQueenSlime: ¡Bienvenido a la lluvia de slime aún más verdadera!
+OverloadSkele: ¡Un gran traqueteo de huesos surge de la mazmorra!
+OverloadSlimeCrown: ¡Bienvenido a la verdadera lluvia de slime!
+OverloadTwins: ¡Los ojos se llenan de determinación!
+OverloadWall: ¡Una fortaleza de carne surge de las profundidades!
+OverloadWorm: ¡El planeta tiembla desde el núcleo!
+// Swarm Misc
+SwarmDefeated: ¡El jefe energizado ha sido derrotado!

@@ -1,18 +1,15 @@
 CrossBalanceGeneric: "Cross-mod Balance: "
-DamageUpGeneric: Damage increased by {0}%
-DamageDownGeneric: Damage decreased by {0}%
+DamageUpGeneric: Increased damage by {0}%
+DamageDownGeneric: Decreased damage by {0}%
 PickPowerDownGeneric: Pickaxe power decreased by {0}%
-MagicDagger: Damage decreased by 50% in Pre-Hardmode
 ProfanedCrystal: Massively reduced damage with any minions active
 MythrilEnch: Less effective on rogue weapons
 OrichalcumEnch: Debuff damage increase reduced to 1.5x
-Daawnlight: Effect disabled while Tin Enchantment effect is active
-SlimyShield: Does not inflict Oiled
 FlightMastery: Flight stats decreased when fighting non-Souls Mod bosses
 EarthForce: Debuff damage increase reduced to 100%
 LifeForce: Flight stats and wing time decreased when fighting non-Souls Mod bosses
-OnionPackUpgrade: Slot merged with [i:FargowiltasSouls/MutantsPact]Mutant's Pact
-PactOnionUpgrade: Slot merged with [i:CalamityMod/CelestialOnion]Celestial Onion, granting a full slot
+OnionPackUpgrade: Slot merged with] [i:FargowiltasSouls/MutantsPact][c/ffb3b3:Mutant's Pact
+PactOnionUpgrade: Slot merged with] [i:CalamityMod/CelestialOnion][c/ffb3b3:Celestial Onion, granting a full slot
 Laudanum: Halved strength of most positive debuff effects
 TheSponge: Increased recharge time and delay by 25%
 ExoBox: Decreased speed by 40%
@@ -20,3 +17,4 @@ HardmodeSwords: Stat buffs decreased
 OceanCrest: Grants immunity to Eternity debuffs caused by entering water
 // truth be told I have absolutely no idea what this enchantment is so the key name is just that
 CalEnch: Accumulated damage capped at 500.000
+PickSpeedUpGeneric: Pickaxe speed increased by {0}%

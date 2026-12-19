@@ -14,7 +14,6 @@ EternityRevDifficulty: {
 		Por defecto, el comportamiento del [c/00FFFF:Modo Eternidad] tiene prioridad. Esto puede cambiarse en la configuración.
 		{$Mods.FargowiltasSouls.UI.ExpandedFeatures}
 		[i:1612][c/00ff00:Se recomienda usar el Mostrador de Efectos Negativos del Fargo's Mutant Mod (en configuración)]
-
 		'''
 	Activation: ¡El Modo Eternidad-Revengeance se ha activado!
 	Deactivation: El Modo Eternidad-Revengeance se ha desactivado.
@@ -64,12 +63,27 @@ UI: {
 		ADVERTENCIA: ¡El DLC de Fargo's Souls NO es compatible con Calamity Overhaul!
 		¡Desactiva Calamity Overhaul o prepárate para varios errores, problemas de balance e interacciones rotas!
 		'''
+
+	StatSheet: {
+		Rogue: Pícaro
+		RogueDamage: Daño de pícaro: {0}%
+		RogueCrit: Crítico de pícaro: {0}%
+		StealthMax: Sigilo máximo: {0}
+		StandingRegen: Regeneración de sigilo quieto: {0}
+		MovingRegen: Regeneración de sigilo en movimiento: {0}
+		RogueVelocity: Velocidad adicional de pícaro: {0}%
+	}
 }
 
 Buffs: {
 	CalamitousPresenceBuff: {
 		Description: Defensa, reducción de daño y regeneración de vida reducidas; efecto Sanguijuela Lunar; radio de contacto reducido
 		DisplayName: Presencia Calamitosa
+	}
+
+	RevealedBuff: {
+		DisplayName: Efecto Revelado
+		Description: Tu sigilo de pícaro y la velocidad de lanzamiento se han arruinado
 	}
 }
 

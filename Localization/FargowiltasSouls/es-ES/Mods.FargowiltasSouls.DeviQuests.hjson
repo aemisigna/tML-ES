@@ -1,0 +1,107 @@
+// Quest Display Text
+RewardSingle: "{0} [i:{1}]"
+RewardStack: "{0}x {1} [i:{2}]"
+HuntTask: "{0} derrotado: {1}/{2}"
+CraftTask: Fabrica {0}
+CollectSingle: Obtén {0}
+CollectPlural: "{0} obtenido: {1}/{2}"
+NewQuests: ¡Nuevas misiones disponibles!
+QuestComplete: ¡Misión completada!
+
+// DO NOT ADD QUESTS ABOVE
+// Fargo Quests
+Dandelion: {
+	Name: Diente de león enfadado
+	Description: TODO
+}
+
+Pinky: {
+	Name: Slime rosa
+	Description: TODO
+}
+
+Nymph: {
+	Name: Contigo en la oscuridad
+	Description: TODO
+}
+
+Tim: {
+	Name: Te huelo a un kilómetro de distancia
+	Description: TODO
+}
+
+Mimic: {
+	Name: Mímico
+	Description: TODO
+}
+
+UndeadMiners: {
+	Name: Mineros no muertos
+	Description: TODO
+}
+
+Tyrantlion: {
+	Name: Soberano de las arenas
+	Description: TODO
+}
+
+Wyvern: {
+	Name: Guiverno
+	Description: TODO
+}
+
+DoctorBones: {
+	Name: Quien lo encuentra se lo queda
+	Description: TODO
+}
+
+RainbowSlime: {
+	Name: Parfait de gelatina
+	Description: TODO
+}
+
+RuneWizard: {
+	Name: Mago rúnico
+	Description: TODO
+}
+
+DungeonGuardian: {
+	Name: Guardián de la Mazmorra
+	Description: TODO
+}
+
+Dreadnautilus: {
+	Name: Nautilo terrible
+	Description: TODO
+}
+
+// TESTING
+Tutorial1: {
+	Name: Misión tutorial
+	Description: ¡Mi primera misión tutorial!
+}
+
+Tutorial2: {
+	Name: EchAscend
+	Description: ¡Me encantan los tutoriales! ¡Me encanta que me digan qué hacer en los videojuegos y que me recompensen por ello!
+}
+
+Tutorial3: {
+	Name: Varias tareas
+	Description: ¿Sabías que una misión puede tener varias tareas y recompensas? ¡Pues ahora lo sabes!
+}
+
+CraftTest: {
+	Name: Prueba de fabricación
+	Description: ¡Para esta misión debes fabricar un objeto!
+}
+
+CustomTest: {
+	Name: Prueba personalizada
+	Description: ¡Con este tipo de misión, cualquier función booleana puede convertirse en una misión!
+}
+
+CollectTest: {
+	Name: Prueba de recolección
+	Description: ¡Este tipo de tarea gira en torno a recolectar objetos!
+}

@@ -1,0 +1,192 @@
+Omnistation: {
+	DisplayName: Omniestación
+	Description: Efectos de todas las estaciones vanilla
+}
+
+Semistation: {
+	DisplayName: Semiestación
+	Description: Efectos de algunas estaciones vanilla
+}
+
+WoodDrop: {
+	DisplayName: Lluvia de Madera
+	Description: Mods.Fargowiltas.BuffDescription.WoodDrop
+}
+
+BigSuckBuff: {
+	DisplayName: Agujero negro
+	Description: Todos los objetos son atraídos a tu inventario
+}
+
+CoolCrabBuff: {
+	DisplayName: Cangrejo Genial
+	Description: Cree que deberías jugar Elden Ring
+}
+
+WormSnackBuff: {
+	DisplayName: Aperitivo de gusano
+	Description:
+		'''
+		Aumenta enormemente la tasa de aparición de Gusanos gigantes
+		Aumenta enormemente la tasa de aparición de Excavadores en Modo Difícil
+		'''
+}
+
+AmalgamatedSkullBuff: {
+	DisplayName: Cráneo amalgamado
+	Description: Aumenta enormemente la tasa de aparición de esqueletos artilleros de la mazmorra
+}
+
+AmalgamatedSpiritBuff: {
+	DisplayName: Espíritu amalgamado
+	Description: Aumenta enormemente la tasa de aparición de esqueletos magos de la mazmorra
+}
+
+AthenianIdolBuff: {
+	DisplayName: Ídolo ateniense
+	Description: Aumenta enormemente la tasa de aparición de Medusas
+}
+
+AttractiveOreBuff: {
+	DisplayName: Mineral atractivo
+	Description: Aumenta enormemente la tasa de aparición de Mineros no muertos
+}
+
+CloudSnackBuff: {
+	DisplayName: Aperitivo de nube
+	Description: Aumenta enormemente la tasa de aparición de Guivernos
+}
+
+ClownLicenseBuff: {
+	DisplayName: Licencia de payaso
+	Description: Aumenta enormemente la tasa de aparición de Payasos
+}
+
+CoreoftheFrostCoreBuff: {
+	DisplayName: Núcleo del Núcleo congelado
+	Description: Aumenta enormemente la tasa de aparición de Gólems de hielo
+}
+
+CorruptChestBuff: {
+	DisplayName: Cofre corrupto
+	Description: Hace que aparezcan Cofres falsos corruptos en la Corrupción subterránea
+}
+
+CrimsonChestBuff: {
+	DisplayName: Cofre carmesí
+	Description: Hace que aparezcan Cofres falsos carmesí en el Carmesí subterráneo
+}
+
+DemonicPlushieBuff: {
+	DisplayName: Peluche demoníaco
+	Description: Aumenta enormemente la tasa de aparición de Diablos rojos
+}
+
+DilutedRainbowMatterBuff: {
+	DisplayName: Materia de arcoíris diluida
+	Description: Aumenta enormemente la tasa de aparición de Slimes arcoíris
+}
+
+EggplantBuff: {
+	DisplayName: Berenjena
+	Description: Aumenta enormemente la tasa de aparición de Doctor Látigo
+}
+
+ForbiddenForbiddenFragmentBuff: {
+	DisplayName: Fragmento prohibido prohibido
+	Description: Aumenta enormemente la tasa de aparición de Elementales de arena
+}
+
+GnomeHatBuff: {
+	DisplayName: Sombrero de gnomo
+	Description: Aumenta enormemente la tasa de aparición de Gnomos
+}
+
+GoblinScrapBuff: {
+	DisplayName: Galletas de Duende explorador
+	Description: Aumenta enormemente la tasa de aparición de Duendes exploradores
+}
+
+GrandCrossBuff: {
+	DisplayName: Gran cruz
+	Description: Aumenta enormemente la tasa de aparición de Paladines
+}
+
+HallowChestBuff: {
+	DisplayName: Cofre sagrado
+	Description: Hace que aparezcan Cofres falsos sagrados en el Sagrado subterráneo
+}
+
+HeartChocolateBuff: {
+	DisplayName: Chocolate de corazón
+	Description: Aumenta enormemente la tasa de aparición de Niñas perdidas
+}
+
+HolyGrailBuff: {
+	DisplayName: Santo Grial
+	Description: Aumenta enormemente la tasa de aparición de Tim
+}
+
+JungleChestBuff: {
+	DisplayName: Cofre de la selva
+	Description: Hace que aparezcan Cofres falsos de la selva en la selva subterránea
+}
+
+LeesHeadbandBuff: {
+	DisplayName: Cinta de Lee
+	Description: Aumenta enormemente la tasa de aparición de Hueso Lee
+}
+
+MothLampBuff: {
+	DisplayName: Lámpara de polillas
+	Description: Aumenta enormemente la tasa de aparición de Polillas
+}
+
+MothronEggBuff: {
+	DisplayName: Huevo de Polillón
+	Description: Aumenta enormemente la tasa de aparición de Polillón
+}
+
+PincushionBuff: {
+	DisplayName: Alfiletero
+	Description: Aumenta enormemente la tasa de aparición de Cabezaclavo
+}
+
+PinkSlimeCrownBuff: {
+	DisplayName: Tiara de slime rosa
+	Description: Aumenta enormemente la tasa de aparición de Slimes rosas
+}
+
+PirateFlagBuff: {
+	DisplayName: Bandera pirata
+	Description: Aumenta enormemente la tasa de aparición de Capitanes piratas
+}
+
+RuneOrbBuff: {
+	DisplayName: Orbe rúnico
+	Description: Aumenta enormemente la tasa de aparición de Magos rúnicos
+}
+
+ShadowflameIdolBuff: {
+	DisplayName: Ídolo de llama sombría
+	Description: Aumenta enormemente la tasa de aparición de Duendes brujos
+}
+
+SlimyLockBoxBuff: {
+	DisplayName: Cerradura babosa
+	Description: Aumenta enormemente la tasa de aparición de Slimes de las mazmorras
+}
+
+SuspiciousLookingChestBuff: {
+	DisplayName: Cofre de aspecto sospechoso
+	Description:
+		'''
+		Aumenta enormemente la tasa de aparición de Cofres falsos
+		Aumenta enormemente la tasa de aparición de Cofres falsos de hielo en el bioma de hielo
+		'''
+}
+
+FairFightBuff: {
+	DisplayName: Pelea justa
+	Description: El poder del Energizante limita tu movilidad
+}

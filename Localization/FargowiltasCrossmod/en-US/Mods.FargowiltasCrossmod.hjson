@@ -1,4 +1,4 @@
-﻿EternityRevDifficulty: {
+EternityRevDifficulty: {
 	Name: Eternity-Revengeance
 	ShortDescription: "[c/00FFFF:The intended Calamity-Souls experience. Can only be enabled in Expert Mode]"
 	ExpandedDescription:
@@ -61,12 +61,27 @@ UI: {
 		WARNING: Fargo's Souls DLC is NOT compatible with Calamity Overhaul!
 		Either disable Calamity Overhaul, or expect several bugs, balance issues, and broken interactions!
 		'''
+
+	StatSheet: {
+		Rogue: Rogue
+		RogueDamage: Rogue Damage: {0}%
+		RogueCrit: Rogue Critical: {0}%
+		StealthMax: Max Stealth: {0}
+		StandingRegen: Standing Stealth Regen: {0}
+		MovingRegen: Moving Stealth Regen: {0}
+		RogueVelocity: Rogue Bonus Velocity: {0}%
+	}
 }
 
 Buffs: {
 	CalamitousPresenceBuff: {
 		Description: Defense, damage reduction, and life regen reduced; Moon Leech effect; reduced graze radius
 		DisplayName: Calamitous Presence
+	}
+
+	RevealedBuff: {
+		DisplayName: Revealed Buff
+		Description: Your rogue stealth and throwing velocity have been busted
 	}
 }
 

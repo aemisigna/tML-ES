@@ -9,8 +9,8 @@ AccursedSarcophagusBuff: {
 }
 
 BabyAbomBuff: {
-	DisplayName: Bebé Abom
-	Description: Haciendo kickflips sobre una guadaña
+	DisplayName: Abomini
+	Description: Volando con aire amenazante con una guadaña
 }
 
 BabySilhouetteBuff: {
@@ -25,12 +25,12 @@ BiteSizeBaronBuff: {
 
 ChibiDeviBuff: {
 	DisplayName: Chibi Devi
-	Description: Está interesada en 'ti'
+	Description: Parloteando a la mínima ocasión
 }
 
 MutantSpawnBuff: {
 	DisplayName: Cría de Mutant
-	Description: Cría de Mutant
+	Description: Sí, todavía tienes que pagar la manutención
 }
 
 SeekerOfTreasuresBuff: {
@@ -41,11 +41,6 @@ SeekerOfTreasuresBuff: {
 NibbleBuff: {
 	DisplayName: Mordisco
 	Description: Solo un bocadito (por favor)
-}
-
-MonkBuff: {
-	DisplayName: Meditación
-	Description: Tu Impulso de Monje está listo
 }
 
 ObsidianLavaWetBuff: {
@@ -120,7 +115,7 @@ AbomFangBuff: {
 
 AbomPresenceBuff: {
 	DisplayName: Presencia Abominable
-	Description: Defensa, reducción de daño y regeneración de vida reducidas; efecto Sanguijuela Lunar
+	Description: Incapaz de robar vida
 }
 
 BaronsBurdenBuff: {
@@ -150,12 +145,12 @@ MutantFangBuff: {
 
 MutantPresenceBuff: {
 	DisplayName: Presencia de Mutant
-	Description: Defensa, reducción de daño y curación reducidas; radio de roce reducido; algunos efectos de accesorios desactivados
+	Description: Reduce la curación recibida y el radio de roce, desactiva las esquivas
 }
 
-HellFireBuff: {
-	DisplayName: Fuego Infernal
-	Description: Mods.FargowiltasSouls.BuffDescription.HellFireBuff
+SoulBurnBuff: {
+	DisplayName: Quemadura de alma
+	Description: Mods.FargowiltasSouls.BuffDescription.SoulBurnBuff
 }
 
 MagicalCleanseCDBuff: {
@@ -164,48 +159,33 @@ MagicalCleanseCDBuff: {
 }
 
 AbomCooldownBuff: {
-	DisplayName: Tiempo de Reutilización Abominable
+	DisplayName: Tiempo de recarga estigio
 	Description: Aún no puedes resistir otro ataque
 }
 
 AbomRebirthBuff: {
-	DisplayName: Renacimiento Abominable
+	DisplayName: Anastasis
 	Description: No puedes morir a menos que te golpeen
 }
 
 AnticoagulationBuff: {
 	DisplayName: Anticoagulación
-	Description: Pierdes vida, derramas sangre al ser herido, los enemigos la beberán y se volverán más fuertes
-}
-
-AntisocialBuff: {
-	DisplayName: Antisocial
-	Description: Tienes menos amigos y menos daño de invocación
-}
-
-AtrophiedBuff: {
-	DisplayName: Atrofiado
-	Description: Tus músculos se están deteriorando
+	Description: Pierdes sangre al ser herido, lo que potencia a los enemigos
 }
 
 BerserkedBuff: {
 	DisplayName: Enfurecido
-	Description: Ofensiva aumentada, defensa reducida, y no puedes controlarte
+	Description: Mayor velocidad de ataque, menor defensa, y no puedes controlarte
 }
 
 BloodDrinkerBuff: {
 	DisplayName: Bebedor de Sangre
-	Description: Aumenta un 30% el daño
+	Description: 25% más de daño
 }
 
 BloodthirstyBuff: {
 	DisplayName: Sediento de Sangre
-	Description: Aumenta enormemente la tasa de aparición de enemigos
-}
-
-BrainOfConfusionBuff: {
-	DisplayName: Quiebre Mental
-	Description: Reduce un 30% el daño infligido
+	Description: Mayor tasa de aparición de enemigos
 }
 
 ClippedWingsBuff: {
@@ -213,29 +193,20 @@ ClippedWingsBuff: {
 	Description: No puedes volar ni usar las botas cohete
 }
 
-CrippledBuff: {
-	DisplayName: Lisiado
-	Description: No puedes correr
-}
-
 CurseoftheMoonBuff: {
 	DisplayName: Maldición de la Luna
-	Description: La ira de la luna te consume
+	Description: La ira de la luna te consume, defensa, reducción de daño, daño y probabilidad de golpe crítico reducidos
 }
 
 DefenselessBuff: {
 	DisplayName: Indefenso
-	Description: Tu guardia está completamente rota
+	Description: Recibir daño debilita tu armadura
+	DefenseLoss: -{0}
 }
 
 FlamesoftheUniverseBuff: {
-	DisplayName: Llamas del Cosmos
+	DisplayName: Llamas del Universo
 	Description: Los mismísimos cielos te han juzgado
-}
-
-FlippedBuff: {
-	DisplayName: Invertido
-	Description: Tu gravedad está invertida
 }
 
 HallowIlluminatedBuff: {
@@ -252,54 +223,23 @@ FusedBuff: {
 	Description:
 		'''
 		Vas a salir con un estallido
-		Quédate quieto un segundo para desactivarte
+		¡Choca con un enemigo para pasárselo!
 		'''
-}
-
-GodEaterBuff: {
-	DisplayName: Comedioses
-	Description: Tu alma está maldita por la ira divina
-}
-
-GuiltyBuff: {
-	DisplayName: Culpable
-	Description: Armas embotadas por la culpa de haber matado criaturas inocentes
 }
 
 HexedBuff: {
 	DisplayName: Embrujado
-	Description: Tus ataques curan a los enemigos
-}
-
-HolyPriceBuff: {
-	DisplayName: Precio Sagrado
-	Description: Reduce un 30% la velocidad de ataque
-}
-
-HypothermiaBuff: {
-	DisplayName: Hipotermia
-	Description: Tus proyectiles amistosos se ralentizan y recibes más daño de los ataques de frío
-}
-
-InfestedBuff: {
-	DisplayName: Infestado
-	Description: Esto solo puede empeorar
+	Description: Tus ataques curan a tu hechicero
 }
 
 IvyVenomBuff: {
 	DisplayName: Veneno de Hiedra
-	Description: Pierdes vida, se convertirá en Neurotoxina a los 20 segundos
-	Transform: ¡¡Tu Veneno de Hiedra se ha convertido en Neurotoxina!!
+	Description: Perdiendo vida
 }
 
-JammedBuff: {
-	DisplayName: Atascado
-	Description: Tus armas a distancia están defectuosas
-}
-
-LethargicBuff: {
-	DisplayName: Letárgico
-	Description: Tus armas se sienten lentas
+BoneFractureBuff: {
+	DisplayName: Fractura ósea
+	Description: Velocidad de objeto reducida
 }
 
 LightningRodBuff: {
@@ -313,29 +253,9 @@ LihzahrdBlessingBuff: {
 	Message: ¡La luz del altar brilla sobre ti!
 }
 
-LihzahrdCurseBuff: {
-	DisplayName: Maldición de Lihzahrd
-	Description: Cables desactivados en el Templo de la Jungla
-}
-
-LivingWastelandBuff: {
-	DisplayName: Páramo Viviente
-	Description: Todo a tu alrededor se pudre
-}
-
-LoosePocketsBuff: {
-	DisplayName: Bolsillos Flojos
-	Description: Podrían quitarte un objeto
-}
-
-LovestruckBuff: {
-	DisplayName: Enamorado
-	Description: ¡Estás enamorado!
-}
-
 LowGroundBuff: {
 	DisplayName: Terreno Bajo
-	Description: Sin ganchos, no puedes pararte sobre plataformas ni líquidos
+	Description: No puedes usar ganchos ni monturas voladoras, ni pararte sobre plataformas ni líquidos
 }
 
 LowGroundEridanusBuff: {
@@ -345,7 +265,7 @@ LowGroundEridanusBuff: {
 
 MarkedforDeathBuff: {
 	DisplayName: Marcado para la Muerte
-	Description: Simplemente no te dejes golpear
+	Description: Mayor daño recibido
 }
 
 MidasBuff: {
@@ -353,29 +273,29 @@ MidasBuff: {
 	Description: Sueltas dinero al ser golpeado
 }
 
-MutantNibbleBuff: {
-	DisplayName: Mordisco de Mutant
-	Description: No puedes curarte en absoluto
-}
-
-NanoInjectionBuff: {
-	DisplayName: Inyección Nano
-	Description: Regeneración de vida y estadísticas reducidas
-}
-
 NeurotoxinBuff: {
 	DisplayName: Neurotoxina
 	Description: Tu cuerpo se está apagando
 }
 
-NullificationCurseBuff: {
-	DisplayName: Maldición de Anulación
-	Description: ¡El Señor de la Luna alterna sus resistencias a los tipos de daño!
+PoweroftheCosmosBuff: {
+	DisplayName: Resonancia cósmica
+	Description:
+		'''
+		¡Las armas que coinciden con la fase lunar del Señor de la Luna infligen 1.75x de daño!
+		Las invocaciones infligen 0.5x de daño mientras no sostienes un arma de invocación
+		'''
+	CombatText: ¡1.75x de daño {0}!
+	Melee: cuerpo a cuerpo
+	Ranged: a distancia
+	Magic: mágico
+	Summon: de invocación
+	All: todo
 }
 
 OceanicMaulBuff: {
 	DisplayName: Embate Oceánico
-	Description: Las estadísticas defensivas y la vida máxima son devastadas
+	Description: Defensa destrozada, sangrado
 	LifeUp: +5 de vida máxima
 	LifeDown: -5 de vida máxima
 }
@@ -395,24 +315,9 @@ PungentGazeBuff: {
 	Description: Mods.FargowiltasSouls.BuffDescription.PungentGazeBuff
 }
 
-PurgedBuff: {
-	DisplayName: Purgado
-	Description: Los efectos de esquive no funcionan
-}
-
-PurifiedBuff: {
-	DisplayName: Purificado
-	Description: Estás purificado
-}
-
 RefreshedBuff: {
 	DisplayName: Renovado
 	Description: Movilidad y tiempo de vuelo aumentados
-}
-
-ReverseManaFlowBuff: {
-	DisplayName: Flujo de Maná Invertido
-	Description: Tus armas mágicas bloquean tu maná durante un tiempo
 }
 
 RottingBuff: {
@@ -438,12 +343,12 @@ ShadowflameBuff: {
 
 SmiteBuff: {
 	DisplayName: Castigo Divino
-	Description: Regeneración de vida reducida y un 20% más de daño recibido
+	Description: Mayor daño recibido, no puedes usar efectos de esquiva
 }
 
 SqueakyToyBuff: {
 	DisplayName: Juguete Chirriante
-	Description: ¡Tus ataques son juguetes chirriantes!
+	Description: ¡Tus ataques son inofensivos!
 }
 
 StunnedBuff: {
@@ -454,11 +359,6 @@ StunnedBuff: {
 SwarmingBuff: {
 	DisplayName: Enjambrado
 	Description: ¡Los avispones te atacan desde todas las direcciones!
-}
-
-ThiefCDBuff: {
-	DisplayName: Tiempo de Reutilización de Ladrón
-	Description: Tus objetos aún no pueden volver a ser robados
 }
 
 UnluckyBuff: {
@@ -506,19 +406,9 @@ PlanterasChildBuff: {
 	Description: La cría de Plantera te protegerá
 }
 
-ProbesBuff: {
-	DisplayName: Sondas
-	Description: Las sondas te protegerán
-}
-
-PungentEyeballBuff: {
-	DisplayName: Globo Ocular Acre
-	Description: El globo ocular acre te protegerá
-}
-
-RainbowSlimeBuff: {
-	DisplayName: Slime Arcoíris
-	Description: El Slime Arcoíris te protegerá
+LithosphericLanternBuff: {
+	DisplayName: Linterna sombría
+	Description: La Linterna sombría te protegerá
 }
 
 SaucerMinionBuff: {
@@ -541,8 +431,8 @@ TrueEyesBuff: {
 	Description: Los ojos de Cthulhu te protegerán
 }
 
-TwinsEXBuff: {
-	DisplayName: Gemelos EX
+OmniscienceBuff: {
+	DisplayName: Omnisciencia
 	Description: Los verdaderos Gemelos lucharán por ti
 }
 
@@ -556,14 +446,9 @@ BabyLifelightBuff: {
 	Description: Contempla la luz de un ángel
 }
 
-BrokenShellBuff: {
-	DisplayName: Caparazón Roto
-	Description: Aún no puedes meterte en tu caparazón
-}
-
-CrimsonRegenBuff: {
-	DisplayName: Curación Carmesí
-	Description: Tu fuerza vital se está acumulando
+ShellSmashBuff: {
+	DisplayName: Golpe de caparazón
+	Description: Velocidad de movimiento y de ataque muy aumentadas
 }
 
 FirstStrikeBuff: {
@@ -591,24 +476,14 @@ GoldenStasisCDBuff: {
 	Description: Aún no puedes volverte dorado
 }
 
-HallowCooldownBuff: {
-	DisplayName: Tiempo de Reutilización de Espada Sagrada
-	Description: Tu espada aún no puede reflejar proyectiles
-}
-
-HuntressBleedBuff: {
-	DisplayName: Sangrado de Cazadora
-	Description: Mods.FargowiltasSouls.BuffDescription.HuntressBleedBuff
-}
-
-HuntressCDBuff: {
-	DisplayName: Tiempo de Reutilización de Lluvia de Flechas
-	Description: Aún no puedes desencadenar otra lluvia de flechas
-}
-
 LeadPoisonBuff: {
 	DisplayName: Envenenamiento por Plomo
 	Description: Mods.FargowiltasSouls.BuffDescription.LeadPoisonBuff
+}
+
+LeadPoisonSpreadBuff: {
+	DisplayName: Envenenamiento por plomo
+	Description: Mods.FargowiltasSouls.Buffs.LeadPoisonSpreadBuff.Description
 }
 
 MoltenAmplifyBuff: {
@@ -621,29 +496,9 @@ OriPoisonBuff: {
 	Description: Mods.FargowiltasSouls.BuffDescription.OriPoisonBuff
 }
 
-ShellHideBuff: {
-	DisplayName: Refugio en Caparazón
-	Description: Los proyectiles están siendo bloqueados
-}
-
-SnowstormCDBuff: {
-	DisplayName: Tiempo de Reutilización de Tormenta de Nieve
-	Description: Aún no puedes enfriar
-}
-
 SolarFlareBuff: {
 	DisplayName: Llamarada Solar
 	Description: Mods.FargowiltasSouls.BuffDescription.SolarFlareBuff
-}
-
-SuperBleedBuff: {
-	DisplayName: Géiser de Sangre
-	Description: Mods.FargowiltasSouls.BuffDescription.SuperBleedBuff
-}
-
-CorruptingBuff: {
-	DisplayName: Marchitamiento
-	Description: Te estás marchitando
 }
 
 TimeFrozenBuff: {
@@ -661,11 +516,6 @@ TitaniumCDBuff: {
 	Description: Estás cargando el Escudo de Titanio
 }
 
-VortexCDBuff: {
-	DisplayName: Tiempo de Reutilización de Vórtice
-	Description: Aún no puedes generar otro vórtice
-}
-
 SuperchargedBuff: {
 	DisplayName: Sobrecargado
 	Description: Aumenta en un 20% la velocidad de movimiento, aumenta un 10% la velocidad de ataque, tus ataques electrifican
@@ -676,29 +526,9 @@ MoonBowBuff: {
 	Description: Tu arco está potenciado por magia lunar
 }
 
-TribalCharmClickBuff: {
-	DisplayName: Amuleto Tribal
-	Description: Obtienes un instante de daño aumentado al hacer clic para atacar
-}
-
 TwinsInstallBuff: {
 	DisplayName: Instalación de Los Gemelos
 	Description: Efectos de Fuego Maldito e Icor
-}
-
-WretchedHexBuff: {
-	DisplayName: Maleficio Miserable
-	Description: Tentáculos de fuego de las sombras y daño enormemente aumentado, pero velocidad y defensas enormemente reducidas
-}
-
-CorruptedBuff: {
-	DisplayName: Marchito
-	Description: Te has marchitado
-}
-
-CorruptedBuffForce: {
-	DisplayName: Marchito (Fuerza)
-	Description: Te has marchitado
 }
 
 JungleMimicSummonBuff: {
@@ -708,12 +538,12 @@ JungleMimicSummonBuff: {
 
 GladiatorBuff: {
 	DisplayName: Fuerza de Gladiador
-	Description: Daño y reducción de daño aumentados, inmunidad al retroceso, lluvia de lanzas mejorada
+	Description: Mayor reducción de daño, inmunidad al retroceso, lluvia de lanzas mejorada
 }
 
 GladiatorSpiritBuff: {
 	DisplayName: Fuerza de Gladiador
-	Description: +15% de reducción de daño, +30% de daño, inmunidad al retroceso, daño de golpes sucesivos mejorado
+	Description: +10% de reducción de daño, inmunidad al retroceso, mejor daño de golpes sucesivos
 }
 
 ROBBuff: {
@@ -734,7 +564,7 @@ SublimationBuff: {
 }
 
 CoffinTossBuff: {
-	DisplayName: Lanzamiento de Ataúd
+	DisplayName: Lanzamiento de ataúd
 	Description: ""
 }
 
@@ -748,34 +578,14 @@ MagicalCurseBuff: {
 	Description: Mods.FargowiltasSouls.Buffs.MagicalCurseBuff.Description
 }
 
-MoonFangBuff: {
-	DisplayName: Colmillo Lunar
-	Description: No puedes regenerar vida
-}
-
 WitheredForceBuff: {
 	DisplayName: Fuerza Marchita
 	Description: Mods.FargowiltasSouls.Buffs.WitheredForceBuff.Description
 }
 
-TimberBleedBuff: {
-	DisplayName: Sangrado de Tala
-	Description: Mods.FargowiltasSouls.Buffs.TimberBleedBuff.Description
-}
-
 EarthPoison: {
 	DisplayName: Veneno de Tierra
 	Description: Mods.FargowiltasSouls.Buffs.EarthPoison.Description
-}
-
-WitheredBuff: {
-	DisplayName: Marchito
-	Description: Mods.FargowiltasSouls.Buffs.WitheredBuff.Description
-}
-
-WitheredWizardBuff: {
-	DisplayName: Mago Marchito
-	Description: Mods.FargowiltasSouls.Buffs.WitheredWizardBuff.Description
 }
 
 MushroomPowerBuff: {
@@ -784,28 +594,28 @@ MushroomPowerBuff: {
 }
 
 SolarBuff: {
-	DisplayName: Mejora Solar
-	Description: Reducción de daño aumentada
+	DisplayName: Potenciación solar
+	Description: 5% menos de daño
 }
 
 VortexBuff: {
-	DisplayName: Mejora de Vórtice
-	Description: Probabilidad de ataque crítico aumentada
+	DisplayName: Potenciación de Vórtice
+	Description: 15% más de probabilidad de golpe crítico
 }
 
 NebulaBuff: {
-	DisplayName: Mejora de Nebulosa
+	DisplayName: Potenciación de Nebulosa
 	Description: Regeneración de vida aumentada
 }
 
 StardustBuff: {
-	DisplayName: Mejora de Polvo Estelar
-	Description: Daño aumentado
+	DisplayName: Potenciación de Polvo estelar
+	Description: 15% más de daño
 }
 
 AmbrosiaBuff: {
 	DisplayName: Ambrosía
-	Description: +30% de daño, +30% de velocidad cuerpo a cuerpo, +20% de reducción de daño, +5 de regeneración de vida, el daño de invocación puede ser crítico
+	Description: +20% de daño, +8% de reducción de daño, mayor regeneración de vida
 }
 
 MutantDesperationBuff: {
@@ -818,7 +628,214 @@ TouhouHoardBuff: {
 	Description: Los seres míticos lucharán por ti
 }
 
+BleedingOutBuff: {
+	DisplayName: Desangrándote
+	Description: ¡Te desangras rápidamente!
+}
+
+SilverBuff: {
+	DisplayName: Impulso de parry
+	Description: 100% más de daño
+}
+
 GrabbedHarmlessBuff: {
 	DisplayName: Agarrado
 	Description: ¡Aporrea las teclas de movimiento para escapar!
+}
+
+DaybrokenBuff: {
+	DisplayName: Quebrantado por el día
+	Description: Incinerado por rayos solares
+}
+
+VortexStealthCDBuff: {
+	DisplayName: Tiempo de recarga del sigilo de Vórtice
+	Description: Aún no puedes volver a ser sigiloso
+}
+
+ExpixiveBuff: {
+	DisplayName: Expixive
+	Description: Las hadas menores lucharán hasta el final por ti
+}
+
+QuicksandBuff: {
+	DisplayName: Arenas movedizas
+	Description: Te estás hundiendo
+}
+
+DragonSupportBuff: {
+	DisplayName: ¡El Dragón!
+	Description: No te estoy llamando «buen dragón», ese beneficio era [i:5395]
+}
+
+TigerFoodBuff: {
+	DisplayName: Rambo y Dingo
+	Description: Amigos para siempre
+}
+
+EridinisBuff: {
+	DisplayName: Eridinis
+	Description: Eridinis te sigue
+}
+
+BabyNatureBuff: {
+	DisplayName: Hydraling
+	Description: Un Hydraling te sigue
+}
+
+MiniCoffinBuff: {
+	DisplayName: Ataúd de bolsillo
+	Description: Un Ataúd de bolsillo te acecha
+}
+
+MiniTrojanSquirrelBuff: {
+	DisplayName: Ardilla Troyana
+	Description: Un mecha ardilla en miniatura camina detrás de ti
+}
+
+BabyEarthBuff: {
+	DisplayName: Dirt
+	Description: Dirt te sigue
+}
+
+DynamiteSquirrelBuff: {
+	DisplayName: Ardilla dinamita
+	Description: La ardilla dinamita luchará por ti
+}
+
+GelatinMinionBuff: {
+	DisplayName: Sujeto de Gelatina
+	Description: El Sujeto de gelatina luchará por ti
+}
+
+BabyBaronBuff: {
+	DisplayName: Baronet, el Desterrado
+	Description: Baronet te sigue
+}
+
+DeerSinewBuff: {
+	DisplayName: Tendón de Ciervo
+	Description:
+		'''
+		Permite embestir sin accesorio de embestida
+		Toca dos veces una dirección
+		Recibir daño te Ralentiza brevemente
+		Tu daño se reduce a 0.9x
+		Todos los efectos se anulan si se desactiva o ya hay otra embestida en uso
+		'''
+}
+
+AdeptBuffAllies: {
+	DisplayName: Destreza
+	Description: Mayor defensa y probabilidad de golpe crítico
+}
+
+FlonxMountBuff: {
+	DisplayName: Beneficio de montura Flonx
+	Description: Mods.FargowiltasSouls.Buffs.FlonxMountBuff.Description
+}
+
+DestroyerWhipDebuff: {
+	DisplayName: Efecto negativo del Látigo del Destructor
+	Description: Mods.FargowiltasSouls.Buffs.DestroyerWhipDebuff.Description
+}
+
+SoulMinionBuff: {
+	DisplayName: Espíritu a la deriva
+	Description: Los espíritus a la deriva lucharán por ti
+}
+
+GuttedHeartCDBuff: {
+	DisplayName: Tiempo de recarga del Corazón destripado
+	Description: Tu escudo de enredaderas se está regenerando
+}
+
+BeeDamageBuff: {
+	DisplayName: Bzzzzzzzz
+	Description: Bzzzzzzzzzzzzzzzzz!!!!!!!!!!!!!!
+}
+
+ShadowAmplifyBuff: {
+	DisplayName: Beneficio de amplificación de sombra
+	Description: Mods.FargowiltasSouls.Buffs.ShadowAmplifyBuff.Description
+}
+
+HiveDamageBuff: {
+	DisplayName: Bzzzzzzzz
+	Description: Bzzzzzzzzzzzzzzzzz!!!!!!!!!!!!!!
+}
+
+AdeptBuffUser: {
+	DisplayName: Destreza
+	Description: Mayor probabilidad de golpe crítico de invocación
+}
+
+SkewerBleed: {
+	DisplayName: Sangrado de pincho
+	Description: Desangrándote
+}
+
+NaturePoison: {
+	DisplayName: Veneno de la naturaleza
+	Description: Mods.FargowiltasSouls.Buffs.NaturePoison.Description
+}
+
+ChlorophyteSpored: {
+	DisplayName: Esporas de clorofita
+	Description: Mods.FargowiltasSouls.Buffs.ChlorophyteSpored.Description
+}
+
+TrueEyeBuff: {
+	DisplayName: Ojo eterno
+	Description: El Ojo eterno te protegerá
+}
+
+TailWhipDebuff: {
+	DisplayName: Efecto negativo del Latigazo de cola
+	Description: Mods.FargowiltasSouls.Buffs.TailWhipDebuff.Description
+}
+
+ApprenticeEarthBuff: {
+	DisplayName: Beneficio de Tierra del Aprendiz
+	Description: La tierra te maldice
+}
+
+ApprenticeBuff: {
+	DisplayName: Bendición del Aprendiz
+	Description: Tu cuerpo se siente más fuerte
+}
+
+ApprenticeWillBuff: {
+	DisplayName: Beneficio de Voluntad del Aprendiz
+	Description: Mods.FargowiltasSouls.Buffs.ApprenticeWillBuff.Description
+}
+
+OrganPileBuff: {
+	DisplayName: Montón de órganos
+	Description: Los órganos etéreos lucharán por ti
+}
+
+OrganBileBuff: {
+	DisplayName: Corrosión
+	Description: Defensa reducida
+}
+
+NebulaResonance: {
+	DisplayName: Resonancia de Nebulosa
+	Description: 1.3x de daño mágico
+}
+
+SolarResonance: {
+	DisplayName: Resonancia solar
+	Description: 1.3x de daño cuerpo a cuerpo
+}
+
+StardustResonance: {
+	DisplayName: Resonancia de Polvo estelar
+	Description: 1.3x de daño de invocación
+}
+
+VortexResonance: {
+	DisplayName: Resonancia de Vórtice
+	Description: 1.3x de daño a distancia
 }

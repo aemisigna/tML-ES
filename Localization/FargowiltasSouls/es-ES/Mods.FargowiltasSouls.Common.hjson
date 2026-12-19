@@ -1,4 +1,4 @@
 AccessorySlot: {
-	EModeSlotFunctional: Encantamiento, Esencia, Fuerza, o Alma
-	EModeSlotVanity: Encantamiento Social, Esencia, Fuerza, o Alma
+	EModeSlotFunctional: Encantamiento, Fuerza o Alma
+	EModeSlotVanity: Encantamiento social, Fuerza o Alma
 }

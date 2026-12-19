@@ -1,0 +1,124 @@
+AeolusBootsAchievement: {
+	FriendlyName: Botas del Infinito +1
+	Description: Obtén las Botas de Eolo, las mejores suelas de todas las tierras.
+}
+
+LifelightAchievement: {
+	FriendlyName: Perforacielos
+	Description: Derrota a Mascotaluz, la acaparadora de tesoros más reluciente del Sagrado.
+}
+
+CursedCoffinAchievement: {
+	FriendlyName: Saqueador de tumbas
+	Description: Derrota al Ataúd Maldito, la inquieta colección de incontables almas.
+}
+
+EnchantmentAchievement: {
+	FriendlyName: Encantado
+	Description: Obtén un Encantamiento, una poderosa encarnación del verdadero potencial de un conjunto de armadura.
+}
+
+ForceAchievement: {
+	FriendlyName: Forzudo
+	Description: Obtén una Fuerza, una conglomeración potenciada de Encantamientos.
+}
+
+SoulAchievement: {
+	FriendlyName: Espiritual
+	Description: Obtén un Alma, la culminación de un conjunto de habilidades para los más diestros.
+}
+
+EridanusAchievement: {
+	FriendlyName: Victoria del más débil
+	Description: Derrota a Eridanus.
+}
+
+FirstEternityBossAchievement: {
+	FriendlyName: Largo camino por delante
+	Description: Derrota a tu primer jefe en el Modo Eternidad.
+}
+
+PenetratorAchievement: {
+	FriendlyName: Nuevo jefe en la ciudad
+	Description: Obtén el Penetrador, un arma forjada de creación y destrucción.
+}
+
+SparklingLoveAchievement: {
+	FriendlyName: Con todo tu amor
+	Description: Obtén el Amor Centelleante, un arma forjada de adoración y desamor.
+}
+
+StyxGazerAchievement: {
+	FriendlyName: Laevateinn
+	Description: Obtén el Observador de Styx, un arma forjada de miedo y engaño.
+}
+
+SwarmWeaponAchievement: {
+	FriendlyName: Pon a prueba tu poder
+	Description: Usando uno de los potentes energizantes, fabrica el arma más poderosa para añadirla a tu arsenal.
+}
+
+PerfectParryAchievement: {
+	FriendlyName: Esquivar es opcional
+	Description: ¡Sincroniza perfectamente tu parry usando el Encantamiento de plata o similar y cosecha los beneficios!
+}
+
+SuperAttackAchievement: {
+	FriendlyName: 632146P
+	Description: Desata un poderoso ataque mientras llevas los conjuntos de armadura Nekomi o Styx.
+}
+
+FiftyDeathToEternityBossAchievement: {
+	FriendlyName: Dilema de capacidad
+	Description: Muere cincuenta veces ante jefes del Modo Eternidad.
+}
+
+BanishedBaronAchievement: {
+	FriendlyName: De vuelta por sangre
+	Description: Derrota al Barón Desterrado, una imitación imperfecta de la especie de los tiburones.
+}
+
+MasochistCompletionAchievement: {
+	FriendlyName: Analgesia
+	Description: Abraza el masoquismo.
+}
+
+EternityCompletionAchievement: {
+	FriendlyName: Lemniscata
+	Description: Abraza la eternidad.
+}
+
+TrojanSquirrelAchievement: {
+	FriendlyName: Más listo de lo que parece
+	Description: Derrota a la Ardilla Troyana, un imponente artilugio compuesto de maderos de todo el territorio.
+}
+
+ReviveAchievement: {
+	FriendlyName: Caído pero no vencido
+	Description: Gana una pelea contra un jefe después de que una reanimación te salve la vida.
+}
+
+AbominationnAchievement: {
+	FriendlyName: Fuera de temporada
+	Description: Derrota a Abominationn, una presencia aterradora que porta armamento avanzado y el poder del propio clima.
+}
+
+DevianttAchievement: {
+	FriendlyName: Cae el telón
+	Description: Derrota a Deviantt, una joven y excéntrica artista y dramaturga durante su nueva gran obra.
+}
+
+MutantAchievement: {
+	FriendlyName: Monstruosidad
+	Description: Derrota a Mutant, lo último que se interpone entre tú y tu ascensión hacia el poder eterno.
+}
+
+SoulOfEternityAchievement: {
+	FriendlyName: Apoteosis
+	Description: Fusiona el Alma de la Eternidad.
+}
+
+FarceAchievement: {
+	FriendlyName: Farsa
+	Description: ¡Equipa a la vez todos los Encantamientos que componen una Fuerza para demostrar tu compromiso con los elementos!
+}

@@ -1,0 +1,37 @@
+FountainOcean: Al activarse, fuerza el estado del bioma circundante a Océano
+FountainDesert: Al activarse, fuerza el estado del bioma circundante a Desierto
+FountainJungle: Al activarse, fuerza el estado del bioma circundante a Selva
+FountainSnow: Al activarse, fuerza el estado del bioma circundante a Nieve
+FountainCorruption: Al activarse, fuerza el estado del bioma circundante a Corrupción
+FountainCrimson: Al activarse, fuerza el estado del bioma circundante a Carmesí
+FountainHallow: Al activarse, fuerza el estado del bioma circundante a Bendición (solo en modo Difícil)
+CatchNPCs: También puede capturar a los habitantes del pueblo
+ExtraLure1: También otorga un señuelo adicional
+Lures2: Lanza 2 señuelos a la vez
+Lures3: Lanza 3 señuelos a la vez
+Lures5: Lanza 5 señuelos a la vez
+AutoTorch: Cambia automáticamente las antorchas colocadas para aumentar la suerte
+TrueTorchLuck: Respeta la suerte real de antorchas al reemplazarlas, que puede diferir de las opciones por defecto
+UnlimitedBuff30: Bonificación ilimitada con {0} unidades en el inventario, el almacenamiento portátil o el Enfriador de pociones
+UnlimitedUse30: Uso ilimitado con 30 unidades
+PermanentEffectNearby: Al colocarse, otorga de forma permanente la bonificación {0} a los jugadores cercanos
+WorksFromBanks: Los efectos de inventario también funcionan desde la Hucha y la Caja fuerte
+SoldBySquirrel: Vendido por Squirrel: cuando es obtenido
+SomeMaterialsSold: Algunos materiales vendidos por Squirrel: cuando son obtenidos
+CraftableMaterialsSold: Materiales fabricables vendidos por Squirrel: cuando son obtenidos
+SoldAtThirtyStack: Vendido por Squirrel: cuando se obtiene un montón de 30 unidades
+SoldBy: Vendido por
+SeveralVendors: varios vendedores
+SacrificablePlural: Se le puede dar de comer a la Ardilla {0} veces más
+Sacrificable: Se le puede dar de comer a la Ardilla 1 vez más
+SacrificeEvent: Dáselo a la Ardilla para un evento especial
+SacrificeEventPlural: Dale {0} a la Ardilla para un evento especial
+EnchantedTreeDupable: Se puede duplicar con el Árbol encantado
+ScopeViewToggle: Visión de prismáticos desactivada
+Shimmerable: Se transforma con centello en
+ShimmerableFrom: Se obtiene con centello desde
+ShimmerableBoth: Se obtiene con centello desde y se transforma en
+TreeTreasure: Se puede obtener de los Tesoros de árbol de Lumberjack
+FasterBedSpeed: Acelera el tiempo {0}x más cuando estás completamente dormido
+PermanentEffectNearbyPickup: Una vez obtenido, al colocarse otorga de forma permanente la bonificación {0} a los jugadores cercanos
+HerbFertilizer: Se puede extractinar para obtener Fertilizante de hierbas

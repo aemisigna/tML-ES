@@ -5,7 +5,7 @@ AbomBoss: {
 
 	BossChecklistIntegration: {
 		EntryName: "{$Mods.FargowiltasSouls.NPCs.AbomBoss.DisplayName}"
-		SpawnInfo: Aparece usando [i:FargowiltasSouls/AbomsCurse]
+		SpawnInfo: Se invoca usando [i:FargowiltasSouls/AbomsCurse].
 		DespawnMessage: Abominationn no ve a ningún oponente digno...
 		KilledAllMessage: Abominationn ha destruido a todos.
 	}
@@ -18,7 +18,7 @@ TrojanSquirrel: {
 
 	BossChecklistIntegration: {
 		EntryName: "{$Mods.FargowiltasSouls.NPCs.TrojanSquirrel.DisplayName}"
-		SpawnInfo: Aparece usando [i:FargowiltasSouls/SquirrelCoatofArms]
+		SpawnInfo: Se invoca usando [i:FargowiltasSouls/SquirrelCoatofArms].
 		DespawnMessage: La Ardilla Troyana regresa a su clan de ardillas...
 	}
 }
@@ -138,7 +138,7 @@ BrainIllusion.DisplayName: Cerebro de Cthulhu
 BrainIllusion2.DisplayName: Cerebro de Cthulhu
 BrainIllusionAttack.DisplayName: Cerebro de Cthulhu
 CreeperGutted.DisplayName: Reptador Destripado
-CrystalLeaf.DisplayName: Hoja de Cristal
+CrystalLeaf.DisplayName: Espora de Plantera
 DetonatingBubble.DisplayName: Mods.FargowiltasSouls.NPCs.DetonatingBubble.DisplayName
 DetonatingBubbleEX.DisplayName: Burbuja Detonante
 GelatinSlime.DisplayName: Slime de Cristal
@@ -148,10 +148,11 @@ MutantBoss_April.DisplayName: Yharim Matadioses
 
 MutantBoss: {
 	DisplayName: Mutant
+	SurviveText: ¡Sobrevive!
 
 	BossChecklistIntegration: {
 		EntryName: "{$Mods.FargowiltasSouls.NPCs.MutantBoss.DisplayName}"
-		SpawnInfo: Lanza [i:FargowiltasSouls/AbominationnVoodooDoll] a un charco de lava mientras Abominationn está vivo en presencia de Mutant.
+		SpawnInfo: Se invoca usando [i:FargowiltasSouls/MutantsCurse].
 		DespawnMessage: Mutant sella su poder una vez más...
 		KilledAllMessage: Mutant ha eviscerado a todos bajo sus manos.
 	}
@@ -201,7 +202,7 @@ MutantBoss: {
 		Random39: ¡NO QUEDARÁ DE TI MÁS QUE RECUERDOS!
 		Random40: ¡ME ASEGURARÉ DE QUE NO QUEDE NADA QUE ENTERRAR!
 		Random41: ¡NI SIQUIERA LOS FUEGOS DEL INFIERNO SE COMPARAN!
-		Random42: Creo que tus células están demasiado separadas. ¿Qué tal si te lo arreglo?
+		Random42: Creo que tus células están algo demasiado separadas. ¿Qué tal si lo arreglo por ti?
 		Random43: Desgarraré hasta tus átomos.
 		Random44: Eres como un niño, rebuznando ante un dios eterno.
 		Random45: Mancharé esas almas con tu sangre.
@@ -251,7 +252,7 @@ MutantBoss: {
 		Quote19: Si no esquivas esto, te lo mereces.
 		Quote20: ¿Por qué estoy usando esto?
 		Quote21: ¿Puedes seguir el ritmo?
-		Quote22: ¡No importa cuántas veces libres esta batalla, jamás ganarás! Soy un cruel dios de la eternidad. Empuño las ramas de Yggdrasil y Ragnarok, el azufre arremolinado de Calamity, las sombras incesantes de Sacred Tools, las Magias de tinte azul, los Espíritus consagrados de tierras arcanas, el poder ascendente de Avalon ascendido, la bendición todopoderosa de la Nova del Ultraseer, la esencia despierta de los Ancients perdidos, la luz y la sombra abrasadoras del radiante Split universal, las máquinas que deforman mundos y las herramientas que moldean ciudades de Lui, ¡y la convergencia cósmica que anuncia la Cacería del Viejo Dios!
+		Quote22: ¡No importa cuántas veces pelees esta batalla, nunca ganarás! Soy un dios cruel de la eternidad. Empuño las ramas de Yggdrasil y de Ragnarok, el azufre arremolinado de Calamity, las sombras incesantes de Sacred Tools, las Magias teñidas de azul, los Espíritus sagrados de tierras arcanas, el poder ascendente de la Avalon ascendida, la bendición omnipotente de la Nova del Ultravidente, la esencia despertada de los Antiguos perdidos, la luz y la sombra abrasadoras de la radiante Split universal, las máquinas que deforman el mundo y las herramientas que moldean ciudades de Lui, ¡y la convergencia cósmica que anuncia la Caza del Dios Antiguo!
 		Quote23: La naturaleza se une contra ti.
 		Quote24: ¡El Asalto Excel de la Emperatriz!
 		Quote25: ¿Creíste que había terminado?
@@ -259,7 +260,7 @@ MutantBoss: {
 		Quote27: ¡MUERE, NECIO TERRARIO! ¡DIJERON QUE HABÍA 3 PORTADORES DEL FIN, PERO YO SOY EL CUARTO, UN QUEBRANTADOR DE LA REALIDAD! EL INFIERNO NO ACEPTA ESCORIA COMO TÚ, ASÍ QUE SUFRE POR SIEMPRE EN MI INTERMINABLE EMBESTIDA DE PODER INFINITO, ¡EL POTENCIAL DE ETERNIDADES LLEVADO A LAS APOTEOSIS MÁXIMAS ABSOLUTAS! ¡TU ALMA IMPÍA SERÁ CONSUMIDA POR ABISMOS MÁS PROFUNDOS QUE LOS CONFINES MÁS HONDOS DEL INFIERNO!
 		Quote28: ¡CONTROLO EL PODER QUE HA LLEGADO DESDE LOS CONFINES MÁS LEJANOS DEL UNIVERSO, UNIENDO DIMENSIONES, MANIPULANDO TERRARIA, MASACRANDO MASOQUISTAS Y JUZGANDO CIELOS! DURANTE SIGLOS ME HE ENTRENADO CON UNA SOLA META: PURGAR EL MUNDO DE LOS INDIGNOS, ABATIR A LOS DÉBILES Y TRAER EL VERDADERO PODER. ¡EN LAS ALTURAS MÁS ELEVADAS DEL CIELO, MI HERMANO REINA SOBRE EL FIRMAMENTO! ¡PRONTO, TODA TERRARIA SERÁ PURGADA DE LOS INDIGNOS Y COMENZARÁ UNA NUEVA ERA! ¡UNA NUEVA ERA DE GRANDEZA! ¡UNA ERA DORADA DONDE SOLO EXISTAN SERES ABSOLUTOS! MUERTE, INFIERNO, MAREA; ¡SOY EL OMEGA Y EL ALFA, EL PRINCIPIO Y EL FIN! PODER TODOPODEROSO; REVELACIONES. SER ABSOLUTO, PUREZA ABSOLUTA.
 		Quote29: ¡ENTRE LAS NECIAS PALABRERÍAS DEL MUNDO MORTAL HE ALCANZADO UN PODER QUE ALGUNA VEZ FUE DESTERRADO AL BORDE DE LA GALAXIA! TRAIGO CALAMIDADES, CATÁSTROFES Y CATACLISMOS; PODERES SOBRENATURALES DERIVADOS DE LA PALABRA ABSOLUTA DEL DESTINO. ¡SIENTE CÓMO MI IRA UBICUA TE HUNDE EN LA TIERRA COMO UN FORJADOR DE MUNDOS PLASMA SU MUNDO EN LA REALIDAD!
-		Quote30: ¡EL OJO DEL TIRADOR PALIDECE EN COMPARACIÓN CON MI PERCEPCIÓN DE LA REALIDAD! ¡LA FURIA DE LOS BERSERKERS NO ES MÁS QUE LA DE UNOS CONEJITOS! ¡LOS OLÍMPICOS, UN DIOS MENOR; LOS ARCHIMAGOS, UNOS FARSANTES! EL DOMINIO DEL VUELO, LA VOLUNTAD DE HIERRO DE UN COLOSO; ¡AMBOS CONCEPTOS ELEMENTALES! ¿UN CONJURADOR NO ES MÁS QUE UN MAGO AMBULANTE, UN PESCADOR DE ARRASTRE, UNA ASTILLA COMPARADO CON MI DOMINIO DE LA VIDA? ¡VELOCIDAD SUPERSÓNICA, TIEMPO A LA VELOCIDAD DE LA LUZ! ¡LA LUZ GLORIOSA TE ELIMINARÁ, NECIO BUFÓN!!
+		Quote30: ¡EL OJO DEL TIRADOR PALIDECE EN COMPARACIÓN CON MI PERCEPCIÓN DE LA REALIDAD! ¡LA IRA DEL BERSERKER NO ES MÁS QUE UNA DE CONEJOS! ¡EL VAGABUNDO ES UN DIOS MENOR, EL ARCHIMAGO UN FARSANTE! ¡UN DOMINIO DEL VUELO, LA VOLUNTAD DE HIERRO DE UN COLOSO; AMBOS CONCEPTOS ELEMENTALES! ¿UN CONJURADOR NO ES MÁS QUE UN MAGO CHARLATÁN, UN ARRASTRERO, UNA MOTA COMPARADO CON MI DOMINIO DE LA VIDA? ¡VELOCIDAD SUPERSÓNICA, TIEMPO A LA VELOCIDAD DE LA LUZ! ¡LA LUZ GLORIOSA TE ELIMINARÁ, INSENSATO BUFÓN!
 		Quote31: AAAAAAAAAAAAAAAAAAAAAAAAAA
 		Quote32: ¡No tengo ni un solo arrepentimiento en mi existencia!
 		Quote33: Ah, cierto... mi resurrección...
@@ -276,7 +277,7 @@ DeviBoss: {
 
 	BossChecklistIntegration: {
 		EntryName: "{$Mods.FargowiltasSouls.NPCs.DeviBoss.DisplayName}"
-		SpawnInfo: Aparece usando [i:FargowiltasSouls/DevisCurse]
+		SpawnInfo: Se invoca usando [i:FargowiltasSouls/DevisCurse].
 		DespawnMessage: Deviantt se aburre de la batalla...
 		KilledAllMessage: Deviantt ya tuvo suficiente con su demostración de amor.
 	}
@@ -291,17 +292,18 @@ DeviBoss: {
 		Reject1: ¡Demuestra que eres lo bastante fuerte y no me importará, pero ni un segundo antes!
 		Reject2: Toma, puedes quedarte con esto de vuelta.
 		Reject3: ¡Volvamos a poner en marcha el espectáculo!
+		Maso: Bah, ¿a quién engaño? ¡Largo de aquí!
 	}
 }
 
 ShadowOrbNPC.DisplayName: Orbe de las Sombras
 
-LifeChallenger: {
+Lifelight: {
 	DisplayName: Mascotaluz
 
 	BossChecklistIntegration: {
-		EntryName: "{$Mods.FargowiltasSouls.NPCs.LifeChallenger.DisplayName}"
-		SpawnInfo: Aparece usando [i:FargowiltasSouls/FragilePixieLamp] en la Bendición durante el día.
+		EntryName: "{$Mods.FargowiltasSouls.NPCs.Lifelight.DisplayName}"
+		SpawnInfo: Se invoca usando [i:FargowiltasSouls/CrystallineEffigy] en el Sagrado de día.
 		DespawnMessage: Mascotaluz se desvanece...
 	}
 
@@ -318,6 +320,8 @@ BanishedBaron: {
 	}
 
 	Slurp: slurp
+	Weather: Huracán
+	FablesTitle: Imitación imperfecta
 }
 
 CursedCoffin: {
@@ -325,12 +329,12 @@ CursedCoffin: {
 
 	BossChecklistIntegration: {
 		EntryName: "{$Mods.FargowiltasSouls.NPCs.CursedCoffin.DisplayName}"
-		SpawnInfo: Despertado usando [i:FargowiltasSouls/CoffinSummon] en una cámara especial de la Pirámide
+		SpawnInfo: Derrota a 2 Almas errantes, generadas desde las Urnas [i:FargowiltasSouls/CursedUrn] del desierto subterráneo, y luego desafía en una cámara especial de la Pirámide. Usa [i:FargowiltasSouls/CursedArtifact] para volver a invocar.
 		DespawnMessage: El Ataúd Maldito se entierra de nuevo en las profundidades arenosas...
 	}
 }
 
-CursedSpirit.DisplayName: Espíritu Maldito
+CursedSpirit.DisplayName: Masa de almas maldita
 DetonatingBubbleNPC.DisplayName: Burbuja Detonante
 StardustMinion.DisplayName: Súbdito de Polvo Estelar
 StardustDragon.DisplayName: Dragón de Polvo Estelar
@@ -382,8 +386,12 @@ CursedCoffinInactive.DisplayName: Ataúd Misterioso
 UnconsciousDeviantt: {
 	DisplayName: ???
 	Unconscious: ...
-	UnconsciousChatButton: Comprobar el pulso
-	Introduction: ¿Eh? ¿Que si estoy bien? Supongo que mi truco totalmente planeado de caer del cielo pareció doloroso. ¡Soy {0}, tu nueva (y mucho más genial que el otro) guía! Toma esto antes de partir, ¡seguro que te será útil!
+	Button1: Tocar
+	Button2: Continuar
+	Button3: ¡Vale!
+	Hat1: Ay, caray, ¡mi cabeza! ¿Qué pasa con tanta gravedad aquí?
+	Hat2: E-espera, ¿dónde está...? Eh, ¡tú! Pareces consciente. Ayúdame a encontrar mi sombrero, ¡y haré que valga la pena!
+	HatReward: ¡Matthew, ahí estás! Gracias por encontrarlo. Estaba empezando a preocuparme de que ese desagradable Eridanus lo hubiera secuestrado... lo conoces, ¿verdad?
 }
 
 ReleasedMutant: {
@@ -392,3 +400,73 @@ ReleasedMutant: {
 	TalkToHim: ¿Quién eres?
 	Introduction: Ya has oído hablar de mí. Pero ¿quién eres tú? No, tu nombre no, no me interesa. Te pregunto cuánto dinero estás dispuesto a gastar en mi mercancía.
 }
+
+ReleasedAbom: {
+	DisplayName: ???
+	Chat: ¿Que si estoy bien? ¿Qué? ¡Ah, eso era parte del plan! ¡El plan que TÚ arruinaste! Ah, olvídalo.
+	TalkToHim: ¿Quién eres?
+	Introduction: Mato gente. No me importa nada más. Estoy como que, agarren a ese puto tipo ahora mismo
+}
+
+Tyrantlion: {
+	DisplayName: Tyrantlion
+
+	BossChecklistIntegration: {
+		EntryName: "{$Mods.FargowiltasSouls.NPCs.Tyrantlion.DisplayName}"
+		SpawnInfo: Aparece pasado un tiempo durante una Tormenta de arena [i:Fargowiltas/ForbiddenScarab], o se puede invocar con [i:FargowiltasSouls/PortableAntColony].
+		DespawnMessage: Tyrantlion se esconde de nuevo en la arena...
+		KilledAllMessage: Tyrantlion ha protegido su colonia.
+	}
+}
+
+BloodPuddle.DisplayName: Charco de sangre
+SoulVortex.DisplayName: Vórtice de almas
+CactusMimic.DisplayName: Mímico de cactus
+BowlingSpit.DisplayName: Bola de saliva
+TavernkeepPortal.DisplayName: Portal del Tabernero
+GoblinFlag.DisplayName: Bandera de duende
+GoblinBarrel.DisplayName: Barril de duende
+AbomCage.DisplayName: Abominationn enjaulado
+VagrantSoul.DisplayName: Alma errante
+ShadowMaster.DisplayName: Maestro de las sombras
+Harpoyle.DisplayName: Harpoyle
+
+Escarghost: {
+	DisplayName: Escarghost
+
+	BossChecklistIntegration: {
+		EntryName: "{$Mods.FargowiltasSouls.NPCs.Escarghost.DisplayName}"
+		SpawnInfo: Aparece pasado un tiempo durante una Ventisca [i:Fargowiltas/WeatherBalloon], o se puede invocar con [i:FargowiltasSouls/SlimyBranch].
+		DespawnMessage: Escarghost se desvanece entre la niebla...
+		KilledAllMessage: Escarghost ha hecho que todos se pierdan en la niebla.
+	}
+}
+
+Flonx.DisplayName: Flonx
+Flunx.DisplayName: Flunx
+GoblinFlagAura.DisplayName: Aura de bandera de duende
+SnowElemental.DisplayName: Elemental de nieve
+Wendidog.DisplayName: Wendidog
+Chipmunk.DisplayName: Ardilla listada
+SquirrelSquire.DisplayName: Ardilla escudero
+Bungus.DisplayName: Bungus
+SquirrelMage.DisplayName: Ardilla mago
+Beehive.DisplayName: Colmena
+SquirrelBrute.DisplayName: Ardilla bruto
+
+DragonSnatcher: {
+	DisplayName: Atrapador dragón
+
+	BossChecklistIntegration: {
+		EntryName: "{$Mods.FargowiltasSouls.NPCs.DragonSnatcher.DisplayName}"
+		SpawnInfo: Se encuentra en madrigueras de la selva subterránea, o se puede invocar con [i:FargowiltasSouls/DragonSeed].
+		DespawnMessage: Atrapador dragón vuelve a su madriguera...
+		KilledAllMessage: Atrapador dragón ha devorado a todos los jugadores.
+	}
+}
+
+BabySnatcher.DisplayName: Atrapador bebé
+FaceMonsterHead.DisplayName: Monstruo con cara
+ChipmunkAcorn.DisplayName: Bellota de ardilla listada
+BrokenHero.DisplayName: Héroe roto
+Matthew.DisplayName: Matthew

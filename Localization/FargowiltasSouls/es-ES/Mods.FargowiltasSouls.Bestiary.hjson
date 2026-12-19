@@ -1,8 +1,11 @@
 TophatSquirrelCritter: ¡Esta ardilla encontró un sombrero elegante! ¿Qué hará con este nuevo poder? Probablemente no mucho, la verdad.
+CactusMimic: ¿Se movió ese cactus? ¿O era simplemente una alucinación por el calor del desierto...?
 GuttedCreeper: Sigue defendiendo el corazón del Carmesí incluso cuando está metido en el bolsillo de alguien. ¡Eran malos, pero ahora son buenos!
+DD2Shielder: Una incorporación reciente a las fuerzas de Etheria. Crea un campo de fuerza que absorbe proyectiles.
+DD2Jammer: ¡Este demonio electrizante pretende paralizar tus defensas! Atento a cualquier centinela que necesite ayuda.
 RoyalSubject: El crecimiento de estas aspirantes a reina se ha visto atrofiado. Las feromonas emitidas por su soberana las han convocado en su ayuda.
 GelatinSubject: Guardianas de élite de la reina. Erigen una barrera mágica y dan su vida para defender a su soberana.
-AbomSaucer: La cabina está repleta de piezas de máquina. Abominationn comanda estas torretas de control remoto mediante un chip en su cañón bláster.
+AbomSaucer: Tener conexiones con la Armada Espacial Marciana parece dar sus frutos...
 LesserFairy: Atraídas por el resplandor del Campeón de la Vida, a estas hadas no les importa nada más que cumplir sus órdenes.
 LesserSquirrel: Estas pequeñas criaturas ayudaron a construir la Ardilla de Troya. No son conscientes de los pequeños explosivos adheridos a ellas.
 ShadowOrb: Cúmulos de oscuridad que concentran su poder. Mantienen el telón de la noche bajado al servicio de su amo.
@@ -10,10 +13,10 @@ ShadowOrbNPC: Cúmulos de oscuridad que concentran su poder. Mantienen el telón
 TrojanSquirrel: ¡Construida por ardillas, para ardillas! Hecha de maderas recolectadas de numerosas tierras. Caben en ella muchas más ardillas de las que parece.
 GuardianOfAncientTreasures: Acecha en las profundidades subterráneas, custodiando celosamente su tesoro de joyas y metales preciosos. Sus escamas son duras como la piedra.
 CursedCoffin: Una fusión sin mente de más de un centenar de almas malvadas. Se alimenta de los cuerpos de viajeros perdidos y añade sus espíritus a sí mismo.
-LifeChallenger: El brillo que emana de su núcleo es relajante pero hipnótico. Domina a los organismos inferiores. Su verdadera forma no puede percibirse.
+Lifelight: El brillo que emana de su núcleo es relajante pero hipnótico. Domina a los organismos inferiores. Su verdadera forma no puede percibirse.
 Silhouette: Un ser elusivo que siempre viaja al amparo de una niebla negra en la noche. Se siente vulnerable cuando su verdadera forma queda expuesta.
 FrigidHydrangaea: Esta bestia dracónica hiberna en las cavernas heladas y solo despierta cuando se la provoca. ¿De verdad debería vivir en el frío?
-BanishedBaron: Expulsado de la jerarquía, se escondió mientras intentaba repararse. Un trabajo imperfecto dejó mermadas su fuerza y velocidad.
+BanishedBaron: Expulsado de la jerarquía, Willbur se ocultó en soledad construyendo una máquina lo bastante poderosa para obtener su venganza.
 MagmaConstruct: Supervisor del núcleo del planeta. Se ha apoderado del Inframundo en ausencia del antiguo amo de la tierra. No tiene partes orgánicas.
 TimberChampion: Canalizar una Fuerza le ha otorgado a este artilugio de madera un poder fantástico. Pero ¿no te resulta familiar esa ardilla en la cabina?
 TerraChampion: Solo el cerebro de esta serpiente colosal sigue siendo orgánico. Transformado en roca y metal encantados, su cuerpo es impenetrable a los ataques.
@@ -26,4 +29,17 @@ EarthChampion: Fusionarse con una Fuerza le ha provocado un subidón de poder. E
 CosmosChampion: Este noble guerrero una vez viajó por las estrellas en busca de oponentes dignos. Se asentó en las cercanías tras toparse con cierto trío mutado.
 DeviBoss: Lanza hechizos de luz y amor con un hacha viviente hecha de maldad. Debe de tomarse la muerte muy a la ligera, dado que nunca lucha demasiado por proteger un pueblo.
 AbomBoss: Su hoja divide el alma misma. Todos los fenómenos sobrenaturales son su dominio, pero no usa ataques celestiales por respeto a Mutant.
-MutantBoss: El guardián de la eternidad. El poder supremo encarnado. Amo de todo, con dominio sobre cada aspecto del combate. Quizás vino de un mundo más allá de aquel abismo dimensional…
+MutantBoss: El guardián de la eternidad. El poder supremo encarnado. Amo de todo con dominio sobre cada aspecto del combate.
+VagrantSoul: A veces las almas que residen en el Ataúd Maldito escapan de su confinamiento y se adentran profundamente en el desierto.
+Harpoyle: Una arpía brutal que defiende ferozmente su territorio con ataques de golpes contundentes.
+Flonx: Un anciano de su tribu. Guía a los jóvenes Flunx a través de las gélidas cuevas con su inmaculado hocico, manteniéndolos calientes con su lustroso pelaje blanco.
+Tyrantlion: Gobernando su nido en un extraño cambio respecto a la norma de su especie, Tyrantlion da órdenes a los hormigas león para que patrullen los túneles, saqueando gemas valiosas y baratijas de todo el desierto para adornar su melena incrustada.
+Escarghost: Cuentan historias de una aparición de nervios y órganos flotantes que vaga entre las cegadoras ventiscas y guía a los aventureros perdidos hacia lo más profundo de la fría noche...
+Chipmunk: Estas pequeñas ardillas de propósito general mantienen el taller y lanzan bellotas a los intrusos como si fueran ladrillos.
+SquirrelSquire: Una ardilla intrépida que se lanzaría contra el mismísimo Cthulhu con nada más que un palo puntiagudo si tuviera la oportunidad.
+SquirrelMage: De vez en cuando, una ardilla de gemas desarrolla interés por la magia, se pone una túnica y un sombrero de mago, y empieza a presumir.
+SquirrelBrute: Golpea los árboles para que llueven bellotas al suelo y poder recogerlas. Sus pasatiempos incluyen aporrear, machacar y zurrar.
+Bungus: Hongorebotes evolucionados que utilizan su elasticidad aumentada para obtener nutrientes de una forma más... agresiva. El nombre viene de la combinación de rebote y hongo.
+SnowElemental: Los elementales de agua débiles pueden verse sublimándose bajo el duro frío de la tundra. Sus nuevas formas nevadas les otorgan un camuflaje eficaz.
+DragonSnatcher: Esta exótica planta de dientes afilados, que protege ferozmente su nido, tiene la inusual capacidad de escupir fuego como un dragón. ¿Cómo es que no ha quemado su guarida subterránea?
+Matthew: Este pequeñín fue encontrado por Abominationn, quien se lo regaló a Deviantt con la esperanza de que la hiciera más fuerte. Aunque al principio estaba molesto, se ha encariñado con Deviantt y ahora forman un dúo mortal.

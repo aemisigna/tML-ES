@@ -1,10 +1,29 @@
-SoulTogglerButton: Abrir el alternador de efectos
+SoulToggler: Activación de efectos
+ActiveSkillMenu: Habilidades activas
+CraftingTreeMenu: Árbol de fabricación
+
+DeviQuestBoard: {
+	Menu: Tablón de misiones
+	Title: Tablón de misiones
+	InfoBlank: ¡Selecciona una misión!
+	TaskButton: Tareas
+	RewardButton: Recompensas
+	SubmitButton: Entregar
+	TasksHeader: Tareas actuales
+	RewardsHeader: Recompensas de finalización
+}
+
+StatSheet: {
+	AttackSpeed: Velocidad de ataque: {0}%
+	SummonCritical: Crítico de invocación: {0}%
+}
+
+Biomes.SquirrelWorkshop: Taller de ardillas
 Standard: Modo Estándar
 Eternity: Modo Eternidad
+EternityShort: Eternidad
 Masochist: Modo Masoquista
-// added this, fargo please update your localization files I'm tired of dealing with this shit
-MasochistMode: Modo Masoquista
-EternityMode: Modo Eternidad
+MasochistShort: Masoquista
 EternityEnabled: El Modo Eternidad está activado
 MasochistEnabled: El Modo Masoquista está activado
 EternityDisabled: El Modo Eternidad está desactivado
@@ -13,12 +32,22 @@ RightClickSelectDifficulty: Clic derecho para seleccionar dificultad
 HoldShift: Mantén presionado Shift para leer más
 Close: Cerrar
 OpenKeybinds: Abrir atajos de teclado
+ActiveSkillMenuButton: Abrir habilidades activas
+ModName: "[c/00FFFF:Fargo's Souls] "
+ThreatTeleportDeny: ¡Derrota la amenaza actual antes de poder teletransportarte aquí!
 
 TitleLinks: {
 	Patreon: Patreon
 	Github: Github
 }
 
+Controls: {
+	LeftClick: Clic izquierdo
+	RightClick: Clic derecho
+}
+
+EternityDescriptionShort: La experiencia Fargo prevista. (Requiere Modo Experto)
+MasochistDescriptionShort: Desafío adicional extremadamente intenso. (Requiere Modo Eternidad y Modo Maestro)
 ExpandedStandard:
 	'''
 	Desactiva el Modo Eternidad o Masoquista.
@@ -50,13 +79,14 @@ ExpandedFeatures:
 	'''
 	Las características de Eternidad incluyen:
 
-	-Rediseña jefes y enemigos, haciéndolos más fuertes
-	-Activa el botín del Modo Maestro
-	-Nuevo botín de objetos exclusivos de Eternidad
-	-Deviantt proporciona un paquete inicial y consejos según tu progreso
-	-Mejora las estadísticas base y limita la RD del jugador al 75%
-	-Los efectos negativos desaparecen más rápido cuando no atacas; no puedes morir por efectos de daño con el tiempo salvo en Modo Masoquista
-	-Cambia la funcionalidad y la potencia de ciertos objetos
+	-Rehace jefes, enemigos y otras mecánicas
+	-Activa los botines del Modo Maestro
+	-Nuevos botines exclusivos de Eternidad
+	-Deviantt ofrece un kit inicial y consejos según tu progreso
+	-Mejora las estadísticas base y siempre reapareces con la vida máxima
+	-La reducción de daño del jugador ahora escala de forma multiplicativa, en lugar de aditiva
+	-Los efectos negativos desaparecen más rápido cuando no atacas, no puedes morir por efectos negativos de daño con el tiempo
+	-Cambia la funcionalidad y la fuerza de ciertos objetos
 	'''
 MasochistMultiplayer: -En multijugador Masoquista, cada jugador solo puede reaparecer una vez por combate de jefe
 SavedToSlot: ¡Alternadores guardados en el conjunto personalizado {0}!
@@ -66,26 +96,63 @@ TurnAllTogglesOn: Activar todos los alternadores
 SomeEffectsPreset: Preajuste de algunos efectos
 MinimalEffectsPreset: Preajuste de efectos mínimos
 CustomPreset: Preajuste personalizado {0} (clic derecho para guardar)
-// Reload button is currently removed
-ReloadToggles: Recargar alternadores (clic derecho para restablecer)
-NoToggles: ¡No tienes equipados efectos alternables!
+NoToggles: ¡No hay efectos activables equipados!
 DisplayAll: Mostrar todos
 DisplayEquipped: Mostrar equipados
 SearchText: Buscar...
 MainMenu: Fargo's
-DisabledUnequipped: Desactivado: No equipado
-ActiveSkills: Habilidades activas
-AvailableSkills: Habilidades disponibles
+BaronMenu: Marea
 SelectDifficulty: Seleccionar dificultad
 NoRespawn: Reaparición impedida: ¡Solo una reaparición por jefe en multijugador {0}!
-NoDLC:
+GameModeCategory: Modos de juego
+TogglesEternity:
 	'''
-	ADVERTENCIA: ¡Estás jugando Fargo's Souls con Calamity sin el mod de compatibilidad!
-	Recomendamos que instales el mod "Calamity - Fargo's Souls DLC" para la compatibilidad entre estos mods antes de continuar.
-	¡El DLC también agrega nuevo contenido y reworks opcionales del modo Eternidad para los jefes de Calamity!
+	Activa el Modo Eternidad, que renueva muchas partes del juego.
+	Si se combina con el Modo Maestro, activa el Modo Masoquista.
 	'''
-NoMusic:
-	'''
-	ADVERTENCIA: ¡No tienes instalado Fargo's Music Mod!
-	¡Por favor, instala Fargo's Music Mod para la experiencia completa!
-	'''
+SquirrelWorkshop: Taller de ardillas
+TogglesSquirrelWorkshop: Activa el Taller de ardillas, una mazmorra de las primeras etapas del juego.
+SnatcherDen: Madrigueras de atrapadores
+TogglesSnatcherDen: Activa las Madrigueras de atrapadores, una pequeña estructura de minijefe de la selva subterránea.
+SquirrelWorkshopGen: Construyendo un escondite ardilloso...
+ChestLootChanges: Cambios en el botín de cofres
+TogglesChestLootChanges: Activa varios cambios en el botín de los cofres.
+ChestLootChangesGen: Añadiendo cosas brillantes a los contenedores...
+
+EModeAdvisor: {
+	Summon: Método de invocación
+	NoneText: Sin recomendaciones
+	NoDeviTip: Mmm... No se me ocurre ningún buen consejo para este. ¡Lo siento!
+	NotUnlockedDevi_0: Eh, ¡volvamos a este más tarde!
+	NotUnlockedDevi_1: No estoy seguro de que estés listo para este...
+	NotUnlockedDevi_2: ¡Este es un problema para tu yo del futuro!
+	NotUnlockedDevi_3: Volveré contigo más tarde sobre este...
+	DeviPoke_0: ¡Oye!
+	DeviPoke_1: ¡Para ya!
+	DeviPoke_2: ¡Detente!
+	DeviPoke_3: ¡Déjalo ya!
+	AbomPoke: ...
+	EqualEntry: Se puede combatir indistintamente con:
+	Defeated: ¡Has derrotado a este enemigo!
+}
+
+Categories: {
+	Movement: Movimiento
+	Combat: Combate
+	Melee: Cuerpo a cuerpo
+	Ranged: A distancia
+	Magic: Magia
+	Summon: Invocador
+}
+
+ActiveSkillsUI: {
+	ActiveSkills: Habilidades activas
+	AvailableSkills: Habilidades disponibles
+	DisabledUnequipped: Desactivado: No equipado
+	DragSkill: Arrastrar habilidad
+	UnbindSkill: Desvincular habilidad
+	Unbound: Desvinculada
+	SkillUnbound: ¡La habilidad no está vinculada!
+	SkillBound: ¡La habilidad está vinculada a {0}!
+	SkillUnequipped: ¡La habilidad no está equipada!
+}

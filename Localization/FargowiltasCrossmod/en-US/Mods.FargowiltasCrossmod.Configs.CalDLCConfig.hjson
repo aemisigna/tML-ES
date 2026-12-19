@@ -22,7 +22,7 @@ EternityPriorityOverRev: {
 	Tooltip:
 		'''
 		Enabled: Eternity Mode behaviour takes priority over Calamity boss changes. Some Calamity bosses have new Eternity Mode behavior.
-		Disabled: Calamity boss changes take priority over Eternity. 
+		Disabled: Calamity boss changes take priority over Eternity.
 		'''
 }
 

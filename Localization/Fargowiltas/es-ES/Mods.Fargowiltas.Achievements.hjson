@@ -1,0 +1,54 @@
+MultitaskCenterAchievement: {
+	FriendlyName: Un tercer brazo
+	Description: ¡Despierta tus habilidades de fabricación combinando estaciones básicas en un banco compacto!
+}
+
+CrucibleofTheCosmosAchievement: {
+	FriendlyName: Maestro del oficio
+	Description: ¡Perfecciona tus capacidades de herrería combinando todas las estaciones posibles en un práctico espacio de trabajo!
+}
+
+ElementalAssemblerAchievement: {
+	FriendlyName: El Avatar
+	Description: ¡Afina tu artesanía combinando estaciones de fabricación especiales en una herramienta cómoda!
+}
+
+LumberjaxeAchievement: {
+	FriendlyName: Ojalá fueras así de genial
+	Description: Blande el Leñahacha mientras llevas un conjunto completo de ropa de Lumberjack.
+}
+
+NPCSacrificeAchievement: {
+	FriendlyName: Sacrificio ocultista
+	Description: Sacrifica a la Dríada a la Ardilla.
+}
+
+OmnistationAchievement: {
+	FriendlyName: Un faro de luz
+	Description: Mejora la Semiestación a la Omniestación, la cumbre del apoyo en la arena.
+}
+
+SemistationAchievement: {
+	FriendlyName: Es un día hermoso
+	Description: Obtén la Semiestación.
+}
+
+T1TreeTreasureAchievement: {
+	FriendlyName: ¡Mira lo que encontré!
+	Description: Consigue un tesoro de árbol de parte de Lumberjack.
+}
+
+T2TreeTreasureAchievement: {
+	FriendlyName: Sr. Maderancho
+	Description: Consigue un tesoro de árbol de parte de Lumberjack en cada bioma.
+}
+
+WiresAchievement: {
+	FriendlyName: Mira dentro
+	Description: Cables.
+}
+
+LuminiteOmniforgeAchievement: {
+	FriendlyName: Forjado en fuego estelar
+	Description: ¡Agiliza tu talento de forja combinando estaciones avanzadas en una práctica fragua!
+}

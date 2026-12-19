@@ -1,0 +1,437 @@
+FargoServerConfig: {
+	DisplayName: Configuración del servidor
+
+	Headers: {
+		Gameplay: Cambios de jugabilidad
+		Content: Contenido nuevo
+		WorldStates: Estados del mundo
+		StatMultipliers: Multiplicadores de estadísticas
+		Misc: Misceláneo
+	}
+
+	UnlimitedAmmo: {
+		Label: "[i:771] Munición ilimitada con 3996+ en modo Difícil"
+		Tooltip: La munición no se consume si tienes una pila de al menos 3996, en Modo Difícil.
+	}
+
+	UnlimitedConsumableWeapons: {
+		Label: "[i:42] Armas consumibles ilimitadas con 3996+ en modo Difícil"
+		Tooltip: Todas las armas consumibles no se consumen si tienes una pila de al menos 3996, en Modo Difícil.
+	}
+
+	PotionCooler: {
+		Label: "[i:Fargowiltas/PotionCooler] Enfriador de pociones"
+		Tooltip: Activa el Enfriador de pociones, que almacena pociones para otorgar bonificaciones infinitas a todos los jugadores.
+	}
+
+	UnlimitedPotionBuffs: {
+		Label: "[i:292] Pociones ilimitadas en pilas grandes"
+		Tooltip: Si las pociones con una duración de al menos 2 minutos deben otorgarse de forma infinita cuando se tienen en una pila grande, ya sea en el inventario o en el Enfriador de pociones.
+	}
+
+	UnlimitedPotionBuffsAmount: {
+		Label: "[i:292] Tamaño de pila de pociones ilimitadas"
+		Tooltip: Tamaño de pila que deben tener las pociones, en el inventario o en el Enfriador de pociones, para otorgar bonificaciones infinitas.
+	}
+
+	EasySummons: {
+		Label: "[i:Fargowiltas/SuspiciousSkull] Invocaciones de jefes mejoradas"
+		Tooltip: Los objetos de invocación de jefes y eventos ignoran los requisitos y ajustan la hora para cumplirlos.
+	}
+
+	BossZen: {
+		Label: "[i:3117] Desactivar apariciones de enemigos durante peleas de jefes"
+		Tooltip: Las apariciones de enemigos se suprimen por completo mientras haya un jefe activo.
+	}
+
+	AnglerQuestInstantReset: {
+		Label: "[i:2374] Renovación instantánea de misiones del Pescador"
+		Tooltip: Las misiones del Pescador se renuevan al instante cuando completas una misión del Pescador.
+	}
+
+	ExtraLures: {
+		Label: "[i:2373] Señuelos extra en las cañas de pescar"
+		Tooltip: Algunas cañas de pescar de nivel superior otorgan señuelos adicionales.
+	}
+
+	FasterLavaFishing: {
+		Label: "[i:4881] Pesca más rápida en lava"
+		Tooltip: Aumenta la velocidad de pesca en lava.
+	}
+
+	Fountains: {
+		Label: "[i:909] Las fuentes generan biomas"
+		Tooltip: Las fuentes hacen que el área cercana cuente como su bioma asociado.
+	}
+
+	PermanentStationsNearby: {
+		Label: "[i:3198] Bonificaciones de estación automáticas al estar cerca"
+		Tooltip: Las estaciones (como la Mesa de brujería o la Estación de afilado) otorgan automáticamente sus bonificaciones infinitas a los jugadores cercanos.
+	}
+
+	TorchGodEX: {
+		Label: "[i:5043] El Favor del Dios de las Antorchas cambia automáticamente las antorchas colocadas"
+		Tooltip: Respeta la suerte real de antorchas, que puede diferir del Favor del Dios de las Antorchas. Por ejemplo, cambia a Antorchas de hueso para aumentar la suerte donde otras antorchas no son aplicables.
+	}
+
+	BannerRecipes: {
+		Label: "[i:1683] Recetas de estandartes"
+		Tooltip: Añade recetas para convertir estandartes en objetos raros que suelta el enemigo del estandarte. Evita que los enemigos generados por estatuas aumenten el conteo de estandartes.
+	}
+
+	ContainerRecipes: {
+		Label: "[i:WoodenCrate] Recetas de contenedores"
+		Tooltip: Añade recetas para convertir Cajas, Bolsas de tesoro, Bolsas de hierbas y otros contenedores en varios objetos que pueden soltar.
+	}
+
+	MiscRecipes: {
+		Label: "[i:Wood] Recetas misceláneas"
+		Tooltip: Añade diversas recetas misceláneas.
+	}
+
+	NPCSales: {
+		Label: "[i:267] Ventas extra de PNJ del pueblo"
+		Tooltip: Añade ventas de objetos extra a varios PNJ.
+	}
+
+	CatchNPCs: {
+		Label: "[i:267] Capturar PNJ del pueblo"
+		Tooltip: Añade la capacidad de atrapar PNJ con una Red para insectos, moverlos por tu inventario y colocarlos donde quieras.
+	}
+
+	Mutant: {
+		Label: "[h:Fargowiltas/Mutant] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Abom: {
+		Label: "[h:Fargowiltas/Abominationn] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Devi: {
+		Label: "[s:Fargowiltas/Deviantt_Head_Hatless] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Lumber: {
+		Label: "[h:Fargowiltas/LumberJack] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Squirrel: {
+		Label: "[h:Fargowiltas/Squirrel] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Halloween: {
+		Label: "[i:1774] Temporada de Halloween"
+		Tooltip: ""
+	}
+
+	Christmas: {
+		Label: "[i:1869] Temporada de Navidad"
+		Tooltip: ""
+	}
+
+	EnemyHealth: {
+		Label: "[i:29] Salud de enemigos"
+		Tooltip: Multiplica la salud de todos los enemigos.
+	}
+
+	BossHealth: {
+		Label: "[i:29] Salud de jefes"
+		Tooltip: Multiplica la salud de todos los jefes. Se aplica el multiplicador más alto entre este y Salud de enemigos.
+	}
+
+	EnemyDamage: {
+		Label: "[i:3507] Daño de enemigos"
+		Tooltip: Multiplica el daño tras mitigación de todos los enemigos y proyectiles.
+	}
+
+	BossDamage: {
+		Label: "[i:3507] Daño de jefes"
+		Tooltip: Multiplica el daño tras mitigación de todos los jefes. Se aplica el multiplicador más alto entre este y Daño de enemigos.
+	}
+
+	BossApplyToAllWhenAlive: {
+		Label: "[i:SuspiciousLookingEye] Los multiplicadores de jefe se aplican universalmente"
+		Tooltip: Las opciones de Salud de jefes y Daño de jefes se aplican a todos los enemigos mientras un jefe esté vivo, en vez de solo a los jefes.
+	}
+
+	PiggyBankAcc: {
+		Label: "[i:87] Los efectos de objetos informativos y de construcción funcionan en la Hucha"
+		Tooltip: Permite que objetos como los componentes del PDA, el Pulverizador de pintura y la Piedra de estorbo ofrezcan sus efectos mientras están en la Hucha.
+	}
+
+	ModdedPiggyBankAcc: {
+		Label: "[i:87] Los efectos de inventario de objetos de mods funcionan en la Hucha"
+		Tooltip: Permite que los efectos de objetos de mods que se otorgan desde el inventario también funcionen mientras están en la Hucha.
+	}
+
+	StalkerMoneyTrough: {
+		Label: "[i:3213] Comedero de dinero acechador"
+		Tooltip: El Comedero de dinero te sigue por el mundo.
+	}
+
+	RottenEggs: {
+		Label: "[i:RottenEgg] Huevos podridos y Harina de moscas poderosos"
+		Tooltip: Aumenta drásticamente el daño que los Huevos podridos y la Harina de moscas infligen a los PNJ.
+	}
+
+	SaferBoundNPCs: {
+		Label: "[i:1274] Los PNJ del pueblo rescatables no reciben daño"
+		Tooltip: Evita que los PNJ del pueblo rescatables sean dañados y muertos por los enemigos.
+	}
+
+	ExtractSpeed: {
+		Label: "[i:997] Velocidad de extractadora aumentada"
+		Tooltip: Aumenta drásticamente la velocidad de uso de los objetos en el Extractinador.
+	}
+
+	PylonsIgnoreEvents: {
+		Label: "[i:4876] Las torres ignoran los eventos"
+		Tooltip: Permite usar Torres aunque haya un evento activo.
+	}
+
+	SafeTerraformers: {
+		Label: "[i:Fargowiltas/InstaBridge] Terraformadores seguros"
+		Tooltip:
+			'''
+			Los terraformadores como InstaPuente y Destructor de Ciudades evitan destruir cualquier zona añadida a la lista de Estructuras Importantes.
+			Esta opción es excesivamente cuidadosa y a menudo evitará destruir incluso cosas comunes, como casas de caverna.
+			'''
+	}
+
+	DisableTombstones: {
+		Label: "[i:Fargowiltas/GraveBuster] Desactivar lápidas"
+		Tooltip: Hace que no aparezcan lápidas cuando los jugadores mueren.
+	}
+
+	ExtraBuffSlots: {
+		Label: "[i:IronskinPotion] Ranuras de bonificación extra"
+		Tooltip: Otorga 22 ranuras de bonificación adicionales a todos los jugadores.
+	}
+
+	AnglerQuestPity: {
+		Label: "[i:AnglerTackleBag] Compasión del Pescador"
+		Tooltip: Hace que el Pescador entregue sus objetos importantes en ciertas misiones si todavía no los ha dado como recompensa.
+	}
+
+	InstantItems: {
+		Label: "[i:Dynamite] Objetos instantáneos"
+		Tooltip: Activa o desactiva los objetos instantáneos, como la InstaCasa, el InstaPuente y el InstaPozo.
+	}
+
+	FasterBedSpeed: {
+		Label: "[i:Bed] Mayor velocidad al dormir"
+		Tooltip: Cambia cuánto acelera el juego dormir en la cama.
+	}
+}
+
+FargoClientConfig: {
+	DisplayName: Configuración del cliente
+
+	AutoReforge: {
+		Label: "[s:Fargowiltas/Reforge] Reforja automática"
+		Tooltip: Modifica el menú de reforja del Duende chapucero para incluir la capacidad de reforjar automáticamente hasta obtener el prefijo deseado.
+	}
+
+	ExpandedTooltips: {
+		Label: "[i:171] Tooltips que indican cambios del Mutant Mod"
+		Tooltip:
+			'''
+			Añade líneas de tooltip a los objetos que obtienen efectos nuevos o modificados gracias al Mutant Mod de Fargo.
+			También añade líneas de tooltip a los objetos que vende un PNJ del pueblo.
+			'''
+	}
+
+	ExactTooltips: {
+		Label: "[i:171] Los tooltips muestran la velocidad y el retroceso exactos del objeto"
+		Tooltip:
+			'''
+			Los tooltips de las armas mostrarán entre paréntesis su velocidad y retroceso exactos.
+			Ten en cuenta que la velocidad del objeto se indica en tiempo de uso, lo que significa que un número mayor = más lento.
+			'''
+	}
+
+	DoubleTapDashDisabled: {
+		Label: "[i:3097] Desactivar el doble toque para los impulsos"
+		Tooltip: Evita que los impulsos usen el atajo normal de doble toque. La tecla de impulso está disponible independientemente de esta opción.
+	}
+
+	DoubleTapSetBonusDisabled: {
+		Label: "[i:3776] Desactivar el doble toque para los bonos de set"
+		Tooltip: Evita que los bonos de set usen el atajo normal de doble toque. La tecla de bono de set está disponible independientemente de esta opción.
+	}
+
+	DebuffOpacity: {
+		Label: "[i:1612] Opacidad máxima de visualización de penalizaciones"
+		Tooltip: Controla la opacidad de la visualización de efectos negativos.
+	}
+
+	DebuffFaderRatio: {
+		Label: "[i:1612] Intensidad del desvanecimiento por duración de penalización"
+		Tooltip:
+			'''
+			Controla la opacidad del desvanecimiento de la visualización de efectos negativos cuando uno expira.
+			Ajústalo a 0 para desactivar por completo el desvanecimiento.
+			'''
+	}
+
+	HideTogglerWhenInventoryIsClosed: {
+		Label: "[s:Fargowiltas/SoulToggler] Mostrar el menú de activadores solo con el inventario abierto"
+		Tooltip: Oculta automáticamente el menú de activadores cuando el inventario está cerrado.
+	}
+
+	ToggleSearchReset: {
+		Label: "[s:Fargowiltas/SoulToggler] El menú de activadores reinicia la barra de búsqueda al cerrarse"
+		Tooltip: Alterna si la barra de búsqueda del menú de activadores se conserva o se reinicia al cerrarlo.
+	}
+
+	TransparentFriendlyProjectiles: {
+		Label: "[i:1309] Proyectiles aliados transparentes"
+		Tooltip: Úsalo con el ajuste vanilla de Calidad en Medio o Bajo para mejores resultados.
+	}
+
+	MultiplayerDeathSpectate: {
+		Label: "[i:3230] Espectar tras morir en multijugador"
+		Tooltip:
+			'''
+			Permite que los jugadores muertos observen a otros jugadores en multijugador.
+			Al hacer clic izquierdo y derecho se alterna entre los jugadores activos a observar.
+			'''
+	}
+
+	DisableAllScopeView: {
+		Label: "[i:RifleScope][i:SniperRifle] Alternar todas las vistas de prismáticos con mira"
+		Tooltip: Permite alternar las vistas de prismáticos con mira.
+	}
+
+	Headers: {
+		UserInterface: Interfaz de usuario
+		Misc: Misceláneo
+	}
+
+	AnimatedRecipeGroups: {
+		Label: "[i:9] Grupos de recetas animados"
+		Tooltip: Si los sprites de grupo de recetas deben alternar entre los objetos válidos del grupo al mostrarse.
+	}
+
+	HideUnlimitedBuffs: {
+		Label: "[i:292] Ocultar las bonificaciones ilimitadas en la bandeja"
+		Tooltip: Las bonificaciones que se otorgan de forma infinita no se muestran en la bandeja de bonificaciones bajo la barra de acceso rápido.
+	}
+
+	NoTransparentPets: {
+		Label: "[i:2019] Sin mascotas transparentes"
+		Tooltip: Si está activado, las mascotas quedan exentas de la transparencia de proyectiles amistosos.
+	}
+
+	DebuffDisplayMode: {
+		Label: "[i:1612] Modo de visualización de efectos negativos"
+		Tooltip: ""
+	}
+
+	DebuffDisplayPosition: {
+		Label: "[i:1612] Posición de visualización de efectos negativos"
+		Tooltip: ""
+	}
+}
+
+SeasonSelections: {
+	Tooltip: ""
+
+	Normal: {
+		Label: Normal
+		Tooltip: ""
+	}
+
+	AlwaysOn: {
+		Label: Siempre activado
+		Tooltip: ""
+	}
+
+	AlwaysOff: {
+		Label: Siempre desactivado
+		Tooltip: ""
+	}
+}
+
+Common.CanSpawn: Puede aparecer
+
+ScopedBinocularViews: {
+	Tooltip: Vistas de prismáticos con mira
+
+	AllDisabled: {
+		Label: Todas desactivadas
+		Tooltip: Desactiva las vistas de prismáticos del Visor de rifle y del Rifle de francotirador
+	}
+
+	RifleScopeAccessoryDisabled: {
+		Label: Visor de rifle
+		Tooltip: Desactiva la vista de prismáticos del Visor de rifle
+	}
+
+	SniperRifleScopeDisabled: {
+		Label: Rifle de francotirador
+		Tooltip: Desactiva la vista de prismáticos del Rifle de francotirador
+	}
+
+	AllEnabled: {
+		Label: Todas activadas
+		Tooltip: No cambia el comportamiento de las vistas de prismáticos con mira
+	}
+}
+
+UnlimitedBuffSelections: {
+	Tooltip: ""
+
+	On: {
+		Label: Siempre
+		Tooltip: ""
+	}
+
+	BossOnly: {
+		Label: Durante peleas de jefes
+		Tooltip: Solo se activa mientras haya algún jefe vivo
+	}
+
+	Off: {
+		Label: Desactivado
+		Tooltip: ""
+	}
+}
+
+DebuffDisplayMode: {
+	Tooltip: Si los efectos negativos deben mostrarse cerca del jugador
+
+	Disabled: {
+		Label: Desactivado
+		Tooltip: Los efectos negativos no se mostrarán cerca del jugador
+	}
+
+	Icon: {
+		Label: Solo icono
+		Tooltip: Los efectos negativos se mostrarán cerca del jugador
+	}
+
+	IconTimer: {
+		Label: Icono y temporizador
+		Tooltip: Los efectos negativos se mostrarán cerca del jugador e incluirán un temporizador
+	}
+}
+
+DebuffDisplayPosition: {
+	Tooltip: Determina dónde se coloca la visualización de efectos negativos
+
+	Top: {
+		Label: Arriba
+		Tooltip: Los efectos negativos se muestran encima del jugador
+	}
+
+	Bottom: {
+		Label: Abajo
+		Tooltip: Los efectos negativos se muestran debajo del jugador
+	}
+}

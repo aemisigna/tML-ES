@@ -2,88 +2,122 @@ ClientConfig: {
 	DisplayName: Configuración del Cliente
 
 	Headers: {
-		Maso: Modo Eternidad
+		Maso: "[i:FargowiltasSouls/EternityAdvisor] Modo Eternidad"
 		Patreon: "[i:FargowiltasSouls/RoombaPet] [c/ffffff:Objetos de Patreon]"
-	}
-
-	HideTogglerWhenInventoryIsClosed: {
-		Label: Mostrar el alternador de efectos solo cuando el inventario está abierto
-		Tooltip: Si está activado, el alternador de efectos se oculta automáticamente cuando tu inventario está cerrado.
+		Graphics: "[i:FragmentStardust] Gráficos"
+		UI: "[i:LaserRuler] Interfaz"
+		Misc: "[i:WhitePearl] Varios"
 	}
 
 	ItemDisabledTooltip: {
 		Label: Descripción de Efecto Desactivado
-		Tooltip: Si está activado, los objetos con efectos desactivados por el Alternador de Efectos tendrán una línea de descripción que lo indique.
+		Tooltip: Los objetos con efectos desactivados por el Alternador de efectos tienen una línea de descripción que lo indica
 	}
 
-	ToggleSearchReset: {
-		Label: El menú de Efectos de Accesorios reinicia la barra de búsqueda al cerrarse
-		Tooltip: ""
+	ItemBalanceTooltip: {
+		Label: Descripciones de cambios de objetos
+		Tooltip: Los objetos que cambian en el Modo Eternidad tienen una línea de descripción que explica el cambio
 	}
 
 	RainbowHealThreshold: {
 		Label: "[i:FargowiltasSouls/ConcentratedRainbowMatter] Umbral de Curación Automática (%)"
-		Tooltip: ""
+		Tooltip: Ajusta el umbral de curación automática al usar la Materia de arcoíris concentrada
 	}
 
 	PrecisionSealIsHold: {
 		Label: "[i:FargowiltasSouls/PrecisionSeal] La tecla del Sello de Precisión debe mantenerse pulsada"
-		Tooltip: Si está desactivado, el modo de precisión se alterna con la tecla en su lugar.
+		Tooltip: Si está desactivado, el modo de precisión se alterna con la tecla en su lugar
 	}
 
-	OncomingMutantX: {
+	EternityMutantX: {
 		Label: Posición X del ícono de inventario del Modo Eternidad
-		Tooltip: ""
+		Tooltip: La posición x del icono de activación del Modo Eternidad en el inventario
 	}
 
-	OncomingMutantY: {
+	EternityMutantY: {
 		Label: Posición Y del ícono de inventario del Modo Eternidad
-		Tooltip: ""
+		Tooltip: La posición y del icono de activación del Modo Eternidad en el inventario
 	}
 
 	CooldownBars: {
 		Label: Barras de Tiempo de Reutilización
-		Tooltip: ""
+		Tooltip: Si debe mostrarse o no la interfaz personalizada de Barras de tiempo de recarga
 	}
 
 	CooldownBarsX: {
 		Label: Barras de Tiempo de Reutilización (X)
-		Tooltip: ""
+		Tooltip: La posición x de la interfaz de Barras de tiempo de recarga
 	}
 
 	CooldownBarsY: {
 		Label: Barras de Tiempo de Reutilización (Y)
-		Tooltip: ""
+		Tooltip: La posición y de la interfaz de Barras de tiempo de recarga
 	}
 
-	SkillMenuX: {
+	ActiveSkillMenuX: {
 		Label: Menú de Habilidades X
-		Tooltip: Medido desde el lado derecho de la pantalla.
+		Tooltip:
+			'''
+			La posición x de la interfaz del Menú de habilidades activas
+			Medida desde el lado derecho de la pantalla
+			'''
 	}
 
-	SkillMenuY: {
+	ActiveSkillMenuY: {
 		Label: Menú de Habilidades Y
-		Tooltip: ""
+		Tooltip: La posición y de la interfaz del Menú de habilidades activas
 	}
 
 	PhotosensitivityMode: {
 		Label: Modo de Fotosensibilidad
-		Tooltip: ""
+		Tooltip:
+			'''
+			Desactiva o reduce la intensidad de ciertos efectos gráficos
+			Actívalo si tienes problemas con la intensidad visual
+			'''
 	}
 
 	WikiNotification: {
 		Label: Notificación de Wiki
-		Tooltip: Al estar activado, se envía una notificación de chat indicando la wiki al entrar al mundo
+		Tooltip: Se envía una notificación de la Wiki al entrar en el mundo
 	}
 
-	MusicModNotification: {
-		Label: Notificación del Mod de Música
-		Tooltip: Al estar activado, se envía una notificación de chat para el mod de música al entrar al mundo
+	CooldownBarInformationStyle: {
+		Label: Información de las barras de recarga
+		Tooltip: Determina qué información adicional se muestra en las Barras de tiempo de recarga
+	}
+
+	ParticleLimit: {
+		Label: Límite de partículas
+		Tooltip:
+			'''
+			Controla cuántas partículas personalizadas pueden existir a la vez en el mundo
+			Ajústalo si tienes problemas de rendimiento
+			[c/FF232C:Reducir demasiado este valor afectará a la jugabilidad, por ejemplo haciendo imperceptibles ciertos ataques de enemigos]
+			'''
+	}
+
+	ScreenshakeStrength: {
+		Label: Intensidad del temblor de pantalla
+		Tooltip:
+			'''
+			Controla la intensidad de los efectos de temblor de pantalla del mod
+			Ajústalo si tienes problemas relacionados con el movimiento o la intensidad visual
+			'''
+	}
+
+	AllowCameraEffects: {
+		Label: Permitir efectos de cámara
+		Tooltip:
+			'''
+			Si se permite o no que ocurran efectos de cámara, como paneos y acercamientos
+			[c/FF232C:Ten en cuenta que esto no afectará al temblor de pantalla]
+			'''
 	}
 }
 
 SoulConfig: {
-	DisplayName: Configuración de Almas
+	DisplayName: Configuración del servidor
 
 	Headers: {
 		Maso: Modo Eternidad
@@ -204,6 +238,46 @@ SoulConfig: {
 		Label: Prevención de Reaparición en Multijugador
 		Tooltip: Selecciona en qué modo se debe impedir reaparecer varias veces durante una batalla de jefe en multijugador.
 	}
+
+	PatreonDragon: {
+		Label: "[i:FargowiltasSouls/DragonSupportStaff] [c/ffffff:{$Mods.FargowiltasSouls.Items.DragonSupportStaff.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonDogs: {
+		Label: "[i:FargowiltasSouls/TigerFood] [c/ffffff:{$Mods.FargowiltasSouls.Items.TigerFood.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonMadoka: {
+		Label: "[i:FargowiltasSouls/FortissimoHairpin] [c/ffffff:Conjunto de Azureknight]"
+		Tooltip: ""
+	}
+
+	PatreonRazor: {
+		Label: "[i:FargowiltasSouls/RazorContainer] [c/ffffff:{$Mods.FargowiltasSouls.Items.RazorContainer.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonVest: {
+		Label: "[i:FargowiltasSouls/EulogistsDoomsdayScenario] [c/ffffff:{$Mods.FargowiltasSouls.Items.EulogistsDoomsdayScenario.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonTopHat: {
+		Label: "[i:FargowiltasSouls/VermillionTopHat] [c/ffffff:{$Mods.FargowiltasSouls.Items.VermillionTopHat.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonRailgun: {
+		Label: "[i:FargowiltasSouls/ScientificRailgun] [c/ffffff:{$Mods.FargowiltasSouls.Items.ScientificRailgun.DisplayName}]"
+		Tooltip: ""
+	}
+
+	PatreonGlasses: {
+		Label: "[i:FargowiltasSouls/StargazersSpectacles] [c/ffffff:{$Mods.FargowiltasSouls.Items.StargazersSpectacles.DisplayName}]"
+		Tooltip: ""
+	}
 }
 
 RespawnPreventionSetting: {
@@ -221,6 +295,49 @@ RespawnPreventionSetting: {
 
 	Disabled: {
 		Label: Desactivado
+		Tooltip: ""
+	}
+}
+
+BalanceTooltipSetting: {
+	Tooltip: ""
+
+	All: {
+		Label: Todos
+		Tooltip: ""
+	}
+
+	Reworks: {
+		Label: Rediseños y cambios mecánicos
+		Tooltip: ""
+	}
+
+	None: {
+		Label: Ninguno
+		Tooltip: ""
+	}
+}
+
+CooldownInformationStyle: {
+	Tooltip: ""
+
+	Percentage: {
+		Label: Porcentaje
+		Tooltip: ""
+	}
+
+	Ticks: {
+		Label: Ticks
+		Tooltip: ""
+	}
+
+	Both: {
+		Label: Ambos
+		Tooltip: ""
+	}
+
+	None: {
+		Label: Ninguno
 		Tooltip: ""
 	}
 }

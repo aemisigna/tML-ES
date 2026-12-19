@@ -1,0 +1,184 @@
+Close: Cerrar
+Clear: Borrar búsqueda
+CombinedUIButton: Abrir utilidades
+PotionToggler: Activador de pociones
+On: On
+Off: Desactivado
+
+StatSheet: {
+	// misc
+	CombinedUI: Hoja de estadísticas
+	InternalName: Hoja de estadísticas
+	PermaUpgrade: Mejoras permanentes
+	// combat
+	Combat: Combate
+	ArmorPenetration: Penetración de armadura: {0}
+	Life: Vida: {0}
+	LifeRegen: Regen. de vida: {0}/seg
+	Defense: Defensa: {0}
+	KnockbackImmunity: Inmunidad al retroceso: {0}
+	Aggro: Agresión: {0}
+	DamageReduction: Reducción de daño: {0}%
+	// movement
+	Movement: Movimiento
+	MovementSpeed: Velocidad de movimiento: {0}%
+	MaxSpeed: Velocidad máx.: {0} mph
+	Acceleration: Aceleración: {0}%
+	Deceleration: Deceleración: {0}%
+	WingTime: Tiempo de alas: {0}
+	WingTimeMoreThan60Sec: ∞
+	WingTimeActual: "{0} seg"
+	WingMaxSpeed: Velocidad máx. de alas: {0} mph
+	WingAscentModifier: Modificador de ascenso con alas: {0}
+	// utility
+	Utility: Utilidad
+	Luck: Suerte: {0}
+	BattleCry: Grito de batalla: {0}
+	FishingQuests: Misiones de pesca: {0}
+	MiningSpeed: Velocidad de minería: {0}%
+	ExtraPlacementRange: Alcance de colocación extra: {0}
+	PlacementSpeed: Velocidad de colocación: {0}%
+	SpawnRate: Tasa de aparición: {0}%
+	MaxSpawns: Apariciones máximas: {0}
+	// melee
+	Melee: Cuerpo a cuerpo
+	MeleeDamage: Daño cuerpo a cuerpo: {0}%
+	MeleeCritical: Crítico cuerpo a cuerpo: {0}%
+	MeleeSpeed: Velocidad cuerpo a cuerpo: {0}%
+	MeleeSize: Tamaño cuerpo a cuerpo: {0}%
+	// ranged
+	Ranged: A distancia
+	RangedDamage: Daño a distancia: {0}%
+	RangedCritical: Crítico a distancia: {0}%
+	// magic
+	Magic: Magia
+	MagicDamage: Daño mágico: {0}%
+	MagicCritical: Crítico mágico: {0}%
+	Mana: Maná: {0}
+	ManaRegen: Regen. de maná: {0}/seg
+	ManaCostReduction: Reducción del coste de maná: {0}%
+	//summon
+	Summon: Invocación
+	SummonDamage: Daño de invocación: {0}%
+	StatFraction: "{0}/{1}"
+	Minions: Súbditos: {0}
+	Sentries: Centinelas: {0}
+	WhipSpeed: Velocidad del látigo: {0}%
+	WhipLength: Longitud del látigo: {0}%
+	// pin
+	PinTooltip: Alt+clic para fijar en la pantalla de información
+	UnpinTooltip: Alt+clic para desfijar
+}
+
+LumberJack: {
+	Biomes: {
+		Purity: {
+			Name: Bosque
+			Description: ¡No hay nada como un buen día de talar y plantar en el Bosque! ¿Sabías que los árboles de ahí sueltan la mayor variedad de materiales? Las mariquitas se meten en el medio cuando no hay viento, así que si alguna vez necesitas algunas, tengo de sobra por aquí.
+		}
+
+		Desert: {
+			Name: Desierto
+			Description: ¿Dices que los cactus no son árboles? Vamos, si algunos hasta tienen florecitas arriba... Supongo que la belleza arbórea está en el ojo del que mira, ¡ja, ja!
+		}
+
+		Corrupt: {
+			Name: Corrupción
+			Description: Siempre odio cuando encuentras un árbol buenísimo en la Corrupción, y al talarlo ves que esos asquerosos microbios y enfermedades lo han vaciado por dentro. Qué desperdicio de buena Madera de ébano... ¡pero así se agradece más cuando encuentras un corte perfecto!
+		}
+
+		Crimson: {
+			Name: Carmesí
+			Description: Una vez un tipo con una calabaza puesta se me acercó mientras sacaba algo de Madera de sombra y se puso a divagar sobre esa cosa del «Infierno de Dante». ¡Que un árbol sea rojo y sangriento no significa que haya una persona dentro! Al menos eso le dije.
+		}
+
+		Hallow: {
+			Name: Sagrado
+			Description: Normalmente, el interior de un árbol tiene esos anillos en el tocón que sirven para contar cuántos años tiene, ¡pero los árboles de Madera perlada tienen estrellas en vez de círculos! ¿No es gracioso? Procura no hacerles daño a los bichitos de por ahí durante la noche, ¿me oyes? Alguien es muy... protector con ellos.
+		}
+
+		Snow: {
+			Name: Nieve
+			Description: ¡La Madera boreal es una de mis maderas favoritas para recolectar! Claro, las ventiscas hacen más difícil talar, ¡pero se siente mucho más gratificante cuando el mundo se defiende!
+		}
+
+		Jungle: {
+			Name: Selva
+			Description: "¡Ten 'abeja' cuidado ahí en la Selva! Dicen que si tumbas la caoba equivocada, sus inquilinos te dirán 'hola-mena', ¡ja, ja! ¡Y no creas que estás a salvo de que te 'murciélaguen' el ojo durante la noche! Vamos, mi humor no era tan malo, ¿'avispa'?"
+		}
+
+		Mushroom: {
+			Name: Hongo
+			Description: ¿Sabes, chico? Los hongos en realidad son biológicamente más cercanos a ustedes los humanos que a las plantas. ¡No es que mi hacha discrimine, hoo-boy! Deberías plantar uno en la superficie, ¡nunca se sabe quién puede aparecer!
+		}
+
+		Beach: {
+			Name: Océano
+			Description: Una vez, mientras recolectaba Madera de palmera en el Océano, un coco perdido cayó del árbol ¡y me dio justo en la cabeza! ¡Hoo-boy, vi estrellas durante toda la semana siguiente! Cuidado con esos cangrejos, sus pinzas parecen pequeñas pero duelen como piedra infernal.
+		}
+
+		Caverns: {
+			Name: Cavernas
+			Description: ¿Las Cavernas? ¿Qué quieres que haga, que le dé hachazos a unas rocas? ¡Pues estás de suerte, amigo! No me sirven las gemas, ni siquiera puedo convertirlas en un hacha nueva. Aunque me pregunto cómo se cristalizaron así esos bichitos... ojalá nadie vaya a cazarlos furtivamente por su piel brillante.
+		}
+
+		Underworld: {
+			Name: Inframundo
+			Description: ¿Quieres que baje hasta allá abajo? No te preocupes, los demonios no volverán a cometer el error de interrumpir mi trabajo.
+		}
+	}
+
+	Cost: Costo:
+	Empty: ¡Aquí no hay nada que encontrar!
+	Biome: Bioma
+	WoodTitle: Madera:
+	FruitTitle: Frutas obtenibles
+	CritterTitle: Bichitos obtenibles
+	Purchase: Comprar
+	ItemHoverTitle: Posibles botines:
+	ItemHoverRoll: La tabla de botín se tirará {0} veces
+	MissingPylon: ¡Debes construir más torres!
+	Buy: Comprar Tesoros de árbol
+}
+
+SearchText: Buscar...
+// Battle & Calming are in Items.BattleCry
+BattleCryNone: Ninguno
+SavedToSlot: ¡Activadores guardados en el conjunto personalizado {0}!
+NoTogglesFound: No se encontraron activadores en el conjunto personalizado {0}.
+TurnAllTogglesOff: Desactivar todos los activadores
+TurnAllTogglesOn: Activar todos los activadores
+SomeEffectsPreset: Preajuste de algunos efectos
+MinimalEffectsPreset: Preajuste de efectos mínimos
+CustomPreset: Preajuste personalizado {0} (clic derecho para guardar)
+DisplayAll: Mostrar todo
+DisplayEquipped: Mostrar activos
+NoToggles: ¡No hay efectos activables equipados!
+// Reforge UI
+InsertText: Coloca un objeto aquí para reforjar
+ReforgeCost: Costo de reforja
+AutoStatus: "Auto: "
+ClearPrefixes: Haz clic para desactivar
+PlacementRange: Alcance de colocación:
+ChizardItemInsert: Colocar objetos en cofres cercanos
+
+PotionCooler: {
+	EmptyInfo: ¡Inserta una poción!
+	Maxed: ¡Esta poción ya está al máximo!
+	Enabled: "El efecto [c/9999FF:{0}] está actualmente [c/77FF77:activado]."
+	Disabled: "El efecto [c/9999FF:{0}] está actualmente [c/FF7777:desactivado]."
+	Progress: Progreso ({0}%)
+	MaxEffect: Con la pila máxima, otorga el efecto [c/9999FF:{0}].
+	FlaskWarn: "[c/FFFF99:Advertencia:] ¡Solo puede haber un frasco activo a la vez! (Frasco activo: {0})"
+	Store: Almacenar
+	Completion: "{0} más para completar"
+	EnableAll: Activar todos
+	DisableAll: Desactivar todos
+}
+
+EnchantedTree: {
+	Insert: Clic derecho para insertar
+	Reclaim: Clic derecho para reclamar
+	Ingredients: Clic izquierdo para mostrar los ingredientes duplicables
+	Duplicate: Clic izquierdo y arrastrar para duplicar
+}

@@ -1,9 +1,32 @@
 FMMBanner.MapEntry: Estandarte
-MutantStatue.MapEntry: Estatua de Mutant
-MutantStatueGift.MapEntry: Estatua de Mutant
 SquidwardDoorClosed.MapEntry: Puerta de Calamardo
 SquidwardDoorOpen.MapEntry: Puerta de Calamardo
-LifeRevitalizerPlaced.MapEntry: Revitalizador de Vida
-ChampionMusicBoxSheet.MapEntry: Caja de Música
-MutantMusicBoxSheet.MapEntry: Caja de Música
 CrackedSandstoneBricks.MapEntry: Ladrillos de Arenisca Agrietados
+CursedUrn.MapEntry: Urna maldita
+CursedUrnTile.MapEntry: Urna maldita
+BigBounshroomTile.MapEntry: Bounshroom grande
+PlanksDresserTile.MapEntry: Cómoda de tablones de madera viviente
+
+PlanksChestTile: {
+	MapEntry0: Cofre de tablones de madera viviente
+	MapEntry1: Cofre de tablones de madera viviente
+}
+
+MysteriousMonolithTile.MapEntry: Monolito misterioso
+MonolithofTheCosmosTile.MapEntry: Monolito del Cosmos
+EternalMonolithTile.MapEntry: Monolito eterno
+LifeRevitalizerTile.MapEntry: Revitalizador de Vida
+MutantStatueGiftTile.MapEntry: Estatua mutada
+MutantStatueTile.MapEntry: Estatua de Mutant
+TentTile.MapEntry: Tienda de campaña
+ChimesTile.MapEntry: Campanillas de viento
+BoxLanternTile.MapEntry: Linterna de caja
+BoxLanternTileDefaults.MapEntry: NO ES UN BLOQUE
+BoxLanternTileThree.MapEntry: Linterna de caja
+BoxLanternTileTwo.MapEntry: Linterna de caja
+BaronMonolithTile.MapEntry: Radar meteorológico
+AcornSignTile.MapEntry: Letrero de bellota
+BeaconofLightTile.MapEntry: Faro de luz
+WorkshopForgeTile.MapEntry: Forja del taller
+CoatOfArmsHolderEmptyTile.MapEntry: Pedestal de ardilla (vacío)
+CoatOfArmsHolderTile.MapEntry: Pedestal de ardilla

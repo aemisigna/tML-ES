@@ -1,51 +1,39 @@
 AddedEffects: {
 	AngelTreads: Effects of Angel Treads
 	AeolusBoots: Effects of Aeolus Boots
-	CalamitySupersonic: Effects of Statis' Void Sash
-	ThoriumSuperSonic: Effects of Air Walkers, Survivalist Boots, and Weighted Winglets
-	CalamityColossus: Effects of The Amalgam, Asgardian Aegis and Rampart of Deities
-	ThoriumColossus:
+	NoStack: ", does not stack with upgrades"
+	// if this is a problem for grammar in other languages, let me know.
+	CalBerserkerSoul0: "[i:CalamityMod/ElementalGauntlet] Melee attacks and projectiles inflict [cbuff:CalamityMod/ElementalMix]"
+	CalBerserkerSoul1: 20% increased true melee damage and +5 melee armor penetration
+	CalSniperSoul0: "[i:CalamityMod/PlanebreakersPouch] 20% reduced ammo usage, pressing [KEY] will swap ammos in your ammo slots"
+	CalConjuristsSoul0: Grants immunity to Shadowflame and Irradiated
+	CalConjuristsSoul1: "[i:CalamityMod/Nucleogenesis] Minions inflict a variety of debuffs and spawn damaging sparks on enemy hits"
+	CalamityUniverse:
 		'''
-		Effects of Sweet Vengeance, Obsidian Scale, Terrarium Defender,
-		Phylactery, Heart of Stone, and Spiny Shell
+		[i:CalamityMod/Nanotech] Rogue projectiles create nanoblades as they travel, Stealth strikes summon nanobeams and sparks on enemy hits
+		[i:CalamityMod/Nanotech] Stealth strikes steal life, deal more damage, and grant crit chance to non-stealth strikes for 10 seconds
+		[i:CalamityMod/EclipseMirror] Stealth strikes only expend 50% of your max stealth and generate faster
+		[i:CalamityMod/EclipseMirror] Grants or improves the ability to dodge attacks, dodges restore stealth and release darksun light
 		'''
-	CalamityBerserker: Effects of Badge of Bravery and Elemental Gauntlet
-	ThoriumBerserker: Effects of Rapier Badge
-	CalamityWizard: Effects of Ethereal Talisman
-	ThoriumWizard: Effects of Murky Catalyst
-	CalamitySniper: Effects of Elemental Quiver and Quiver of Nihility
-	Vagabond: Effects of Nanotech and Eclipse Mirror
-	ThoriumSniper: Effects of Concussive Warhead
-	CalamityConjurist: Effects of Nucleogenesis
-	ThoriumConjurist: Effects of Yuma's Pendant and Crystal Scorpion
-	CalamityTrawler: Effects of Abyssal Diving Suit
-	CalamityWorldShaper: Effects of Marnite Architect Enchantment
-	ThoriumUniverse:
-		'''
-		15% increased throwing velocity
-		Effects of Guide to Expert Throwing Volume III,
-		Mermaid Canteen, and Deadman's Patch
-		'''
-}
-
-OutlawsEssence: {
-	DisplayName: Outlaw's Essence
-	Tooltip:
-		'''
-		18% increased rogue damage
-		5% increased rogue projectile velocity
-		5% increased rogue critical chance
-		'''
+	CalColossusSoul0: "[i:CalamityMod/AsgardianAegis] Grants the ability to ram dash"
+	CalSupersonicSoul0: "[i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] Grants the ability to dodge attacks on a cooldown, [i:FargowiltasSouls/HallowedPendant] firing rays of light at nearby enemies"
+	CalTrawlerSoul0: "[i:CalamityMod/AbyssalDivingSuit] Turns the holder into an armored diver while underwater, granting strong bonuses and resisting most abyss effects"
+	CalWorldshaperSoul0: "[i:CalamityMod/ArchaicPowder] Grants immunity to falling blocks, dart traps, and 65% resistance to all damage from traps"
+	CalWorldshaperSoul1: "[i:FargowiltasCrossmod/MarniteEnchant] Lasers strike nearby enemies while not attacking, or while using tools"
+	CalDimensionsSoul0: "[i:PanicNecklace] Increases movement speed and [i:FargowiltasSouls/HallowedPendant] length of invincibility after taking damage, [i:CalamityMod/StatisVoidSash][i:CalamityMod/TheAmalgam] you dodge attacks and [i:FargowiltasSouls/HallowedPendant] retaliate on a cooldown"
+	CalDimensionsSoul1: "[i:CalamityMod/ArchaicPowder] Grants resistance against traps and [i:FargowiltasCrossmod/MarniteEnchant] lasers strike nearby enemies while not attacking, or while using tools"
 }
 
 VagabondsSoul: {
 	DisplayName: Vagabond's Soul
 	Tooltip:
 		'''
-		22% increased rogue damage
-		20% increased rogue projectile velocity
-		10% increased rogue critical chance
-		Effects of Nanotech and Eclipse Mirror
+		22% increased rogue damage and 10% increased rogue critical chance
+		20% increased rogue projectile velocity and +10 stealth
+		[i:CalamityMod/Nanotech] Rogue projectiles create nanoblades as they travel, Stealth strikes summon nanobeams and sparks on enemy hits
+		[i:CalamityMod/Nanotech] Stealth strikes steal life, deal more damage, and grant crit chance to non-stealth strikes for 10 seconds
+		[i:CalamityMod/EclipseMirror] Stealth strikes only expend 50% of your max stealth and generate faster
+		[i:CalamityMod/EclipseMirror] Grants or improves the ability to dodge attacks, dodges restore stealth and release darksun light
 		'''
 }
 
@@ -147,11 +135,6 @@ OphiocordycipitaceaeSprout: {
 PolterplasmicBeacon: {
 	DisplayName: Polterplasmic Beacon
 	Tooltip: Summons Polterghast
-}
-
-RedStainedWormFood: {
-	DisplayName: Red Stained Worm Food
-	Tooltip: Summons the Perforator Hive
 }
 
 RiftofKos: {
@@ -269,8 +252,11 @@ BrandoftheBrimstoneWitch: {
 	DisplayName: Brand of the Brimstone Witch
 	Tooltip:
 		'''
-		Effects of Heart of the Elements, Radiance, The Sponge, Chalice of the Blood God
-		Effects of Nebulous Core, Yharim's Gift, Draedon's Heart and Calamity
+		Increases damage by 20%, life regen by +2 HP/s, max life by 25%, and reduces the cooldown of healing potions by 25%
+		[i:CalamityMod/Affliction] Gives your team +0.5 HP/s life regen, +10% max life, 7% damage reduction, 9 defense and +10% damage
+		[i:CalamityMod/ChaliceOfTheBloodGod] Damage taken is dealt over time instead, and gets reduced by using healing potions
+		[i:CalamityMod/Calamity] Lights your cursor ablaze, dealing immense damage and inflicting Vulnerability Hex
+		[i:CalamityMod/BloodflareCore] Recovering defense damage heals you and [i:CalamityMod/Apollyon] your critical strikes inflict [cbuff:CalamityMod/Bane]
 		'''
 }
 
@@ -278,21 +264,23 @@ AerospecEnchant: {
 	DisplayName: Aerospec Enchantment
 	Tooltip:
 		'''
-		Gain +5% critical strike chance and summon damage whenever you use a jump or double jump
+		Gain +5% critical strike chance and summon damage whenever you use a jump or double jump, up to 15%
 		This bonus lasts until your jumps are reset or a mount is used
 		'''
 	CritUp: +{0}% crit
 	CritReset: -{0}% crit
+	WizardEffect: Crit and damage bonus doubled
 }
 
 MarniteEnchant: {
 	DisplayName: Marnite Architect Enchantment
 	Tooltip:
 		'''
-		10% increased placement speed and +5 tile placement range
+		25% increased placement speed and +5 tile placement range
 		Lasers strike nearby enemies while not attacking, or while using tools
-		[i:CalamityMod/MarniteRepulsionShield] Effects of Marnite Repulsion Shield
+		[i:CalamityMod/MarniteRepulsionShield] Enemies behind you are struck by high-knockback hardlight quills
 		'''
+	WizardEffect: Increased damage and range of lasers, placement bonuses doubled
 }
 
 DesertProwlerEnchant: {
@@ -305,6 +293,7 @@ DesertProwlerEnchant: {
 		Both the charged jump and dive push nearby enemies away
 		Hitting the ground shortly after a dive pushes away and damages enemies
 		'''
+	WizardEffect: Stronger jumps, Stronger knockback and damage
 }
 
 WulfrumEnchant: {
@@ -315,8 +304,9 @@ WulfrumEnchant: {
 		The drone scans enemies it collides with
 		Scanning enemies tells you their debuff weaknesses and resistances
 		Green means weakness, red means resistance
-		Scanned enemies also take extra flat damage over time when afflicted with any debuff
+		Scanned enemies also take an extra 15 damage per second when afflicted with any debuff
 		'''
+	WizardEffect: Extra damage per second when debuffed increased to 50
 }
 
 GaleForce: {
@@ -344,6 +334,7 @@ SnowRuffianEnchant: {
 		Press UP while slow falling to direct your momentum upward
 		Press DOWN while slow falling to accelerate faster
 		'''
+	WizardEffect: Increased wing strength
 }
 
 DaedalusEnchant: {
@@ -352,13 +343,19 @@ DaedalusEnchant: {
 		'''
 		Increases flight time by 25%
 		After a second in the air, attacks are accompanied by powerful arrows from the sky
-		Getting hit or landing removes this bonus and cuts your wing time in half 
+		Getting hit or landing removes this bonus and cuts your wing time in half
 		'''
+	WizardEffect: Increased arrow damage, amount and speed
 }
 
 PlagueReaperEnchant: {
 	DisplayName: Plague Reaper Enchantment
 	Tooltip: All debuffs spread between enemies
+	WizardEffect:
+		'''
+		Debuffs spread from farther
+		Enemies spread debuffs for a longer amount of time
+		'''
 }
 
 PlaguebringerEnchant: {
@@ -370,11 +367,13 @@ PlaguebringerEnchant: {
 		At maximum size, the cloud expands rapidly and stops following you,
 		lingering in place for a while.
 		'''
+	WizardEffect: Plague cloud deals more damage and charges from longer away
 }
 
 ReaverEnchant: {
 	DisplayName: Reaver Enchantment
 	Tooltip: ""
+	WizardEffect: Defense and damage reduction increased to 20 and 24%, increased life regen and movement speed, increased thorn damage and buff duration
 }
 
 HydrothermicEnchant: {
@@ -382,9 +381,10 @@ HydrothermicEnchant: {
 	Tooltip:
 		'''
 		Attacking builds up heat
-		At full heat, stop attacking to vent it, increasing damage reduction by up to 30% and firing chaos flares towards your cursor for up to 3 seconds
+		At full heat, stop attacking to vent it, increasing damage reduction by up to 20% and firing chaos flares towards your cursor for up to 3 seconds
 		Getting hit also vents heat, regardless of heat level
 		'''
+	WizardEffect: Overheat lasts for longer, damage reduction increased to 30%, flare damage increased
 }
 
 ElementsForce: {
@@ -394,7 +394,7 @@ ElementsForce: {
 		[c/E03131:Magma Mode:]
 		[i:FargowiltasCrossmod/HydrothermicEnchant] Attacking builds up heat, stop attacking at full heat or get hit to vent it
 		[i:FargowiltasCrossmod/HydrothermicEnchant] Venting heat grants Reaver Rage and summons powerful chaos flares for up to 3 seconds
-		[i:FargowiltasCrossmod/ReaverEnchant] Increased defense by 30, stored heat increases damage reduction by up to 30%
+		[i:FargowiltasCrossmod/ReaverEnchant] Grants immunity to knockback, increased defense by 20, stored heat increases damage reduction by up to 30%
 		[c/45A8EF:Blizzard Mode:]
 		[i:FargowiltasCrossmod/ReaverEnchant] Increased flight time and speed, life regen, hook velocity and reduced dash cooldown
 		[i:FargowiltasCrossmod/AerospecEnchant] Grants up to +50% damage the longer you've stayed in the air
@@ -405,6 +405,7 @@ ElementsForce: {
 UmbraphileEnchant: {
 	DisplayName: Umbraphile Enchantment
 	Tooltip: ""
+	WizardEffect: Bats deal more damage and heal for more
 }
 
 TitanHeartEnchant: {
@@ -415,6 +416,7 @@ TitanHeartEnchant: {
 		While adrenaline is partially charged, receive up to 15% damage reduction
 		Increases your max movement speed and acceleration by 5%
 		'''
+	WizardEffect: Doubled damage reduction, increased grounded charge rate to 100% total
 }
 
 StatigelEnchant: {
@@ -423,8 +425,9 @@ StatigelEnchant: {
 		'''
 		Increases your maximum speed
 		Massively decreases your acceleration and deceleration
-		Gain up to +35% increased damage, depending on how fast you're moving
+		Gain up to 25% increased damage, depending on how fast you're moving
 		'''
+	WizardEffect: Higher maximum speed, damage bonus doubled
 }
 
 SulphurEnchant: {
@@ -434,6 +437,7 @@ SulphurEnchant: {
 		Grants a sulphur jump that spawns a sulphur bubble on use
 		The bubble releases damaging gas when hit by you
 		'''
+	WizardEffect: Jumps create 3 bubbles
 }
 
 VictideEnchant: {
@@ -444,13 +448,13 @@ VictideEnchant: {
 		You gain 4 defense while the spikes are attached to you
 		Attacking charges the spikes, which launch outward when you stop attacking
 		'''
+	WizardEffect: Spikes have a slight homing effect, deal more damage, and inflict Venom, defense increased to 10
 }
 
 Lore: {
 	LoreDraedon: {
 		DisplayName: Draedon
 		Tooltip: ""
-		Lore: ""
 	}
 }
 
@@ -461,11 +465,13 @@ FathomSwarmerEnchant: {
 		Summons an Anglerfish familiar that follows your mouse
 		The anglerfish's light slows down enemies and their projectiles
 		'''
+	WizardEffect: Larger Light, Faster Fish
 }
 
 AstralEnchant: {
 	DisplayName: Astral Enchantment
 	Tooltip: You are followed by a trail of damaging astral stars
+	WizardEffect: Longer trail, more damage
 }
 
 BrimflameEnchant: {
@@ -479,6 +485,7 @@ BrimflameEnchant: {
 		'''
 	DefenseDown: -{0} defense
 	DefenseUp: +{0} defense
+	WizardEffect: Consumes only half of your defense, but still retains effect of all of your defense
 }
 
 MolluskEnchant: {
@@ -489,6 +496,7 @@ MolluskEnchant: {
 		Hitting an enemy with the slam deals massive damage and gives you immunity frames
 		Only goes on cooldown on enemy hits
 		'''
+	WizardEffect: More damage, More immunity frames
 }
 
 # This is used to detect and remove lines, not displayed. Must match Cal's localization.
@@ -502,6 +510,7 @@ EmpyreanEnchant: {
 		Empowered hits deal double damage, heal 20 HP, fills up rage, and create homing empyrean stars on collision
 		This effect has a 12 to 4 second cooldown, becoming shorter the more rage you have
 		'''
+	WizardEffect: Increases damage, healing, and rage generation
 }
 
 Archmage: {

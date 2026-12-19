@@ -1,0 +1,588 @@
+Abominationn: {
+	DisplayName: Abominationn
+	/*
+	NPCName1: Wilta
+	NPCName2: Jack
+	NPCName3: Harley
+	NPCName4: Reaper
+	NPCName5: Stevenn
+	NPCName6: Doof
+	NPCName7: Baroo
+	NPCName8: Fergus
+	NPCName9: Entev
+	NPCName10: Catastrophe
+	NPCName11: Bardo
+	NPCName12: Betson
+	*/
+	Bestiary: El segundo más fuerte de los hermanos, que obtuvo el poder de controlar el clima y los eventos, algo de lo que se asegurará de que te des cuenta. Está obsesionado con demostrar su superioridad mediante diversos desafíos, a pesar de que nadie lo menosprecia.
+	BestiarySoulsEnabled: Al ser el segundo más fuerte de los hermanos, muy pocos combatientes igualan su poder, aunque sigue muy por detrás de la fuerza de Mutant. Suele ocuparse de combatir a Eridanus, pero esta vez decidió dejar que Deviantt se encargara.
+
+	TownNPCMood: {
+		Content: Bueno, este lugar es lo bastante bueno.
+		NoHome: Podría sobrevivir perfectamente sin un hogar, pero este desafío ya ha durado bastante.
+		LoveSpace: Está bien que no me apiñen.
+		FarFromHome: Podría volver a casa sin accesorios de movimiento, pero es un fastidio.
+		DislikeCrowded: Ugh, ¿puedes llevar a esta gente a algún sitio donde no me molesten?
+		HateCrowded: ¡No soporto lo abarrotado que está esto! Consígueme paz y tranquilidad o los atraparé yo mismo con la red para insectos.
+		LoveBiome: Me gusta estar aquí arriba, me recuerda a casa.
+		LoveBiomePreEridanus: Quiero volver a casa, ya derroté a todos los jefes de tu planeta sin recibir un golpe. ¿Cuándo vas a vencer a ese tipo del espacio?
+		LoveBiomePostEridanus: ¡Puedo ver mi nave desde aquí! Buen trabajo ocupándote de ese tipo del espacio, hizo feliz a mi hermana. Creo que me quedaré por aquí un rato más.
+		LikeBiome: Me gusta {BiomeName}; las mareas son relajantes y últimamente estoy aprendiendo a pescar.
+		DislikeBiome: ¡Con todo este frío me cuesta mantener encendida mi llama!
+		HateBiome: ¡Mi llama se va a apagar con tanta agua alrededor! Será tu maldita culpa, ¡disfruta de estos precios!
+		LoveNPC: Mi hermano Mutant y yo hemos librado muchas batallas juntos. Puede que hoy se lo tome con calma, pero sigue pegando más fuerte de lo que te imaginas.
+		LikeNPC: Mi hermana Deviantt se unió a la familia hace relativamente poco. Puede parecer débil, pero tengo grandes esperanzas de que su potencial supere incluso al mío.
+		DislikeNPC: ¿Por qué le cae bien a todo el mundo {NPCName}? He superado muchos más eventos que ella.
+		HateNPC: ¡Detesto a {NPCName}! Todas las ganancias de mi tienda se han ido en sus servicios, ¡y nunca me consigue lo que necesito! ¡Una vez incluso rompió mi Observador de Styx!
+		// LikeNPC_Princess: "{NPCName} is okay."
+		// Princess_LovesNPC: "{NPCName} tells great stories about his battles!"
+		LoveNPC_Fargowiltas/Mutant: Mi hermano Mutant y yo hemos librado muchas batallas juntos. Puede que hoy se lo tome con calma, pero sigue pegando más fuerte de lo que te imaginas. ¡Algún día lo venceré en uno de nuestros duelos!
+		LoveNPC_Fargowiltas/Deviantt: Mi hermana Deviantt se unió a la familia hace relativamente poco. Puede parecer débil, pero tengo grandes esperanzas de que su potencial supere incluso al mío. Más te vale tratarla bien.
+		LikeNPC_Cyborg: "{NPCName} es útil, me suministra un montón de cohetes que puedo disparar a la gente."
+		LikeNPC_SantaClaus: ¡Papá Noel! Ahí tienes a un hombre que entiende el poder de las fiestas. Una pena que desperdicie su potencial en regalos.
+		LikeNPC_Pirate: "{NPCName} sabe cómo liderar una invasión, supone un buen desafío."
+		LikeNPC_Bartender: Justo cuando pensaba que este mundo se estaba volviendo aburrido, ¡{NPCName} aparece y trae el infierno con él! Es el Antiguo que comanda el ejército, ¿no?
+		LikeNPC_Steampunker: "{NPCName} es genial. Sabe de coches y me dio algunos consejos para mejorar mi brazo."
+		LikeNPC_SurlySlime: Siento afinidad por el Slime malhumorado. ¿Pesca en Luna de Sangre Y un sombrero elegante y adorable? ...No te atrevas a contárselo a mis hermanos.
+		DislikeNPC_PartyGirl: "{NPCName} insistía en que las fiestas son un evento de verdad, e incluso me hizo participar en una. Me hizo quitarme el sombrero, y ni siquiera había enemigos."
+		DislikeNPC_Princess: ¿Por qué le cae bien a todo el mundo {NPCName}? He superado muchos más eventos que ella.
+		DislikeNPC_Angler: He perdido la cuenta de cuántas misiones he hecho para {NPCName}, ¡ojalá me diera lo que necesito sin tanto lío!
+		HateNPC_Nurse: ¡{NPCName} va en contra de todo lo que defiendo! Arruina cualquier buen desafío. Más te vale que no te vea acercarte a ella.
+		HateNPC_Mechanic: "{NPCName} no deja de decir que sus teletransportadores me harían la vida más fácil. Hay gente que nunca lo entenderá, ¿eh?"
+		HateNPC_GoblinTinkerer: ¡Detesto a {NPCName}! Todas las ganancias de mi tienda se han ido en sus servicios, ¡y nunca me consigue lo que necesito! ¡Una vez incluso rompió mi Observador de Styx!
+		LikeNPC_Princess: Me cae bien {NPCName}.
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: La gente dice que Abominationn es malo, pero creo que es muy inspirador cuánto se preocupa por sus hermanos.
+		Cyborg_LikesNPC: La entidad «Abominationn» ha resultado ser un cliente valioso. Conclusión: cualquiera con un brazo cañón es genial.
+		Angler_DislikesNPC: ¡No entiendo el problema de ese tipo calabaza! Hace todas mis misiones, pero es tan espeluznante y grosero al respecto.
+	}
+
+	Chat: {
+		// Armors
+		NekomiArmor: No te queda bien esa armadura.
+		EridanusArmor: Ah sí, Eridanus. A él también lo vencí. ¿Qué, no lo sabías? Quizá deberías empezar a prestar atención.
+		StyxArmor: ¿Era necesario restregármelo?
+		EternalArmor: Yo también tengo una armadura así. Me la dio Mutant porque, a diferencia de otros, yo tengo una familia que me quiere. No estás tan orgulloso ahora, ¿eh?
+		// Special
+		Defeat: De nada por mi compasión.
+		DefeatNohit: Vaya, ¿en serio? Sube ya la maldita dificultad.
+		EternityDefeat: Te lo estoy poniendo fácil. Te rendirás cuando me ponga serio de verdad.
+		EternityNohit: ...Mira, mi equipo estaba fallando.
+		MasochistDefeat: ...Bueno, aun así te golpearon {0} veces, ¿quién ganó realmente aquí?
+		MasochistNohit: …$!@# tú.
+		// world changes
+		DownedDevi: ¿Peleaste con mi hermana? Más te vale que haya sido idea suya.
+		DownedWOF: Tu planeta se ha vuelto mucho más interesante desde que venciste a la cosa de carne.
+		DownedML: Me enteré de que mataste a Cthulhu. No sé quién inició ese rumor, fue un tipo totalmente distinto el que venciste.
+		DownedEridanus: Venciste al tipo del cosmos, ¿eh? Tardaste bastante.
+		DownedAbom: Sabes, solo me venciste porque yo estaba haciendo un desafío durante nuestra pelea. ...No, no puedes saber de qué tipo.
+		DownedMutant: ¿Qué? ¿Venciste a mi hermano mayor? ...Esforzado.
+		EternityMode: ¿Qué, intentas abrazar la eternidad? Sí, lo creeré cuando lo vea.
+		MasochistMode: Tienes pinta de ser de los que aprecian un buen desafío.
+		// events
+		FrostMoon: ¿Sabes siquiera cuántos puntos pierdes por hablar conmigo ahora mismo?
+		BloodMoon: Ah, ¿hay Luna de Sangre? No me di cuenta. Apenas cuenta como evento.
+		PumpkinMoon: Ahora sí, este es mi tipo de clima.
+		FrostLegion: ¿La legión de escarcha sigue por aquí? Casi olvidé que existían.
+		GoblinArmy: ¿Los duendes están invadiendo? Me pido matar al tipo de las reforjas.
+		OOA: ¿Para qué me hablas? No voy a ayudar a proteger ese cristal.
+		PirateInvasion: No piratearías un coche.
+		Pillars: Ojo, probablemente morirás a manos de un horror ancestral después de esto.
+		Martian: Mi nave espacial es mucho más genial que cualquiera de estas marcianas.
+		Party: Vienes a arruinar la fiesta, ¿verdad? Déjamelo a mí.
+		PartyWithoutPartyGirl: ¿De verdad puedes llamar a esto un evento? ¡Nada intenta matarme! Salvo el aburrimiento, supongo.
+		Graveyard: ¿Todas esas tumbas que hay por ahí son tuyas? Qué perdedor.
+		Generic1: Sigues lanzándote al peligro hasta salirte con la tuya a la fuerza, ya veo...
+		Generic2: Tienes suerte de que esté de tu lado.
+		Generic3: ¿Alguna vez has leído los clásicos antiguos? Me encantan todas las peleas que hay en ellos.
+		Generic4: ¿Alguna vez has leído El Rey de Amarillo? Me encantó cuando [CENSURADO]... quiero decir cuando [DATOS ELIMINADOS]... Bah, olvídalo.
+		Generic5: Nietzsche escribió sobre esto.
+		Generic6: No, no puedes quedarte con mi sombrero.
+		Generic7: No, no puedes quedarte con mi Manto de sombra.
+		Generic8: Infligir sufrimiento a los demás es genial y todo eso, pero ¿alguna vez has pescado un nautilo enorme?
+		Generic9: Quédate el tiempo suficiente y lo descubrirás... las fiestas están llenas de sorpresas.
+		Generic10: Odio lo de la letra extra, pero supongo que me empuja a volverme más fuerte.
+		Generic11: No necesitas defensa si no te golpean.
+		Generic12: Interrumpiste mi lectura.
+		Generic13: ¿Quieres saber cuál es el desafío más difícil de todos? La sociedad.
+		Generic14: Sabes, en realidad necesitas un coeficiente intelectual muy alto para entender al Ejército de duendes.
+		Generic15: De donde vengo, en realidad es un signo de inmensa falta de respeto hablar con alguien sin comprarle sus invocaciones.
+		Generic16: Vete, estás arruinando mi desafío de interacción social con el mínimo %.
+		Generic17: Apuesto a que puedo cargar más objetos que tú.
+		NoDeaths: Todavía no has muerto. Aquí estoy si quieres cambiar eso.
+		YesDeaths: Has muerto {0} veces, y yo sigo vivo, estoy bastante seguro de que eso me hace mejor que tú.
+		PostAbomDeaths: Has muerto {0} veces, y yo no morí cuando me venciste, estoy bastante seguro de que eso me sigue haciendo mejor que tú.
+		// npcs
+		Mutant1: Mi hermano siempre me dice que no puedo volverme más fuerte solo con equipo. Simplemente no lo entiende…
+		Mutant2: Algunos dicen que mi hermano es difícil de mirar. He empezado a hacer que les exploten los ojos cuando dicen eso.
+		Deviantt1: Mi hermana no deja de darme la lata con lo hermoso que es el romance. Sinceramente no entiendo el alboroto.
+		Deviantt2: Una cosa buena de estar en este planeta: mucho equipo y bichos raros para que mi hermana los encuentre.
+		Golfer: El golf es un deporte falso sin habilidad que normalmente jamás apoyaría, pero necesito que me consigas uno de esos carritos de golf, ¿de acuerdo?
+		Matthew: ¿Por qué llevas el objeto de mi hermana? ¿Cómo se llamaba, Hatthew?
+		// Cancel Event
+		Canceled1: Abracadabra, el evento ha terminado.
+		Canceled2: Bien, recoge todo.
+		Canceled3: Sí, ya estaba bastante harto de eso.
+		Canceled4: Cobarde.
+		Canceled5: Alakazam. Se acabó el evento para ti.
+		Canceled6: ¿Qué, ya terminaste?
+		Canceled7: Vamos, ¿en serio? Vive un poco.
+		Canceled8: Claro, lo que sea. Se acabó eso.
+		Canceled9: "'Listo, hecho."
+		Canceled10: Vaya, no puedo creer que ya te estés rindiendo.
+		Canceled11: Cancelaré el evento, pero aun así puedo llamarte aburrido por ello.
+		Canceled12: ¿Qué, demasiado difícil para ti?
+		Canceled13: De verdad debería cobrar por esto. Es facilísimo, pero aun así.
+		Canceled14: Supongo que ya no haremos eso.
+		// No event
+		NoEvent1: ¿Qué me pides que cancele? ¿Tu vida?
+		NoEvent2: Mira a tu alrededor, amigo.
+		NoEvent3: Bueno, supongo que técnicamente sí lo hice.
+		NoEvent4: Oye, tonto, no hay ningún evento.
+		NoEvent5: ¿Qué tal si vuelves cuando realmente esté pasando algo?
+		NoEvent6: Deja de hacerme perder el tiempo.
+		// Pillar fail
+		PillarFail1: No voy a deshacerme de esos pilares, eso te toca a ti.
+		PillarFail2: Es decir, obviamente podría deshacerme de los pilares, pero no tengo ganas.
+		PillarFail3: Nah, ve a arreglar tus propios problemas.
+		PillarFail4: Oye, tú mismo te lo buscaste.
+		PillarFail5: ¿Qué, los pilares? Ni hablar.
+		PillarCancel1: Abracadabra, el evento terminó. Pero los pilares se quedan.
+		PillarCancel2: Bien, recoge todo. Los pilares no, esos se quedan.
+		PillarCancel3: Sí, ya estaba bastante harto de eso. Aunque quiero quedarme con los pilares.
+		PillarCancel4: Cobarde. Al menos ve a ocuparte tú mismo de los pilares.
+		PillarCancel5: Alakazam. Se acabó el evento para ti. Pero te quedan muchos más pilares.
+		PillarCancel6: ¿Qué, ya terminaste? Con esos pilares no.
+		PillarCancel7: Vamos, ¿en serio? Vive un poco. Y ya que estás, deshazte tú mismo de esos pilares.
+		PillarCancel8: Claro, lo que sea. Se acabó eso. Pero más pilares, esos me los quedo.
+		PillarCancel9: "'Listo, hecho. Aunque los pilares se quedan."
+		PillarCancel10: Vaya, no puedo creer que ya te estés rindiendo. Lástima que no te dejaré hacer lo mismo con estos pilares.
+		PillarCancel11: Cancelaré el evento, pero aun así puedo llamarte aburrido por ello. Quizá dejes de serlo si te encargas de los pilares. Los dejaré en pie para ti. De nada.
+		PillarCancel12: ¿Qué, demasiado difícil para ti? Ojalá al menos puedas con los pilares, porque esos se quedan.
+		PillarCancel13: De verdad debería cobrar por esto. Es facilísimo, pero aun así. Aunque no puedes pagar por los pilares, no pienso deshacerme de ellos.
+		PillarCancel14: Supongo que ya no haremos eso. Aunque me quedo con los pilares.
+	}
+
+	WoTGDialogue: {
+		RiftEclipse1: El sol y la luna cambian todo el tiempo. Lunas de Sangre, eclipses, incluso una maldita CALABAZA. ¿De verdad AQUÍ es donde se cruza la línea?
+		RiftEclipse2: Si te soy sincero... esto me está asustando un poco. Al menos los otros dos lo llevan bien.
+		RiftEclipse3: Qué cosa de que la vida imita al arte, supongo que ese poema que escribí sobre la perdición inminente se hizo realidad...
+		RiftEclipse4: ¿Sigues con ganas de esa partida de ping pong?
+		RiftEclipse5: Siiií, perdón, ese no se puede cancelar. Ya descubrirás cómo hacerlo, ¿no?
+		Solyn: Solyn me dio uno de sus rollos de canela el otro día. Estaba empalagosamente dulce... Por favor, no le digas que dije eso.
+	}
+
+	Census.SpawnCondition: Cuando se ha derrotado al Ejército de duendes.
+	CancelEvent: Cancelar evento
+}
+
+Deviantt: {
+	DisplayName: Deviantt
+	/*
+	NPCName1: Akira
+	NPCName2: Remi
+	NPCName3: Saku
+	NPCName4: Seira
+	NPCName5: Koi
+	NPCName6: Elly
+	NPCName7: Lori
+	NPCName8: Calia
+	NPCName9: Teri
+	NPCName10: Artt
+	NPCName11: Flan
+	NPCName12: Shion
+	NPCName13: Tewi
+	*/
+	Bestiary: La más joven y débil de los hermanos ofrece objetos para atraer monstruos y una mano amiga. Esta criatura alegre y enérgica ama el dinero casi tanto como la violencia. Mantiene una relación simbiótica con su sombrero viviente, Matthew, aunque tiene la costumbre de escaparse.
+	BestiarySoulsEnabled: Al ser la más débil de los hermanos, todavía le queda mucho camino por recorrer. Llegó al mundo de Terraria después de que Eridanus le robara la nave espacial de su familia. ¡Ayúdala a darle una paliza y a recuperar su hogar!
+
+	TownNPCMood: {
+		Content: ¡Bueno, sigo viva!
+		NoHome: ¿Tienes alguna vivienda libre? ¿Porfa? ¿Lo que sea? ¡Hasta una celda me vale!
+		LoveSpace: ¡Paz y tranquilidad significa que puedo pasármelo en grande!
+		FarFromHome: Estar en una troupe ambulante suena divertido, pero ¿podrías avisarme antes?
+		DislikeCrowded: Tener un par de vecinos está bien, pero ¿qué tiene que hacer una chica para conseguir algo de paz y tranquilidad por aquí?
+		HateCrowded: ¿Tu planeta todavía no descubrió el espacio personal? No puedo dejar que mi grupo de bichos raros viva así...
+		LoveBiome: ¡Las estrellas de allá arriba son tan bonitas, me encanta verlas pasar!
+		LikeBiome: ¡Ja ja ja, algo de {BiomeName} me hace reír sin control por alguna razón!
+		DislikeBiome: ¿Podemos ir a algún sitio más cálido que este?
+		HateBiome: La selva está llena de insectos lo bastante raros para ponerme los pelos de punta pero no lo bastante raros para tenerlos de mascotas, que hacen ruido todo el tiempo y huelen mal. ¿Por qué me odias?
+		LoveNPC: ¡Mutant es mi hermano mayor! Siempre intenta que me vuelva más fuerte y de verdad he notado los efectos. ¡Quizá tú también deberías escucharle!
+		LikeNPC: Abominationn es mi hermano mayor, ¿a que es lo más genial? Claro, no es tan fuerte como Mutant, ¡pero sigue siendo súper impresionante!
+		DislikeNPC: Todos los hechizos de {NPCName} son insípidos y poco inspirados, y su sentido del estilo es totalmente poco original. Es una completa deshonra para el nombre de la fantasía y la magia.
+		HateNPC: ¡Ay, madre, voy a perder la cabeza si escucho un minuto más las quejas de {NPCName}! ¿No puede quedarse mudo de una vez?
+		LikeNPC_Princess: Normalmente no soy fan de las monarquías, pero {NPCName} es un verdadero mecenas de las artes. ¡Ya puedo permitirme ASIENTOS para mis espectáculos!
+		Princess_LovesNPC: ¡{NPCName} es superdivertida, podríamos hablar durante horas!
+	}
+
+	Chat: {
+		// Special
+		GiveGifts: Para demostrarte lo buena amiga que soy, toma, algunas... cosas gratis. Los consejos también son gratis, ¡pero después de eso se acabaron los descuentos!
+		NTB: ¡ES EL DIVERTIDO MUNDO DE LAS ABEJAS!
+		NTBHA: " JA"
+		NTBHEE: " JI"
+		NTBHOO: " JU"
+		NTBHEH: " JE"
+		NTBHAH: " JÁ"
+		// Armors
+		NekomiArmor: ¡Guau, qué sudadera tan linda! ¿Dónde aprendiste a hacerla?
+		StyxArmor: ¡Guau, felicidades! ¡Seguro que a mi hermano le encanta tu atuendo!
+		EridanusArmor: ¡UWAH! Por favor, no me hagas... espera, si eres tú. ¡No me asustes así! ¡¿Y por qué te sigue esa COSA?!
+		EternalArmor: El poder que te rodea... ¡es realmente inspirador!
+		// Defeat
+		Defeat: ¡Eso fue divertido! ¡La próxima vez deberíamos subir las apuestas!
+		DefeatNohit: ¡Me esquivaste de maravilla! ¿Seguro que no quieres que vaya más en serio?
+		EternityDefeat: ¡Fue una gran actuación! ¡Espero que disfrutes de mis recompensas!
+		EternityNohit: ¡Qué espectáculo tan hermoso! ¡Creo que estás listo para mi verdadero poder!
+		MasochistDefeat: ¡Fue muy divertido! ¡Qué bien poder estirar las alas como es debido!
+		MasochistNohit: ¡Increíble! ¡¡¡Increíble!!! ¡Ojalá pudiera ser más fuerte para estar a tu altura!
+		// world progressoin
+		DownedDevi: No dudes en venir a verme la próxima vez que quieras montar un espectáculo. ¡Quizá ni te cobre!
+		DownedWOF: He oído que los antiguos espíritus de la luz y la oscuridad han sido liberados. ¿Crees que querrán pasar el rato?
+		DownedEridanus: ¡Gracias, gracias, MUCHAS GRACIAS por bajarle los humos a ese imbécil! Todavía necesito ganar dinero, ¡pero te prometo que te ofrecería un descuento en todas mis mercancías y entradas si no fuera así!
+		DownedAbom: ¡Vaya, no puedo creer que vencieras a mi hermano mayor antes que yo! No es que esté enfadada ni nada, la verdad es genial. ¡Sigue así!
+		DownedMutant: Oye, ahora que eres la persona más fuerte de por aquí, ¿te importaría venderme tu nombre e imagen? ...¿Qué? ¿Que si estoy escribiendo una obra sobre tu viaje? ¡Ah, esa es una idea muchísimo mejor!
+		// other
+		BloodMoon: Uf, qué bueno que a mí no me pasen esas cosas.
+		Hardmode: No sé qué te hizo ese tipo carnoso del Infierno, pero matarlo liberó un montón de monstruos geniales para que los encuentre, ¡así que gracias!
+		EternityMode: ¡Abraza la eternidad! Y ya que estás, ¡abraza otra compra!
+		MasochistMode1: Abraza la eterni... ¡oye, eso ya no funciona! ¡Chicos, necesitamos algo nuevo!
+		MasochistMode2: El mundo puede ser peligroso, ¡pero igualmente no te haré ningún descuento!
+		Matthew: ¡Gracias por cuidar tan bien de Matthew, te avisaré cuando lo necesite para una actuación!
+		// npcs
+		Mutant1: ¿Mutant no es genial? Algún día seré tan fuerte como ellos, y recordaré EXACTAMENTE cuánto dinero me diste.
+		Abominationn1: Mi hermano mayor siempre intenta que haga obras clásicas, pero no entiende mi visión de ellas. O sea, ¿por qué Romeo y Julieta no matarían simplemente a las familias del otro? ¡Es tan sencillo!
+		Abominationn2: Sabes, a Abom y a mí nos llevó meses decidir quién vendería las invocaciones de enemigos de eventos climáticos.
+		LumberJack1: ¿Qué dices? ¿Quieres pelear contra {0}? ...hasta yo sé que no conviene intentarlo.
+		LumberJack2: "{0} me dio una manzana el otro día... ¡fue divertido verla descomponerse durante cuatro horas!"
+		Clothier: "{0} puede ser aburrido y viejo, pero sí que sabe coser un disfraz espectacular."
+		Generic1: Si alguna vez se te ocurre un plan para hacerse rico rápido y moralmente dudoso, soy toda oídos...
+		Generic2: ¡No puedo hablar, es la semana de la técnica!
+		Generic3: ¡No, para nada estoy lanzando pociones mientras no miras!
+		Generic4: ¿Sabías? ¡Los únicos géneros musicales de verdad son las OST de anime y de videojuegos!
+		Generic5: ¿No lo sabes? ¡Los únicos géneros musicales de verdad son el death metal y el artcore!
+		Generic6: ¿Que estoy en la bancarrota moral? ¡No, si el banco me adora!
+		Generic7: ¡Cuantas más cosas raras mates, más cosas vendo yo! Sencillo, ¿no?
+		Generic8: ¡Desgarra y destroza, y cómprame más cosas para desgarrar y destrozar!
+		Generic9: ¡Algún día venderé una invocación para mí misma! ...Es broma, eso sería cosa de Mutant.
+		Generic10: Mi hermano y yo tenemos una letra extra al final de nuestros nombres. ¡Solo mi hermano mayor no la tiene, porque es el más fuerte!
+		Generic11: ¿Has conocido a mi sombrero?
+		Generic12: ¡Todo se inclinará ante el maestro del espectáculo! ...después de que hagas esta compra.
+		Stinky: Vaya, apestas. ¿Cuándo fue la última vez que te duchaste, apestoso?
+		LoveStruck: ¡Me estás lanzando demasiados corazones! Lo siento, ¡por ahora solo estamos en el nivel de vínculo {0}!
+	}
+
+	WoTGDialogue: {
+		RiftEclipse1: ¿Quién apagó el sol? ¿Fuiste tú? ¿Puedes enseñarme a hacerlo?
+		RiftEclipse2: ¿El mundo se acaba? Si esto es solo un truco para que baje mis precios, no funcionará.
+		RiftEclipse3: "[{0} tararea para sí misma, sin preocuparse por lo que la rodea.]"
+		RiftEclipse4: Sabes, me pregunto cómo afectará esto a la población de truchas.
+		RiftEclipseAlien: Creo que leí un proyecto de unficción como este una vez. ¿Dónde están los alienígenas? {0}
+		RiftEclipseAlienExtension: Oh... ¡ya los enfrentaste!
+		Solyn: ¿Esa otra chica mágica? Ah, ¿te refieres a la de las estrellas? ¿Qué pasa con ella? Más te vale no estar gastando ninguna de mis futuras monedas de or... Digo, tu dinero ganado con esfuerzo allí.
+	}
+
+	Census.SpawnCondition: Cuando se ha derrotado a cualquier enemigo raro.
+	HelpButton: Ayuda
+}
+
+LumberJack: {
+	DisplayName: Lumberjack
+	NPCName1: Griff
+	NPCName2: Jack
+	NPCName3: Bruce
+	NPCName4: Larry
+	NPCName5: Will
+	NPCName6: Jerry
+	NPCName7: Liam
+	NPCName8: Stan
+	NPCName9: Lee
+	NPCName10: Woody
+	NPCName11: Leif
+	NPCName12: Paul
+	Bestiary: Un leñador totalmente común que adora coleccionar criaturas y talar madera de cualquier tipo. Pero ¿habrá en él algo más de lo que aparenta? ¿Poderes divinos secretos? ...Probablemente no.
+
+	TownNPCMood: {
+		Content: Soy feliz mientras el mundo tenga madera que necesite talarse.
+		NoHome: ¡Ningún leñador está completo sin una cabaña de troncos a la que llamar hogar!
+		LoveSpace: Menos gente alrededor significa que puedo balancear mi hacha cuanto quiera sin nadie en medio.
+		FarFromHome: Esto está demasiado lejos de mi cabaña. Debería volver y afilar mi hacha.
+		DislikeCrowded: Creo que esto se está llenando de gente.
+		HateCrowded: Demasiada gente alrededor. Nada arruina más una buena sesión de tala que talar a alguien.
+		LikeBiome: Un montón de árboles que talar en {BiomeName} hace feliz a un leñador.
+		LoveBiome: ¡No hay nada como la buena tala de toda la vida en {BiomeName}!
+		DislikeBiome: ¡No hay nada que talar en {BiomeName}!
+		HateBiome: ¡No hay nada que talar en {BiomeName}!
+		LikeNPC: Yo talo árboles, {NPCName} planta más, somos el dúo perfecto.
+		LoveNPC: Me alegra que {NPCName} entienda la belleza de derribar un gran árbol.
+		DislikeNPC: "{NPCName} me dijo que empezara a abrazar árboles... así que le enseñé a mi hacha a abrazarlos por mí."
+		HateNPC: "{NPCName} no me entiende para nada. ¡Bombardear un bosque no es talar!"
+		LikeNPC_Princess: ¡{NPCName} se maneja con el hacha mejor de lo que esperaba!
+		Princess_LovesNPC: ¡{NPCName} es tan fuerte que me dan ganas de probar a talar madera alguna vez!
+	}
+
+	Chat: {
+		// Special
+		Nurse: Siempre veo a {0} mirándome los bíceps mientras trabajo. Me pregunto si querrá algo de mi madera.
+		LucyTheAxe: Lucy de aquel universo... Te esperan cosas interesantes.
+		// Normal
+		Normal1: ¿Madera de dinastía? Entre tú y yo, ¡esa cosa no es madera de verdad!
+		Normal2: Bueno, el cactus no es madera, pero igual puedo talarlo con mi fiel hacha.
+		Normal3: No tendrás por casualidad alguna fantasía conmigo... ¿verdad?
+		Normal4: Desayuno un tazón de virutas de madera... sin leche.
+		Normal5: ¡ÁRBOOOOOOOOL VAAAAAAAA!
+		Normal6: ¡Soy leñador y estoy bien, duermo toda la noche y trabajo todo el día!
+		Normal7: Conmigo cerca, no volverás a necesitar un hacha.
+		Normal8: He oído de gente que corta árboles con peces, ¿quién hace eso?
+		Normal9: Me alegra que mi madera te haya sacado una sonrisa tan grande.
+		Normal10: ¿Alguna vez has visto el árbol del mundo?
+		Normal11: ¿Que quieres qué? ...Lo siento, ese no es el tipo de madera que vendo.
+		Normal12: ¿Que por qué no vendo bellotas? ...Replanto todos los árboles que talo, ¿tú no?
+		Normal13: ¿Cuál es el mejor tipo de árbol? ...Cualquiera, si puedo talarlo.
+		Normal14: ¿Puedo hacharte una pregunta?
+		Normal15: Puede que luego eche una siesta bajo un árbol, ¿te apuntas?
+		Normal16: Soy experto en todos los tipos de madera.
+		Normal17: Me alegra que haya más árboles que talar aquí, al final del viaje.
+		Normal18: El rojo es uno de mis colores favoritos, justo después de la madera.
+		Normal19: Siempre es temporada de franela.
+		// Tree Treasures
+		Desert: Mientras talaba un cactus, estas cosas saltaron hacia mí; ¿por qué no te encargas tú de ellas?
+		Jungle: Estos árboles de caoba están llenos de vida, pero un árbol solo tiene un propósito: ser talado. Ah, sí, estos se cayeron del último.
+		Hallow: Este lugar es un poco fantasioso para mi gusto, pero la madera es tan talable como cualquier otra. Aunque de noche hay estos bichos increíbles, llévate unos cuantos.
+		GlowshroomHM: Lo que sea que hace que estos brillen me supera; probablemente te los vayas a comer igual, así que toma esto ya que estás.
+		Evil: Los árboles de aquí son seguramente los más duros de esta rama de la realidad... Perdón, solo bromas de árboles. Te encontré estos por aquí.
+		Snow: Este rincón del bosque es bonito, ¿eh? Toma, aquí tienes algo de mi madera favorita.
+		Beach: Incluso de vacaciones, siempre saco tiempo para talar un poco. Un par de pájaros molestos cayeron de una palmera. Quítamelos de encima... ¿quizá cocinarlos?
+		Underworld: Estuve buscando por aquí un rato y al final encontré unos árboles raros y cenicientos. Muy frágiles. También encontré esta criatura y esta verdura. Por favor, llévatelas, queman al sostenerlas.
+		DirtRockGem: Desde luego no esperaba encontrar árboles tan maravillosos aquí abajo. Mira esto.
+		DirtRockMouse: Hoy me eché una buena jornada, pero no había tantos de esos árboles extraños. Eso sí, encontré un montón de estos; ¿por qué no les das un nuevo hogar a algunos?
+		CommonDayTimeWindy: Parece que el viento sacó a unos cuantos de estos de su escondite. Algunos dicen que dan buena suerte. Lo único que sé es que ¡la única suerte que necesito es un hacha afilada!
+		CommonDayTimeButterfly: Antiguamente, la gente forjaba mariposas para hacer equipo poderoso. Intentamos olvidar aquellos días... pero toma, llévate una.
+		CommonDayTimeEucaluptusSap: Encontré esto, pero no soy una persona muy sentimental... ni pegajosa. Quédatelo tú.
+		CommonDayTimeCritter: Estas criaturitas siempre caen de los árboles que talo. ¿Quizá tú les encuentres un uso?
+		CommonNightTime: Talar árboles de noche siempre es relajante... bueno, salvo por los ojos voladores. Toma uno de estos pequeñines para que te haga compañía.
+		Rest: Estoy descansando tras un buen día de tala; vuelve mañana y quizá tenga algo más para ti.
+	}
+
+	WoTGDialogue: {
+		RiftEclipse1: ¿Qué es eso de una grieta en el cielo? Bueno, si no les hace daño a las criaturitas, no es mi problema.
+		RiftEclipse2: Solo tú puedes prevenir los incendios forestales. Y los conflictos intergalácticos también, supongo.
+		RiftEclipse3: Cuando termines de matar a Dios o lo que sea, ¿te importaría unirte a mí bajo ese árbol? ¿Cuál? Ya lo averiguarás.
+		RiftEclipse4: Si un árbol cae y no hay nadie para oírlo... no pensé que vería este día, eso es todo.
+		RiftEclipseSnow: Parece que el bioma de nieve alberga más que solo árboles boreales ahora. ¡Aun así no cambia mi trabajo! ¡Ni nieve, ni calor, ni lluvia, ni aguanieve!
+	}
+
+	Census.SpawnCondition: Puede caer de los árboles tras haber talado 400 unidades de madera.
+	TreeTreasures: Tesoros de árbol
+}
+
+Mutant: {
+	DisplayName: Mutant
+	/*
+	NPCName1: Flacken
+	NPCName2: Dorf
+	NPCName3: Bingo
+	NPCName4: Hans
+	NPCName5: Fargo
+	NPCName6: Grim
+	NPCName7: Mike
+	NPCName8: Fargu
+	NPCName9: Terrance
+	NPCName10: Catty N. Pem
+	NPCName11: Tom
+	NPCName12: Weirdus
+	NPCName13: Polly
+	*/
+	Bestiary: El mayor y más fuerte de los tres hermanos ofrece invocaciones para combates poderosos. Ha hecho todo lo que podría interesarle hacer, y por eso hoy en día prefiere tomárselo con calma y cuidar de sus hermanos.
+	BestiarySoulsEnabled: El mayor y más fuerte de los tres hermanos. Tras alcanzar la Eternidad, ha empezado a tomarse las cosas con calma y a apreciar las pequeñas cosas de la vida. Ya no le interesa pelear, a menos que aparezca alguien lo bastante fuerte…
+
+	TownNPCMood: {
+		Content: Estoy bien, supongo.
+		NoHome: ¿Podrías conseguirme un hogar? Siempre quise probar uno de esos.
+		LoveSpace: El descanso entre peleas de jefes está bien. No lo consigo con tantos humanos alrededor.
+		FarFromHome: Oh, no estoy perdido. Disfruto del paisaje de este planeta.
+		DislikeCrowded: De verdad no me gusta la cantidad de miradas que recibo de toda esta gente. Y a ellos tampoco les gusta nada que yo les devuelva la mirada.
+		// replace buddy here with {PlayerName} in 1.4.5 when that substitution actually exists
+		HateCrowded: Escucha, amigo, si no sacas a algunas personas de aquí, simplemente empezaré a comérmelas. Por favor, no me obligues a hacerlo.
+		LikeBiome: Este lugar es bastante relajante, me encanta esa sensación del sol en la piel y el viento en el pelo.
+		LoveBiome: Me gusta estar aquí arriba, me recuerda a casa.
+		LoveBiomeSoulsEnabled: Qué agradable. Si miro con atención, puedo ver mi templo desde aquí. Qué ganas de volver a no hacer absolutamente nada.
+		DislikeBiome: Hay demasiadas cosas a la vez en el Sagrado, me está dando dolor de cerebro…
+		HateBiome: ¿Quieres invocaciones más caras? Hacerme vivir en {BiomeName} significa invocaciones más caras.
+		//... temp until 1.4.5
+		HateNPC: ¿Algo más...?
+		// unused
+		DislikeNPC: Pensé que me llevaría mejor con {NPCName}, pero no deja de intentar empolvarme. Muy maleducada.
+		LikeNPC: ¡Mi hermana Devi puede parecer débil, pero te sorprendería lo que es capaz de hacer!
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she'll be able to match me in combat one day.
+		LoveNPC: Mi hermano Abom es importante para mí, hemos derrotado a muchos rivales juntos a lo largo de los años, y es el único que puede seguirme el ritmo en combate hoy en día.
+		// Don't let the ragabash scare you, he's pretty caring when you get to know him!
+		LoveNPC_Fargowiltas/Deviantt: ¡Mi hermana Devi puede parecer débil, pero te sorprendería lo que es capaz de hacer! A pesar de ser un miembro más reciente de la familia, nuestro vínculo ya se ha vuelto algo especial. Tengo grandes esperanzas de que algún día pueda igualarme en combate.
+		LoveNPC_Fargowiltas/Abominationn: Mi hermano Abom es importante para mí, hemos derrotado a muchos rivales juntos a lo largo de los años, y es el único que puede seguirme el ritmo en combate hoy en día. No dejes que el ragabash te asuste, ¡en el fondo es bastante cariñoso cuando lo conoces!
+		LikeNPC_Princess: "¡{NPCName} es tan amable! ¡Hace un momento se ofreció a alisarme las arrugas del cerebro!"
+		LikeNPC_Cyborg: "{NPCName} entiende dos cosas que la mayoría de la gente no entiende. Una es la dificultad de mantener piezas mecánicas. La segunda es que ser azul es genial."
+		LikeNPC_Clothier: "{NPCName} manejaba poderes parecidos a los míos, es impresionante. ¡Y me dio una naranja de chocolate!"
+		DislikeNPC_Fargowiltas/LumberJack: ¡¿P-por qué está {NPCName} aquí?! Tranquilo, Mutant, solo no lo mires a los ojos y no podrá asustarte…
+		DislikeNPC_Dryad: Pensé que me llevaría mejor con {NPCName}, pero no deja de intentar empolvarme. Muy maleducada.
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: ¡{NPCName} tiene unos objetos increíbles, geniales para hacer nuevos amigos!
+		Clothier_LovesNPC: Ese Mutant tiene las marcas de quien ha enfrentado el infierno y regresó más fuerte. En ese sentido, es un espíritu afín.
+	}
+
+	Chat: {
+		// Armors
+		NekomiArmor: Esa armadura es linda, casi hasta resultar molesta. La conseguiste de mi hermana, ¿verdad?
+		EridanusArmor: ¿He visto esa armadura en algún sitio antes?
+		StyxArmor: Casi te confundo con mi hermano.
+		EternalArmor: Esa armadura te queda mejor a ti que a mí.
+		// Defeats or progression events
+		Defeat: Buen trabajo. Terminemos el combate aquí, no quiero hacerte daño de verdad. Podemos intentarlo en serio cuando seas capaz de enfrentar algo más duro.
+		DefeatNohit: ¡Buen trabajo! Esquivaste muy bien. Me interesaría mucho ver de qué eres realmente capaz...
+		EternityDefeat: Felicidades, realmente abrazaste la eternidad. ¿Y ahora qué pasa? ¿Pasar a algún otro mundo? ¿Destruir este? Todo el poder está en tus manos ahora.
+		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
+		EternityNohit: ¡Felicidades! Siéntete orgulloso de cómo te desenvolviste. No todos pueden hacer lo que acabas de hacer, y estoy seguro de que viviste un viaje increíble para llegar hasta aquí. Así que levanta bien la cabeza.
+		// , {PlayerName}.
+		MasochistDefeat: ¡FELICIDADES! Ni siquiera me contuve, ¡ha sido lo más divertido que he vivido jamás! Has recorrido un largo camino, estoy orgulloso de ti. Debo agradecerte por darme la oportunidad de divertirme tanto, no olvidaré tu victoria. Sabe que todos los seres reconocerán tu eternidad para siempre.
+		MasochistNohit: ...De verdad, no me sentía tan sacudido desde... no sé cuándo. ¡Qué poder tan increíble! Debes de haber trabajado mil vidas para llegar hasta aquí. Increíble...
+		DownedDevi: ¿Cómo le fue a mi hermana? ¿Lo hizo bien?... Gracias.
+		DownedWOF: Después de que mataste a esa cosa de carne, vi cómo un montón de espíritus pequeños y graciosos tomaban forma. Por desgracia, todos siguen siendo bastante débiles.
+		DownedMLSoulsEnabled: Oye, estás bastante cerca de la meta. Si consigues algunas fuerzas y almas, probablemente podrás vencer a... ¿cómo se llamaba? ¿Erinodas?
+		DownedEridanus: Gracias por vencer a Ero... Erd... al Campeón del Cosmos. Puede que no sea fuerte, pero una sonrisa en la cara de Devi vale mil victorias.
+		DownedAbom: ¿Qué es eso? ¿Quieres pelear conmigo? ...bueno, quizá ya seas lo bastante fuerte.
+		DownedMutant: ¿Qué es eso? ¿Quieres pelear otra vez? Claro, fue divertido. No le digas a mi hermano, que se pondrá celoso.
+		// random
+		SoulsModDisabled: ¿Qué es eso? ¿Quieres pelear conmigo? Nah, no sería justo. Quizá si tuvieras mejor equipo.
+		EternityMode: ¿Abrazar la eternidad, eh? Es un buen comienzo, sigue así.
+		MasochistMode: ¿De verdad quieres experimentar un tormento inimaginable? Qué bien, yo también.
+		SellingSummon: ¿Vender una invocación para mí mismo? Si peleo contigo, no habrá nadie que compre mis cosas.
+		SellingSummonSoulsPreMutant: ¿Vender una invocación para mí mismo? Sería raro.
+		SellingSummonSoulsPostMutant: Sigo pensando que es raro vender una invocación para mí mismo.
+		// events
+		PumpkinMoon: Está un poco espeluznante esta noche, ¿no? Me recuerda a mi hermano…
+		FrostMoon: Ugh, congelación cerebral…
+		SlimeRain: Siempre me da tanto sueño cuando el clima se pone así…
+		BloodMoon1: ¿Qué es ese «Punto» que hace daño a tu gente? Me gustaría pelear contra ellos.
+		BloodMoon2: Espero que las discusiones constantes que oigo no sean culpa mía…
+		NightTime: ¡Es hora de cenar! Las Estrellas caídas son deliciosas.
+		Party: "{0} me invitó a esta fiesta. Creo que se dio cuenta de que soy el único miembro de mi familia sin sombrero."
+		PartyWithoutPartyGirl: No necesitas una razón para celebrar. Tu vida es corta, aprovéchala al máximo. La mía no, yo vivo bastante tiempo.
+		// NPC specific
+		Nurse: He oído que algunas personas odian a {0}. No entiendo por qué, ayuda a mucha gente.
+		WitchDoctor: Al parecer {0} tiene fuentes que cambian el entorno. Mis invocaciones pueden hacer lo mismo, aunque.
+		Stylist: No creo que le caiga bien a {0}. No dejaba de probarme pelucas, pero todas se resbalaban de mi cerebro.
+		Truffle: Ese hongo mutado es divertido para conversar. Me pregunto si seguirá mutando.
+		ShimmeredTruffle: Me gusta hablar con el hongo, ¡pocos entienden lo que es tener un solo ojo grande!
+		TaxCollector: "{0} no deja de decirme que tengo que pagar la parte de mi hermana. Lo intenté, pero mi boca se comió las monedas y él salió corriendo asustado."
+		Guide: "{0} no deja de mirarme el estómago. ¿Le gusto?"
+		PartyGirl: Vaya, {0} sigue lanzando confeti y tarda una eternidad en salir de entre las arrugas de mi cerebro.
+		Demolitionist: "{0} tiene bombas bastante fuertes. Probablemente no lo bastante fuertes para romper lo que hay debajo del infierno, eso sí."
+		Tavernkeep: "{0} me dio algo de cerveza, pero se confundió cuando me la eché sobre el cerebro. No sabía que las bebidas funcionaban distinto aquí, qué vergüenza."
+		DyeTrader: "{0} no deja de pedirme muestras de mi carne para nuevos colores de tinte. Es bastante raro, de verdad no necesita pedirlo."
+		Abominationn1: Me han dicho que ya conoces a mi hermano. Puede ser difícil llevarse bien con él, pero creo que lo lograrás.
+		Abominationn2: ¿Has leído alguna vez «Diccionario»? Normalmente no logro engancharme a las recomendaciones de libros de Abom, pero este de verdad me tiene atrapado.
+		Deviantt1: Has conocido a mi hermana, ¿verdad? ¿Sabes si alguna vez venció a ese tal... Eridan? Como se llamara.
+		Deviantt2: ¿Qué? ¿La tienda de Devi es demasiado cara? Vamos, tiene que financiar esos espectáculos suyos de alguna manera. Y la comida para sombreros es cara.
+		// Normal
+		Generic1: He estado pensando... ¿cómo es que yo destaco en este planeta cuando hay criaturas como los «Conejos» rondando por ahí?
+		Generic2: Cuanto más fuerte te vuelves, más cosas te doy. Tiene sentido, ¿no?
+		Generic3: Hay algo que todos ustedes tienen y yo no... Percepción de la muerte, ¿se llama así?
+		Generic4: Mis hermanos pueden usar ropa elegante, pero yo no encuentro ninguna que me quede...
+		Generic5: ¿Eh? ¿Quieres saber cómo mis hermanos y yo podemos estar emparentados? Bueno, es más bien una cuestión de familia elegida.
+		Generic6: Solía tener una linda muñequita azul. Aunque la perdí en algún lado.
+		Generic7: ¿Alguna vez te has preguntado de dónde sacan los monstruos su oro?
+		Generic8: ¿Qué? ¿Quieres mi ayuda? Nah, tú puedes solo.
+		Generic9: Siento como si hubiera pasado una eternidad desde la última vez que tuve a alguien digno con quien pelear.
+		Generic10: Mi tipo de música favorito son los hermosos sonidos de la naturaleza. Aunque hay quien los silencia.
+		Generic11: ¿Ya venciste al tipo de la luna? ¿Cómo se llamaba, cathulu?
+		Generic12: Te daría estas cosas gratis, pero alguien tiene que costear los hábitos de gasto de mis hermanos.
+		Generic13: Intento entender los libros de los que me habla Abom, pero a veces me pregunto si siquiera son reales.
+		Generic14: Tus ganas de volverte más fuerte... eso es lo que me gusta ver en la gente.
+		Generic15: Inventé la regla de la letra extra para motivar a mis hermanos. Fue solo después cuando me di cuenta de que sus nombres se pronuncian igual de todas formas.
+		Bed: Menos mal que no tengo cama, me quedaría en ella todo el día.
+		BedSoulsEnabled: Extraño mi cama. ¿Por qué tuviste que matarla? En fin, conseguiré otra cuando el clima sea el adecuado.
+		Unfamiliar1: Vaya, hola, eh... tú. Olvidé si tenías nombre.
+		Unfamiliar2: ...oh, hola. No te había visto.
+		Unfamiliar3: Perdón, ¿nos conocemos?
+		Hardmode1: Sabes, puede que haya olvidado tu nombre, ¡pero al menos alégrate de que te recordé a ti!
+		Hardmode2: Veo algo de potencial en ti. Completamente sin explotar, pero ahí está.
+		Hardmode3: Oye, ¿no mataste al Muro de carne? Quizá estoy pensando en otra persona.
+		PostPlant1: Hola, eh... bueno, al menos ESTOY INTENTANDO recordar tu nombre.
+		PostPlant2: Te tengo echado el ojo. Ahora no impresionas mucho, pero veo que puedes llegar a algo.
+		PostPlantSouls: Recuérdame pedirte un favor si te vuelves más fuerte. Hay alguien a quien me gustaría ver que enfrentes.
+		Matthew: Veo que has conocido a Matt. Es una vista agradable, hemos podido conectar por tener un solo ojo grande.
+	}
+
+	WoTGDialogue: {
+		RiftEclipse1: Menos mal que es tu mundo el que se acaba y no el mío.
+		RiftEclipse2: ¿Quieres un consejo sobre una batalla futura? Perdón, parece que olvidé su nombre. Aunque es un tipo bastante tranquilo. Nos tomamos unas cervezas el martes pasado.
+		RiftEclipse3: Puedes soportar las luces parpadeantes, ¿verdad?
+		RiftEclipse4: ¿Alguna vez probaste la ensalada bendecida por la escarcha? Es un... gusto adquirido.
+		RiftEclipse5: Esto sin duda se ve mucho mejor. Atmosférico. Inigualable. Otras Grandes Palabras Pretenciosas.
+		Solyn: ¿Sigues saliendo con Solyn? {0}
+		SolynExtension1: Suele meterse en muchos problemas.
+		SolynExtension2: ...¿Qué se supone que significa esa cara?
+	}
+
+	Census.SpawnCondition: Cuando se ha derrotado a cualquier jefe.
+	CycleShop: Cambiar tienda
+	PreHM: Antes del modo Difícil
+	HM: Modo Difícil
+	PostML: Tras el Señor de la Luna
+}
+
+Squirrel: {
+	DisplayName: Squirrel
+	NPCName1: Rick
+	NPCName2: Acorn
+	NPCName3: Puff
+	NPCName4: Coco
+	NPCName5: Trufa
+	NPCName6: Furgo
+	NPCName7: Squeaks
+	Bestiary: Este elegante bichito es el director ejecutivo y fundador de Squirreltech, y ha ayudado a que la civilización de las ardillas avance de forma espectacular.
+	BestiarySoulsEnabled: Reconocible por su sombrero icónico, esta ardilla creó Squirreltech por sí sola. Aunque parezca chapucera, su comodidad no puede subestimarse, sobre todo tras los avances recientes gracias a un misterioso benefactor.
+
+	TownNPCMood: {
+		Content: *chillido contento*
+		NoHome: *chillido triste de sin techo*
+		LoveSpace: *chillido feliz sin aglomeraciones*
+		FarFromHome: *chillido triste de estar perdida*
+		DislikeCrowded: *chillido triste por la multitud*
+		HateCrowded: *chillido muy triste por la multitud*
+		LikeBiome: *chillido feliz sobre {BiomeName}*
+		LoveBiome: *chillido muy feliz sobre {BiomeName}*
+		DislikeBiome: *chillido triste sobre {BiomeName}*
+		HateBiome: *chillido muy triste sobre {BiomeName}*
+		LikeNPC: *chillido feliz sobre {NPCName}*
+		LoveNPC: *chillido muy feliz sobre {NPCName}*
+		DislikeNPC: *chillido enfadado sobre {NPCName}*
+		HateNPC: *chillido muy enfadado sobre {NPCName}*
+		LikeNPC_Princess: *chillido feliz sobre {NPCName}*
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: ¡No puedo con lo ADORABLE que es {NPCName}!
+		BestiaryGirl_LikesNPC: ¿Puedo quedarme con {NPCName} la Ardilla? O sea, para siempre jamás, por favor.
+	}
+
+	Chat: {
+		// Special
+		BloodMoon: "[c/FF0000:Sufrirás.]"
+		BloodMoonCritterCompanionship: ""
+		// Normal
+		Normal1: *chillido*
+		Normal2: *parloteo*
+		Normal3: *rasca rasca*
+		CritterCompanionship1: ""
+		CritterCompanionship2: ""
+		CritterCompanionship3: ""
+		FeedSuccess: *crunch*
+		FeedFail: *chillido decepcionado*
+	}
+
+	WoTGDialogue: "[{0} te mira. No logras saber qué significa su expresión.]"
+	WoTGDialogueCritterCompanionship: ""
+	Census.SpawnCondition: Ten una Ardilla con sombrero de copa en tu inventario.
+	Feed: Dar de comer el objeto en mano
+	BlackMarket: Mercado negro
+}
+
+SuperDummyNPC.DisplayName: Súper Muñeco

@@ -1,54 +1,54 @@
 CalamitySoulHeader: Alma de Calamity
 VagabondsSoulHeader: Alma del Vagabundo
-NanotechEffect: Nanotecnología
-EclipseMirrorEffect: Espejo del Eclipse
+NanotechEffect: Nanohaces y Nanochispas
+EclipseMirrorEffect: Esquiva del Eclipse
 AmalgamEffect: El Amalgama
-AsgardianAegisEffect: Égida Asgardiana
+AsgardianAegisEffect: Embestida Asgardiana
 RampartofDeitiesEffect: Muralla de las Deidades
-ElementalGauntletEffect: Guantelete Elemental
+ElementalGauntletEffect: Mezcla Elemental
 EtherealTalismanEffect: Talismán Etéreo
 CalamitySniperHeader: Alma del Francotirador de Calamity
 ElementalQuiverEffect: Bolsa del Rompeplanos
 QuiverofNihilityEffect: Carcaj de la Nulidad
-NucleogenesisEffect: Nucleogénesis
+NucleogenesisEffect: Efectos Negativos de Nucleogénesis
 StatisVoidSashEffect: Fajín del Vacío de Statis
-AbyssalDivingSuitEffect: Traje de Buceo Abisal
+AbyssalDivingSuitEffect: Buceo Abisal
 BrandoftheBrimstoneWitchHeader: "{$Mods.FargowiltasCrossmod.Items.BrandoftheBrimstoneWitch.DisplayName}"
 HeartoftheElementsEffect: Corazón de los Elementos
 OccultSkullCrownEffect: Corona Cráneo Oculta
 PurityEffect: Resplandor
 TheSpongeEffect: La Esponja
-ChaliceOfTheBloodGodEffect: Cáliz del Dios de Sangre
+ChaliceOfTheBloodGodEffect: Drenaje de Vida del Cáliz
 NebulousCoreEffect: Núcleo Nebuloso
 YharimsGiftEffect: "{$Mods.CalamityMod.Items.Accessories.YharimsGift.DisplayName}"
 DraedonsHeartEffect: Corazón de Draedon
-CalamityEffect: "{$Mods.CalamityMod.Items.Accessories.Calamity.DisplayName}"
+CalamityEffect: Cursor de Calamity
 // gale
 GaleHeader: Fuerza del Vendaval
-SnowRuffianEffect: Mejor Planeo
+SnowRuffianEffect: Planeo Rufián
 GaleSlowfallEffect: Caída Lenta
 StatigelEffect: Movimiento de Statigel
-SulphurEffect: Salto en Burbuja
-VictideEffect: Pinchos de Erizo
+SulphurEffect: Salto Sulfuroso
+VictideEffect: Púas de Victide
 GaleSpineEffect: Espinas
-DesertProwlerEffect: Salto de Impulso
-GaleJumpEffect: Saltos Infinitos
+DesertProwlerEffect: Salto de Impulso del Acechador
+GaleJumpEffect: Saltos Infinitos de Gale
 // elements
 ElementsHeader: Fuerza de los Elementos
 DaedalusEffect: Flechas de Dédalo
 ReaverEffect: Estadísticas del Devastador
-HydrothermicEffect: Sobrecalentamiento
-AerospecJumpEffect: Efecto de Aerospec
+HydrothermicEffect: Sobrecalentamiento Hidrotérmico
+AerospecJumpEffect: Críticos de Aerospec
 // world shaper
 MarniteRepulsionEffect: Repulsión de Marnita
 MarniteLasersEffect: Láseres de Marnita
 // others
 WulfrumEffect: Dron de Wulfrum
-PlaguebringerEffect: Nube de Plaga
-PlagueReaperEffect: Propagación de Efectos Negativos
+PlaguebringerEffect: Nubes de Portador de la Plaga
+PlagueReaperEffect: Propagación del Segador de la Plaga
 TitanHeartEffect: Tamaño de Titán
-UmbraphileEffect: Modo Murciélago
-FathomSwarmerEffect: Pez Anguilero
+UmbraphileEffect: Enjambre de Murciélagos de Umbrafilo
+FathomSwarmerEffect: Pez Anguila del Enjambre Abisal
 BrimflameEffect: Explosión de Llama de Azufre
 MolluskEffect: Golpe de Molusco
-EmpyreanEffect: Golpes Potenciados
+EmpyreanEffect: Potenciación Empírea
