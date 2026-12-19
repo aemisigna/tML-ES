@@ -77,9 +77,9 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Calamity's Vanities | ✅ | v11.4.2
 | Calamity: Hunt of the Old God | ✅ | v1.2.3
 | Secrets of the Shadows | ✅ | v0.25.1.9
-| Thorium Mod | ✅ | v1.7.2.8
-| Ragnarok | ✅ | v1.6.0.10
-| Infernal Eclipse of Ragnarok | ✅ | v0.10.8
+| Thorium Mod | ✅ | v1.7.3.0
+| Ragnarok | ✅ | v1.6.0.11
+| Infernal Eclipse of Ragnarok | ✅ | v0.10.8.1
 | Split | ✅ | v1.0.12
 | Spirit Classic | ✅ | v1.5.0.49
 | Spirit Reforged | ✅ | v0.2.3.3
@@ -101,12 +101,12 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Calamity Simple Whip Addon | ✅ | v1.20.3
 | Calamity: War Machine Invasion | ✅ | v0.1.6.2
 | Enchanted Moons | ✅ | v2.0.2.2
-| Thorium Helheim | ✅ | v1.6.6
-| Consolaria | ✅ | v2.2.3
-| Unofficial Calamity Bard & Healer | ✅ | v1.13.10
-| Unofficial SOTS Bard, Thrower and Healer | ✅ | v0.3.2
+| Thorium Helheim | ✅ | v1.6.7
+| Consolaria | ✅ | v2.3.5
+| Unofficial Calamity Bard & Healer | ✅ | v0.14.1
+| Unofficial SOTS Bard, Thrower and Healer | ✅ | v0.3.4
 | Calamity Ranger Expansion | ✅ | v1.2.2.0
-| Infernal Arsenal Mod | ✅ | v1.6.0.4
+| Infernal Arsenal Mod | ✅ | v1.6.0.5
 | Weather Totems | ✅ | v1.0.3
 | Fisherman NPC | ✅ | v0.2.10
 | Useful NPCs | ✅ | v3.0.4
