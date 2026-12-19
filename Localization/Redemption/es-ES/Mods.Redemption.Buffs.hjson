@@ -1,0 +1,1602 @@
+ErhanCrossCooldown: {
+	DisplayName: Enfriamiento de escudo sagrado
+	Description: El escudo sagrado se ha roto
+}
+
+HardlightCooldown: {
+	DisplayName: Enfriamiento de la NdS
+	Description: Oye, la nave no puede ayudarte todo el tiempo.
+}
+
+SwordRemoteCooldown: {
+	DisplayName: Enfriamiento cuchilla remota
+	Description: No puedes usar la cuchilla remota
+}
+
+XeniumCooldown: {
+	DisplayName: Enfriamiento de xenio
+	Description: Tu lanzador se está recargando
+}
+
+XeniumLanceCooldown: {
+	DisplayName: Enfriamiento de lanza de xenio
+	Description: La batería de la lanza se está recargando
+}
+
+XenomiteCooldown: {
+	DisplayName: Enfriamiento de gas xenomita
+	Description: Su contenedor de gas se está recargando
+}
+
+RevolverTossCooldown: {
+	DisplayName: Enfriamiento de revólver
+	Description: No puedes tirar tu revólver
+}
+
+NoitaBombCooldown: {
+	DisplayName: Enfriamiento de bomba
+	Description: No puedes utilizar la Pommisauva
+}
+
+XeniumElectrolaserCooldown: {
+	DisplayName: Enfriamiento de electroláser xenio
+	Description: La batería del electroláser se está recargando
+}
+
+VasaraPendantCooldown: {
+	DisplayName: Enfriamiento de colgante vasara
+	Description: El colgante Vasara se siente opaco
+}
+
+CruxCardCooldown: {
+	DisplayName: Enfriamiento de Carta crux
+	Description: No puedes invocar espíritus
+	Effect:
+		'''
+		Cada espíritu tiene su propia duración.
+		Al morir, su duración se suma al total.
+		La duración disminuye incluso mientras los espíritus siguen activos.
+		La duración se duplica mientras haya un jefe presente.
+		'''
+}
+
+AntibodiesDebuff: {
+	DisplayName: Anticuerpos xenomita
+	Description: Fuertes anticuerpos inundan tu sangre y combaten cualquier nueva infección que pueda surgir.
+}
+
+BileDebuff: {
+	DisplayName: Quemadura ácida
+	Description: Defensa reducida
+	Effect:
+		'''
+		Sin regeneración de vida
+		-5 de vida por segundo
+		-15 de defensa
+		'''
+}
+
+BlackenedHeartDebuff: {
+	DisplayName: Sin almas
+	Description: ...
+	Effect: -200 de vida por segundo
+}
+
+DevilScentedDebuff: {
+	DisplayName: Aroma diabólico
+	Description: Hueles delicioso
+}
+
+DirtyWoundDebuff: {
+	DisplayName: Herida Sucia
+	Description: Sumérgete en agua, para sanarte la herida
+	Effect:
+		'''
+		Sin regeneración de vida
+		-vida por segundo según la duración
+		'''
+}
+
+EnsnaredDebuff: {
+	DisplayName: Cautivo
+	Description: Enredado en espinas
+}
+
+FatigueDebuff: {
+	DisplayName: Fatiga
+	Description: Estás abrumado por el cansancio.
+}
+
+FeverDebuff: {
+	DisplayName: Fiebre
+	Description: Te sientes extremadamente enfermo.
+}
+
+FleshCrystalsDebuff: {
+	DisplayName: Cristales de carne
+	Description: El dolor... es... insoportable
+}
+
+GlowingPustulesDebuff: {
+	DisplayName: Pústulas brillantes
+	Description: Tengo que seguir con mi trabajo...
+	Effect: -10 de vida por segundo
+}
+
+GreenRashesDebuff: {
+	DisplayName: Manchas verdes
+	Description: Realmente pica...
+	Effect: -5 de vida por segundo
+}
+
+HairLossDebuff: {
+	DisplayName: Perdida de cabello
+	Description: ¡Se te ha ido el pelo!
+}
+
+HazardLaserDebuff: {
+	DisplayName: ¡Incinerado!
+	Description: ¡Estás siendo atacado con un láser!
+}
+
+HeadacheDebuff: {
+	DisplayName: Dolor de cabeza
+	Description: Dolor repentino y punzante desde el interior del cráneo.
+}
+
+HeavyRadiationDebuff: {
+	DisplayName: Radiación intensa
+	Description: Las estadísticas disminuyeron considerablemente debido a la radiactividad
+}
+
+HemorrhageDebuff: {
+	DisplayName: Hemorragia
+	Description: Los cristales... son afilados... duele moverlos...
+}
+
+InfestedDebuff: {
+	DisplayName: Infestado
+	Description: Las larvas están devorando tu carne
+}
+
+NauseaDebuff: {
+	DisplayName: Náusea
+	Description: Te sientes enfermo
+}
+
+NecrosisDebuff: {
+	DisplayName: Necrosis
+	Description: Mis extremidades... entumecidas... negras y muertas...
+}
+
+PillSickness: {
+	DisplayName: Enfermedad de píldora
+	Description: Te sientes enfermo
+}
+
+RadiationDebuff: {
+	DisplayName: Irradiado
+	Description: ¡Estás muriendo por la radiación!
+}
+
+RadioactiveFalloutDebuff: {
+	DisplayName: Lluvia radiactiva
+	Description: Las estadísticas disminuyeron considerablemente debido a la radiactividad
+}
+
+ShockDebuff: {
+	DisplayName: Choqueado
+	Description: ¿En qué me he convertido?
+}
+
+SkinBurnDebuff: {
+	DisplayName: Quemadura de piel
+	Description: ¡Tu piel arde!
+}
+
+SnippedDebuff: {
+	DisplayName: Cortado
+	Description: El tiempo de vuelo con alas se ha reducido a la mitad
+}
+
+SpiderSwarmedDebuff: {
+	DisplayName: ¡Asediado!
+	Description: ¡No! ¡Las arañas no! ¡Aaaah!
+}
+
+StaticStunDebuff: {
+	DisplayName: ¡Choque estático!
+	Description: ¡Estás aturdido por la electricidad!
+}
+
+Stunned2Debuff: {
+	DisplayName: ¡Atrapado!
+	Description: ¡Estás aturdido!
+}
+
+StunnedDebuff: {
+	DisplayName: ¡Aturdido!
+	Description: ¡Estás aturdido!
+	Effect: Inmoviliza al afectado
+}
+
+BInfectionDebuff: {
+	DisplayName: Infección bacterial
+	Description: ¡Asqueroso!
+	Effect: -100 de vida por segundo
+}
+
+AndroidMinionBuff: {
+	DisplayName: Súbdito androide
+	Description: Un pequeño androide luchará por ti
+}
+
+CorpseSkullBuff: {
+	DisplayName: Cráneo de camina-cadáveres
+	Description: Un cráneo seco luchará por ti
+}
+
+CystlingBuff: {
+	DisplayName: Quistecito
+	Description: Un Quistecito puede infectar a otros por ti
+}
+
+ForretBuff: {
+	DisplayName: Forret
+	Description: Un cuernudo ferret luchará por ti
+}
+
+LogStaffBuff: {
+	DisplayName: TRONCO
+	Description: Un pequeño tronco, tal vez una ardilla diminuta se esconde en su interior
+}
+
+MagmaCubeBuff: {
+	DisplayName: Cubo de magma
+	Description: Un cubo de gelatina fundida luchará por ti
+}
+
+TeslaGeneratorBuff: {
+	DisplayName: Generador de campo Tesla
+	Description: Un pequeño generador está creando un campo tesla
+}
+
+XeniumTurretBuff: {
+	DisplayName: Autotorreta xenio
+	Description: Piupiupiupiupiu
+}
+
+MicroshieldCoreCooldown: {
+	DisplayName: Microescudo dañado
+	Description: El escudo se está regenerando
+}
+
+HoloMinionBuff: {
+	DisplayName: Holograma
+	Description: Espera, ¿cómo los hologramas impactan las cosas?
+}
+
+MoonflareGuardianBuff: {
+	DisplayName: Guardián llamalunar
+	Description: Un guardián llamalunar luchará por ti
+}
+
+NaturePixieBuff: {
+	DisplayName: Duendecillo natural
+	Description: Un duendecillo molestará a los enemigos por ti
+}
+
+JyrinaMountBuff: {
+	# Mounts
+	DisplayName: Corcel de Ukko
+	# Mounts
+	Description: ¿Es ese el sonido de una tormenta eléctrica acercándose?
+}
+
+BabyRockpileBuff: {
+	# Pets
+	DisplayName: Pila de rocas bebé
+	# Pets
+	Description: Nunca había visto un montón de rocas bailar antes
+}
+
+BouquetOfThornsBuff: {
+	DisplayName: Ramo de espinas
+	Description: Un regalo para los recién divorciados
+}
+
+CuddlyTeratomaBuff: {
+	DisplayName: Teratoma tierno
+	Description: No te quedes quieto por mucho tiempo
+}
+
+ErhanPetBuff: {
+	DisplayName: Ángel y Demonio
+	Description: Están discutiendo sobre algo sin parar
+}
+
+HalPetBuff: {
+	DisplayName: Sándwich de jamón
+	Description: '''"Témeme"'''
+}
+
+KS3PetBuff: {
+	DisplayName: Proyector Slayer
+	Description: Está aburrido y necesita algo de entretenimiento
+}
+
+OcciePetBuff: {
+	DisplayName: Occie
+	Description: ¡El gatito de Octavia!
+}
+
+PetChickenBuff: {
+	DisplayName: Pollo mascota
+	Description: Cluck cluck
+}
+
+XenomiteElementalPetBuff: {
+	DisplayName: Elemental xenomita
+	Description: Lindo.
+}
+
+TiedPetBuff: {
+	DisplayName: Atadito
+	Description: '''"Asustado"'''
+}
+
+NebPetBuff: {
+	DisplayName: Chibi Nebby
+	Description: Nebiti Nobiti Nibiti Ni, esta estrellita te ha de seguir a ti
+}
+
+ToasterPetBuff: {
+	DisplayName: Rayo de calor doméstico
+	Description: Su filamento calefactor es inadecuado para sus necesidades
+}
+
+MiniGigaporaPetBuff: {
+	DisplayName: Mini Gigapora
+	Description: Ya sabes cómo perforar el asunto
+}
+
+XenoemiaBuff: {
+	DisplayName: Xenoemia
+	Description: Una infección que camina
+}
+
+CleaverPetBuff: {
+	DisplayName: Omini Cuchilla
+	Description: *Ruido metálico fuerte*
+}
+
+EggPetBuff: {
+	DisplayName: El huevo
+	Description: El huevo
+}
+
+BasanPetBuff: {
+	DisplayName: Basan bebé
+	Description: Ardiente
+}
+
+CockatricePetBuff: {
+	DisplayName: Cocatriz bebé
+	Description: Te está dando una mirada mortal
+}
+
+BileFlaskBuff: {
+	DisplayName: Arma imbuida: Bilis
+	Description: Los ataques cuerpo a cuerpo infligen quemadura ácida
+}
+
+BolineFlowerBuff: {
+	DisplayName: Poder floral
+	Description: Mayor regeneración de vida e inmunidad al retroceso
+	Effect:
+		'''
+		+4 de regeneración de vida
+		Inmunidad al empuje
+		'''
+}
+
+CharismaPotionBuff: {
+	DisplayName: Carisma
+	Description: Los precios de las tiendas son más bajos y los enemigos dejarán más dinero
+}
+
+CruxCardBuff: {
+	DisplayName: Carta crux
+	Description: Haz clic derecho para hacer desaparecer las invocaciones espirituales
+}
+
+CrystalKnowledgeBuff: {
+	DisplayName: Conocimiento cristalino
+	Description: Mayor daño y resistencia a los elementos de cristal
+	Effect:
+		'''
+		+4% de daño elemental por cada cristal activo del elemento
+		+4% de resistencia elemental por cada cristal activo del elemento
+		'''
+}
+
+HolyFireDebuff: {
+	DisplayName: Incandescencia
+	Description: ¡NO! ¡¡¡ES MUY GLORIOSO!!! ¡¡¡BASTA!!!
+	Effect: -100 de vida por segundo
+}
+
+RevolverTossDebuff: {
+	DisplayName: ¡Fracaso épico!
+	Description: ¡Eres un idiota! ¡Se te cayó el arma!
+}
+
+SerumWithdrawalDebuff: {
+	DisplayName: Extracción de suero
+	Description: Vas más lento y no puedes tomar más sueros
+}
+
+EnergyRegenBuff: {
+	DisplayName: Regeneración de energía
+	Description: Mayor regeneración de energía
+}
+
+EnergyStationBuff: {
+	DisplayName: Regeneración de energía
+	Description: Mayor regeneración de energía
+}
+
+EvilJellyBuff: {
+	DisplayName: Demoníacamente delicioso
+	Description: Aumenta el daño sombrío y la tasa de caída de combustible crepuscular
+}
+
+ExplosiveFlaskBuff: {
+	DisplayName: Arma imbuida: Nitroglicerina
+	Description: Los ataques cuerpo a cuerpo infligen el daño elemental explosivo
+}
+
+GraniteAuraBuff: {
+	DisplayName: Aura de granito
+	Description: Manifiestas energía
+	Effect: +20% de velocidad y daño de látigo
+}
+
+HammerBuff: {
+	DisplayName: Pesado
+	Description: Aumento de la velocidad de caída
+}
+
+HeartInsigniaBuff: {
+	DisplayName: Impulso cardíaco
+	Description: La regeneración de vida aumentó considerablemente
+	Effect: +3 de regeneración de vida
+}
+
+HKStatueBuff: {
+	DisplayName: ...
+	Description: Te sientes como si te estuvieran observando...
+}
+
+NestWandBuff: {
+	DisplayName: Posho
+	Description: Posho
+}
+
+NebHealBuff: {
+	DisplayName: Aura vigorosa
+	Description: Un aura extraña te está curando...
+}
+
+BrokenArmorDebuff: {
+	DisplayName: Armadura rota
+	Description: waa
+	Effect:
+		'''
+		Reduce la defensa a la mitad
+		El daño atraviesa los Puntos de guardia
+		'''
+}
+
+ContagionShardDebuff: {
+	DisplayName: Fragmento contagioso
+	Description: ¡auch!
+	Effect: -4 de vida por segundo por cada fragmento clavado
+}
+
+DisarmedDebuff: {
+	DisplayName: Desarmado
+	Description: ups
+	Effect: -66% de daño por contacto (-25% para jefes)
+}
+
+DragonblazeDebuff: {
+	DisplayName: LlamaDrágon
+	Description: grrr
+	Effect:
+		'''
+		Sin regeneración de vida
+		-6 de vida por segundo
+		-12 de vida por segundo para enemigos inflamables
+		-15% de daño por contacto
+		'''
+}
+
+ElectrifiedDebuff: {
+	DisplayName: Electrificado
+	Description: zip zap
+	Effect:
+		'''
+		-5 de vida por segundo
+		Escala con la velocidad del afectado
+		'''
+}
+
+FlagbearerBuff: {
+	DisplayName: Reagrupado
+	Description: Velocidad de movimiento, defensa y daño aumentados
+}
+
+IceFrozen: {
+	DisplayName: Congelado
+	Description: brrr
+	Effect: Inmoviliza al afectado, que recibe daño al caer
+}
+
+IncisorDebuff: {
+	DisplayName: Incisivo
+	Description: cortado
+	Effect: El daño penetra +5 de defensa por Nivel de espíritu
+}
+
+MoonflareDebuff: {
+	DisplayName: Llamalunar
+	Description: ":("
+	Effect:
+		'''
+		-1 de vida por segundo, aumentado según el ciclo lunar:
+		Luna llena: -9 de vida por segundo
+		Gibosa: -7 de vida por segundo
+		Cuarto: -6 de vida por segundo
+		Creciente: -4 de vida por segundo
+		El afectado propaga las llamas por contacto
+		'''
+}
+
+NecroticGougeDebuff: {
+	DisplayName: Rasguño necrosado
+	Description: auchis :(
+	Effect: El afectado estalla en sangre al morir
+}
+
+PureChillDebuff: {
+	DisplayName: Puro-frío
+	Description: Disminución del movimiento y pérdida de vidas
+	Effect:
+		'''
+		Sin regeneración de vida
+		-4 de vida por segundo
+		-6% de velocidad de movimiento
+		'''
+}
+
+RoosterBoostBuff: {
+	DisplayName: Gallo impulsado
+	Description: ":D"
+}
+
+SandDustDebuff: {
+	DisplayName: Empolvado
+	Description: La defensa disminuyó ligeramente
+}
+
+sansDebuff: {
+	DisplayName: sans
+	Description: Un mal rato
+}
+
+SilverwoodArrowDebuff: {
+	DisplayName: Flecha de madera plateada
+	Description: ¡Ayuy!
+	Effect: "-3,5 de vida por segundo por cada flecha clavada"
+}
+
+StoneskinBuff: {
+	DisplayName: Piel rocosa
+	Description: ""
+}
+
+TidalWakeDebuff: {
+	DisplayName: La suczion
+	Description: ""
+}
+
+UkonArrowDebuff: {
+	DisplayName: Flecha de Ukonvasara
+	Description: ¡Ayuy!
+	Effect: -50 de vida por segundo por cada flecha clavada
+}
+
+ViralityDebuff: {
+	DisplayName: Viralidad
+	Description: ""
+	Effect:
+		'''
+		-20 de defensa
+		-250 de vida por segundo
+		El afectado transmite este virus a los enemigos cercanos
+		Los objetivos débiles mueren tras 6 segundos de infección
+		'''
+}
+
+OblitBuff1: {
+	DisplayName: Motivación Obliteración
+	Description: Mayor daño y defensa, menor enfriamiento de la embestida
+}
+
+OblitBuff2: {
+	DisplayName: "{$Mods.Redemption.Buffs.OblitBuff1.DisplayName}"
+	Description: "{$Mods.Redemption.Buffs.OblitBuff1.Description}"
+}
+
+OblitBuff3: {
+	DisplayName: "{$Mods.Redemption.Buffs.OblitBuff1.DisplayName}"
+	Description: "{$Mods.Redemption.Buffs.OblitBuff1.Description}"
+}
+
+OblitBuff4: {
+	DisplayName: "{$Mods.Redemption.Buffs.OblitBuff1.DisplayName}"
+	Description: "{$Mods.Redemption.Buffs.OblitBuff1.Description}"
+}
+
+OblitBuff5: {
+	DisplayName: "{$Mods.Redemption.Buffs.OblitBuff1.DisplayName}"
+	Description: "{$Mods.Redemption.Buffs.OblitBuff1.Description}"
+}
+
+PanaceaBuff: {
+	DisplayName: Panacea
+	Description: Te sientes genial
+}
+
+RevolverTossBuff: {
+	DisplayName: Bono Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+RevolverTossBuff2: {
+	DisplayName: Bono Extra Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+RevolverTossBuff3: {
+	DisplayName: Bono Extremadamente Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+RowanAuraBuff: {
+	DisplayName: Aura serbal
+	Description: Empoderados por la naturaleza misma
+	Effect:
+		'''
+		-25% de daño de invocación
+		Los esbirros pueden hacer que sus objetivos suelten Bayas de serbal
+		Las Bayas de serbal pueden recogerse, restaurando vida y aumentando enormemente la regeneración de vida
+		'''
+}
+
+RowanBerryBuff: {
+	DisplayName: Aura serbal
+	Description: Mejoras masivas en todas las estadísticas
+}
+
+ShadowFuelBuff: {
+	DisplayName: Combustible crepuscular
+	Description: Daño de las Sombras aumentado
+}
+
+Sharpen2Buff: {
+	DisplayName: Afilado II
+	Description: Las armas cuerpo a cuerpo tienen una alta penetración de armadura
+}
+
+Sharpen3Buff: {
+	DisplayName: Afilado III
+	Description: Las armas cuerpo a cuerpo tienen una penetración de armadura extrema
+}
+
+ShineArmour2Buff: {
+	DisplayName: Armadura pulida II
+	Description: Mayor defensa
+}
+
+ShineArmour3Buff: {
+	DisplayName: Armadura pulida III
+	Description: Defensa enormemente aumentada
+}
+
+ShineArmourBuff: {
+	DisplayName: Armadura pulida
+	Description: Mayor defensa
+}
+
+SoulBaubleBuff: {
+	DisplayName: Absorción mágica
+	Description: Aumento del daño mágico al drenar la energía del enemigo
+}
+
+SunAuraBuff: {
+	DisplayName: Aura del sol
+	Description: Fortalecido por los antiguos poderes de Lihzahrd
+	Effect:
+		'''
+		+15% de daño de invocación
+		Los esbirros queman intensamente a los objetivos
+		'''
+}
+
+VasaraHealBuff: {
+	DisplayName: Aura de chamán
+	Description: Regeneración de vida enormemente aumentada
+}
+
+VendettaPotionBuff: {
+	DisplayName: Espinas envenenadas
+	Description: Los atacantes también sufren daño y son afectados por veneno
+}
+
+VigourousBuff: {
+	DisplayName: Espíritu vigoroso
+	Description: Regeneración de vida enormemente aumentada
+}
+
+WellFed4: {
+	DisplayName: Deliciosamente satisfecho
+	Description: Mejoras masivas en todas las estadísticas
+}
+
+GonkPetBuff: {
+	DisplayName: Samus
+	Description: Del exitoso juego: Doom
+}
+
+LantardPetBuff: {
+	DisplayName: Chico esponjoso
+	Description: Cubierto de pelusa
+}
+
+LizzyPetBuff: {
+	DisplayName: Lagartito
+	Description: "'w'"
+}
+
+LegoPetBuff: {
+	DisplayName: Hombre Lego
+	Description: ¡No lo pises!
+}
+
+MegaswavePetBuff: {
+	DisplayName: Mini ola
+	Description: Una verdadera mini ola
+}
+
+UnconPetBuff: {
+	DisplayName: Tremor
+	Description: No, el mod no
+}
+
+WaasephiPetBuff: {
+	DisplayName: Waasephini
+	Description: ¡Waa!
+}
+
+IslandDebuff: {
+	DisplayName: Efecto negativo de la Isla
+	Description: Mods.Redemption.Buffs.IslandEfecto negativo.Description
+}
+
+SoakedDebuff: {
+	DisplayName: Empapado
+	Description: húmedo
+	Effect:
+		'''
+		-4% de velocidad de movimiento
+		El afectado recibe un 15% más de daño de [i:Redemption/Ice][c/B7FFFF:Hielo]
+		Apaga los fuegos débiles
+		'''
+}
+
+RoosterAuraBuff: {
+	DisplayName: Gallo impulso
+	Description: Te sientes atado y molesto
+	Effect:
+		'''
+		Mayor altura de salto
+		+20% de velocidad de movimiento
+		'''
+}
+
+AnglerPotionBuff: {
+	DisplayName: Visión del pescador
+	Description: Aumenta el daño y emite luz mientras estás sumergido
+}
+
+SoulScrollCooldown: {
+	DisplayName: Enfriamiento del Pergamino de almas
+	Description: No puedes usar el Pergamino de almas
+}
+
+LaceratedDebuff: {
+	DisplayName: Lacerado
+	Description: Un corte profundo
+	Effect: -1% de vida total por segundo (-0,25% para jefes)
+}
+
+StalkerDebuff: {
+	DisplayName: ""
+	Description: ""
+}
+
+DreambinderBuff: {
+	DisplayName: Ligado al sueño
+	Description: Aumenta la duración de la invencibilidad
+}
+
+DreamsongBuff: {
+	DisplayName: Canción del sueño
+	Description: Tu visión aumenta en las Cavernas sin almas
+	Effect:
+		'''
+		-100 de vida por segundo
+		-500 de vida por segundo a los objetivos sin almas
+		'''
+}
+
+InsulatiumPotionBuff: {
+	DisplayName: Aislado
+	Description: Eres inmune a Electrificado
+}
+
+SmashedDebuff: {
+	DisplayName: ¡Aplastado!
+	Description: ""
+	Effect: El afectado recibe un 10% más de daño
+}
+
+OathkeeperDaggerBuff: {
+	DisplayName: Sacrificio del Guardián del juramento
+	Description: Tu daño de ritualista aumenta a costa de reducir la vida máxima
+}
+
+ShadevisionPotionBuff: {
+	DisplayName: Visión sombría
+	Description: Ves con más claridad en las Cavernas sin almas
+}
+
+PumpkabooPetBuff: {
+	DisplayName: Calababu
+	Description: ¡Bu!
+}
+
+HydraAcidDebuff: {
+	DisplayName: Ácido Hidra
+	Description: BLLAARRG
+	Effect:
+		'''
+		Sin regeneración de vida
+		-5 de vida por segundo
+		-8 de defensa
+		Elimina la resistencia de los objetivos Robóticos al [i:Redemption/Poison][c/4D7F69:Veneno]
+		'''
+}
+
+SoulChargedBuff: {
+	DisplayName: Carga de alma
+	Description: Mayor daño ritual
+}
+
+BoilingBloodDebuff: {
+	DisplayName: Sangre hirviente
+	Description: Sientes que estás a punto de estallar
+}
+
+CandleIgnition: {
+	DisplayName: Ignición de vela
+	Description: ARDE
+	Effect: -100 de vida por segundo por cada acumulación de ignición
+}
+
+TimeFrozenDebuff: {
+	DisplayName: Tiempo congelado
+	Description: Estás congelado en el tiempo
+	Effect: Congela en el tiempo a los enemigos y proyectiles hostiles
+}
+
+HammerBuff2: {
+	DisplayName: Pesado
+	Description: Aumento de la velocidad de caída
+}
+
+XeniumGasDebuff: {
+	DisplayName: Gas virulento
+	Description: ¡Oloroso!
+	Effect: El afectado recibe un 30% más de daño
+}
+
+LightningChargedBuff: {
+	DisplayName: Sobrecargado
+	Description: Mayor velocidad de movimiento y de disparo
+}
+
+ThunderBoltChargedBuff: {
+	DisplayName: Rayo de trueno
+	Description: Colega, me tienes actuando como Zeus
+}
+
+ShinkiteBuff: {
+	DisplayName: Fuerza diabólica
+	Description: Aumenta todas las estadísticas por cada diablillo
+}
+
+ShinkiteBuff2: {
+	DisplayName: Sacrificio diabólico
+	Description: Gran aumento de todas las estadísticas
+}
+
+EmeraldSwordRestore: {
+	DisplayName: Hoja de esmeralda rota
+	Description: ¡Oh, no! ¡Nuestra espada! ¡Está rota!
+}
+
+SwordCurseDebuff: {
+	DisplayName: Maleficio de ligadura terrestre
+	Description: Ya no puedes usar vuelo, monturas ni ganchos
+}
+
+AthameBuff: {
+	DisplayName: Marca del Athame
+	Description: Mayor daño ritual, pero con un coste
+}
+
+Dilation: {
+	DisplayName: Dilatación
+	Description: ""
+	Effect:
+		'''
+		Copos de luz orbitan al afectado mientras dure
+		Los copos de luz dañan a cualquier enemigo que los toque
+		'''
+}
+
+CrackedDebuff: {
+	DisplayName: Agrietado
+	Description: ¡PAM!
+	Effect:
+		'''
+		Anula la defensa
+		El afectado recibe un 10% más de daño
+		'''
+}
+
+TitaniumScalpelCooldown: {
+	DisplayName: Enfriamiento del bisturí
+	Description: No puedes hacer clic derecho con el Bisturí de titanio
+}
+
+Vlitched: {
+	DisplayName: Vlitcheado
+	Description: Bzz
+	Effect: +100% de escala del espíritu extraído
+}
+
+TitaniumScalpelBuff: {
+	DisplayName: Bisturizado
+	Description: El daño te cura
+}
+
+BlackholeBuff: {
+	DisplayName: Vacío de agujero negro
+	Description: Aumenta enormemente el alcance de recogida de Espíritus
+}
+
+BlackholeBoost: {
+	DisplayName: Impulso de agujero negro
+	Description: Aumenta el daño ritual y la vida máxima
+}
+
+Spooked: {
+	DisplayName: Asustado
+	Description: ¡AAH!
+	Effect: +25% de escala del espíritu extraído
+}
+
+SkirmishBuff: {
+	DisplayName: Escaramuza
+	Description: Tasa de aparición de enemigos muy alta
+}
+
+WanderingSoulLanternBuff: {
+	DisplayName: Linterna de los perdidos
+	Description: Mayor daño ritual
+}
+
+AscensionBuff: {
+	DisplayName: Ascensión
+	Description: Aumenta el Nivel de espíritu mínimo
+}
+
+SoulStealerBuff: {
+	DisplayName: Ladrón de almas
+	Description: Aumenta el alcance de recogida de espíritus
+}
+
+WarFireLanternBuff: {
+	DisplayName: Linterna de fuego de guerra
+	Description: Mayor daño ritual
+}
+
+SupernovaCooldown: {
+	DisplayName: Enfriamiento de supernova
+	Description: Las estrellas se están reformando
+}
+
+SoulSplitDebuff: {
+	DisplayName: Alma dividida
+	Description:
+		'''
+		¡Tu alma se ha fragmentado!
+		Reduce la vida máxima por cada jaula activa
+		'''
+}
+
+EmpPetBuff: {
+	DisplayName: Gumdramon chibi
+	Description: ""
+}
+
+TinyWardenPetBuff: {
+	DisplayName: Guardiancito
+	Description: Bebé
+}
+
+BLTPetBuff: {
+	DisplayName: Gato calico
+	Description: Un gato asustadizo
+}
+
+BLTSandwichBuff: {
+	DisplayName: Sándwich B.L.T.
+	Description: Creo que significa Benjamín Lame Traseros
+}
+
+HydraCorrosionBuff: {
+	DisplayName: Ácido hidranesco
+	Description: Todas las armas venenosas infligen ácido hidra
+}
+
+ClockworkClockBuff: {
+	DisplayName: Reloj de mecanismo
+	Description: Tic tac tic tac
+}
+
+ShadowFormBuff: {
+	DisplayName: Forma sombría
+	Description: Tienen hambre...
+}
+
+UkkonenBuff: {
+	DisplayName: Ukkonen
+	Description: ¡Un atronador Ukkonen luchará por ti!
+}
+
+MiniDiggerBuff: {
+	DisplayName: Mini excavador
+	Description: ¡Tu propio protector personal!
+}
+
+ShadeboundBuff: {
+	DisplayName: Ligado a la sombra
+	Description: Probabilidad de que los enemigos abatidos hagan aparecer almas sombrías
+}
+
+SoulboundBuff: {
+	DisplayName: Alma unida
+	Description: Posibilidad de hacer que aparezcan almas perdidas de los enemigos asesinados
+}
+
+CriticadeBuff: {
+	DisplayName: Críticado
+	Description: ¡Todo críticos, todo el rato!
+}
+
+SpaceMechMountBuff: {
+	DisplayName: Cargador orbital Mk.II
+	Description: EEEEEEEEEEESPAAAAAAAAAACIO
+}
+
+DruidEssenceBuff: {
+	DisplayName: Esencia druídica
+	Description: Aumenta el alcance de recogida de Dones de la naturaleza
+}
+
+MarionetteBuff: {
+	DisplayName: Marioneta
+	Description: Una marioneta fortalece a tus esbirros
+}
+
+AsterisPetBuff: {
+	DisplayName: Asteris chibi
+	Description: En caso de que alguna vez hayas querido un pequeño pacificador que te hiciera compañía.
+}
+
+HauntedChainsPetBuff: {
+	DisplayName: Cadenas encantadas
+	Description: oooOOOoooOOOoooOOOooo
+}
+
+CloudCallerPetBuff: {
+	DisplayName: Perrito nube
+	Description: Bork
+}
+
+OmegaMagnetDroneBuff: {
+	DisplayName: Dron imán Omega
+	Description: Convierte la energía en potentes láseres
+}
+
+ToyCogBuff: {
+	DisplayName: Autómata de juguete
+	Description: Un diminuto autómata que te ayuda a excavar, probablemente
+}
+
+TimeReverseDebuff: {
+	DisplayName: Retroceso temporal
+	Description: ¡!oH ¡ay
+}
+
+LightningStoneBuff: {
+	DisplayName: Piedra relámpago
+	Description: ¡Sigue así, hermano!
+}
+
+NozaWhipDebuff: {
+	DisplayName: Alma atormentada
+	Description: ""
+}
+
+MoonflareCandleBuff: {
+	DisplayName: Vela llamalunar
+	Description: Protege contra los efectos de un cementerio
+}
+
+NebPetBuff2: {
+	DisplayName: Nebby
+	Description: Nebiti Nobiti Nibiti Ni, esta estrellita te ha de seguir a ti
+}
+
+MantleBuff: {
+	DisplayName: Manto de pizarra
+	Description: Aumenta la reducción de daño y la resistencia al empuje cuanto menos vida tengas
+}
+
+DepthAngelBuff: {
+	DisplayName: Bendición de la Estatua de las profundidades
+	Description: Aumenta enormemente la regeneración de vida
+	Effect: +25 de regeneración de vida
+}
+
+CursedSamuraiBuff: {
+	DisplayName: Samurái maldito
+	Description: Haz clic derecho aquí para eliminar a tu samurái
+}
+
+GemstonesMinionBuff: {
+	DisplayName: Esbirros de gema
+	Description: Un surtido caótico de gemas
+}
+
+PuppeteerGloveBuff: {
+	DisplayName: Guante del titiritero
+	Description: Nunca fuiste tú quien tenía el control
+}
+
+EuriBuff: {
+	DisplayName: Cortador de maelstrom
+	Description: ¡Euri ha ganado cuchillas de agua!
+}
+
+DeviousStewBuff: {
+	DisplayName: Guiso pícaro
+	Description: Aumenta el daño de Fuego y Sombra, reduce el daño de lava
+}
+
+ClockworkSpringbotBuff: {
+	DisplayName: Robot de resorte mecánico
+	Description: El monociclo más letal del mundo
+}
+
+ArchpriestFeatherDebuff: {
+	DisplayName: Pluma del Archisacerdote
+	Description: Reduce enormemente la defensa
+	Effect: -25 de defensa por pluma
+}
+
+WeirdBloomBuff: {
+	DisplayName: Floración rara
+	Description: Soy la floración viviente original
+}
+
+ClashParryBuff: {
+	DisplayName: Momento decisivo
+	Description: +500% de daño en el siguiente golpe
+}
+
+RenounceDarknessBuff: {
+	DisplayName: Oscuridad renunciada
+	Description: Las armas de sombra se convierten en armas Sagradas
+}
+
+RenounceDarknessCooldown: {
+	DisplayName: Anunciar la oscuridad
+	Description: La oscuridad ha regresado
+}
+
+ScorchedWingsDebuff: {
+	DisplayName: Alas chamuscadas
+	Description: Estás demasiado caliente para volar
+}
+
+HolyPresenceBuff: {
+	DisplayName: Presencia sagrada
+	Description: Los demonios se encogen ante el sacerdote flotante
+}
+
+JoeSpiritBuff_Speed: {
+	DisplayName: Mejora del banjo: Velocidad
+	Description: +50% de velocidad de movimiento
+}
+
+JoeSpiritBuff_LifeRegen: {
+	DisplayName: Mejora del banjo: Regeneración de vida
+	Description: Regeneración de vida enormemente aumentada
+}
+
+JoeSpiritBuff_Endurance: {
+	DisplayName: Mejora del banjo: Aguante
+	Description: +15% de reducción de daño
+}
+
+JoeSpiritBuff_Defense: {
+	DisplayName: Mejora del banjo: Defensa
+	Description: +15% de defensa
+}
+
+JoeSpiritBuff_Damage: {
+	DisplayName: Mejora del banjo: Daño
+	Description: +15% de daño
+}
+
+LavagnaBuff: {
+	DisplayName: Gólem de volcán
+	Description: ¡Te elijo a ti, ASESINO DE LA MUERTE SUPREMA!
+}
+
+SpiritVenom: {
+	DisplayName: Veneno espiritual
+	Description: Perdiendo vida
+}
+
+PocketClockBuff: {
+	DisplayName: Reloj de bolsillo
+	Description: A pesar de ser un reloj de cuco, no hay puerta por la que pueda salir el cuco. Esto es muy preocupante.
+}
+
+GarethsHandBuff: {
+	DisplayName: Mano de Gareth
+	Description: Tu vida se restaura, a costa de un daño reducido
+}
+
+ArcaneBarrierBuff: {
+	DisplayName: Barrera arcana de Riki
+	Description: Aumenta enormemente la resistencia elemental Arcana
+}
+
+ObsidianSkinBuff: {
+	DisplayName: Piel de obsidiana
+	Description: Inmune a la lava
+}
+
+EymenPetBuff: {
+	DisplayName: Ángel y Demonio
+	Description: La secuela
+}
+
+BeetleBirdMountBuff: {
+	DisplayName: Doci zancudo
+	Description: ¿Es un pájaro? ¿Es un bicho? Puede que el mundo nunca lo sepa...
+}
+
+CommonGuardFlagCooldown: {
+	DisplayName: Enfriamiento de la bandera
+	Description: No puedes colocar otra bandera
+}
+
+VagrantsLanternPetBuff: {
+	DisplayName: Linterna del vagabundo
+	Description: Una linterna para ahuyentar el frío
+}
+
+ObliteratorMountBuff: {
+	DisplayName: Omega Obliterador
+	Description: ¡El poder de un jugador en mi mismísimo núcleo!
+}
+
+GraceBlessingBuff: {
+	DisplayName: Bendición de Grace
+	Description: Aumenta el alcance de recogida y la curación de los corazones según tu Alineación
+}
+
+DamnationDebuff: {
+	DisplayName: Condenación
+	Description:
+		'''
+		Has sido juzgado
+		Reduce la resistencia Sagrada según la Alineación negativa
+		'''
+}
+
+RulgonParasiteBuff: {
+	DisplayName: Parásito de Rul'gon
+	Description: Bienvenidos al mundo, mis gordos y feos hijos
+}
+
+MiniWitnessBuff: {
+	DisplayName: Mini Testigo
+	Description: Todos los ojos puestos en ti...
+}
+
+OverclockDebuff: {
+	DisplayName: Descarga de sobrecarga
+	Description: Perdiendo vida rápidamente
+}
+
+BloodBeckonerBuff: {
+	DisplayName: Sangre invocada
+	Description: ¿Algo está luchando por ti...?
+}
+
+SolidSoulBuff: {
+	DisplayName: Alma solidificada
+	Description: Aumenta la defensa en 12 al subir el Nivel de espíritu
+}
+
+FoxFireDebuff: {
+	DisplayName: Fuego zorro
+	Description: Reduce la defensa
+	Effect:
+		'''
+		-99 de vida por segundo
+		-36 de defensa
+		'''
+}
+
+CosmosChainsDebuff: {
+	DisplayName: Cadenas cósmicas marcadas
+	Description: ""
+}
+
+SlumberEelDebuff: {
+	DisplayName: Marca de la anguila durmiente
+	Description: ""
+}
+
+HoneycombStaffBuff: {
+	DisplayName: Colmena de panal
+	Description: ¡Haz que salgan zumbando!
+}
+
+CorruptedSentryBaseBuff: {
+	DisplayName: Soporte centinela Omega
+	Description: Una plataforma para centinelas
+}
+
+SongbookOfHymnsBuff: {
+	DisplayName: Himnos benditos
+	Description: Un sonido magnífico eleva la moral
+}
+
+DemonFlameDebuff: {
+	DisplayName: Llama demoníaca
+	Description: Perdiendo vida rápidamente
+	Effect: -125 de vida por segundo
+}
+
+AkkaRoseSentryBuff: {
+	DisplayName: Rosa roja
+	Description: Cada rosa tiene sus espinas, ¡pero esta tiene un montón!
+}
+
+AncientPortalBuff: {
+	DisplayName: Portal antiguo
+	Description: Un portal de dolor
+}
+
+CruxCardBuff2: {
+	DisplayName: Carta crux
+	Description: Haz clic derecho para hacer desaparecer las invocaciones espirituales
+}
+
+BurningEyeRingDebuff: {
+	DisplayName: Mirada ardiente
+	Description: Mirando lo más hondo de tu alma
+	Effect:
+		'''
+		El afectado recibe un 10% más de daño
+		Estalla en llamas al morir
+		'''
+}
+
+CrownedBuff: {
+	DisplayName: Coronado
+	Description: Aumenta la velocidad de movimiento, el daño y la defensa
+}
+
+ParryTooltipBuff: {
+	DisplayName: Parada
+	Description: ""
+	Effect:
+		'''
+		Para justo antes de un golpe entrante para bloquearlo
+		Concede fotogramas de inmunidad y un efecto especial
+		'''
+}
+
+AttunementTooltipBuff: {
+	DisplayName: Sintonizable
+	Description: ""
+	Effect:
+		'''
+		Ciertos personajes pueden sintonizarla
+		Las sintonizaciones alteran el funcionamiento del arma
+		'''
+}
+
+AttunementBuff_Bible: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Guardia común: vivo o muerto"]
+		'''
+}
+
+AttunementBuff_Cantrip: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Un roble sabio, un espíritu extraño, un recuerdo congelado"]
+		'''
+}
+
+AttunementBuff_Sunshard: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Amigo y seguidor de un caballero"]
+		'''
+}
+
+AttunementBuff_Spellsong: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"El espíritu derrotado"]
+		'''
+}
+
+AttunementBuff_SoulScepter: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"El Protector"]
+		'''
+}
+
+AttunementBuff_Euri: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Espíritu entre salones"]
+		'''
+}
+
+AttunementBuff_CinderChorus: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Demonios en llamas de pasión"]
+		'''
+}
+
+AttunementBuff_NoblesHalberd: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"Un guardia en ruinas"]
+		'''
+}
+
+HikariteKnightBuff: {
+	DisplayName: Campeón de Hikarite
+	Description: El campeón reluciente luchará por ti
+}
+
+LavaSalamanderBuff: {
+	DisplayName: Salamandra alada
+	Description: ¡Pweh! ¡Pweh!
+}
+
+OmegaPistolTossDebuff: {
+	DisplayName: ¡Fracaso épico!
+	Description: ¡Eres un idiota! ¡Se te cayó el arma!
+}
+
+OmegaPistolTossBuff: {
+	DisplayName: Bono Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+OmegaPistolTossBuff2: {
+	DisplayName: Bono Extra Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+OmegaPistolTossBuff3: {
+	DisplayName: Bono Extremadamente Genial
+	Description: ¡Mayor velocidad de disparo por ser genial!
+}
+
+MiniRadianPetBuff: {
+	DisplayName: Radian de recuerdo
+	Description: Está en perfecto estado
+}
+
+KyrethasLockBuff: {
+	DisplayName: Gran oso de hielo
+	Description: Mucho más achuchable de lo que recordaba
+}
+
+LabDroneMinionBuff: {
+	DisplayName: Drone de laboratorio
+	Description: Un dron centinela que lucha por ti
+}
+
+SeaAngelMinionBuff: {
+	DisplayName: Ángel marino
+	Description: Un ángel marino que bendice a los demás esbirros
+}
+
+ShackleWhipDebuff: {
+	DisplayName: Encadenado por acero sombrío
+	Description: ""
+}
+
+WatcherImpPetBuff: {
+	DisplayName: Diablillo de fuego acorazado
+	Description: Vestido con armadura fundida
+}

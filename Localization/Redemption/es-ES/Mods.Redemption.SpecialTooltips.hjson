@@ -1,0 +1,511 @@
+Viewer: Mantén [Shift] para ver el contexto
+Viewer2: Mantén [Shift] para ver su contenido
+SunkenCaptainViewer: En la parte posterior hay una nota, mantén [Shift] para leerla
+Unbreakable: "[c/ff0000:Indestructible]"
+Unbreakable5000: "[c/ff0000:Indestructible (5000% Poder de pico)]"
+SpiritLevelBonus: "[c/bdffe4:Spirit Level {0}:] "
+SpiritLevelViewer: Mantén [Mayús] para ver todos los efectos del Nivel de espíritu
+
+CommonGuard: {
+	CommonGuardGreaves:
+		'''
+		'Grebas de cota de placas de la Guardia Común de Anglon, saqueadas por esqueletos.
+		Un día inolvidable, un demonio errante apareció a través de un portal sin vigilancia. Se perdieron vidas y los hogares fueron reducidos a cenizas.
+		Una lección marcada por el calor del fuego infernal, que dio lugar a una nueva unidad para proteger al pueblo Anglónico.'
+		'''
+	CommonGuardHelm1:
+		'''
+		'Un yelmo de la Guardia Común de Anglon, saqueado por esqueletos.
+		Los aldeanos esperan con ansias el día en que su pequeño hogar sea protegido por un miembro de la Guardia Común.
+		Pero no veran la luz del día; a pesar del humilde título de la unidad, engaña.
+		La Guardia Común solo está destinada a lugares importantes y grandes ciudades.
+		No se presta atención a lo común.'
+		'''
+	CommonGuardHelm2:
+		'''
+		'Un gran yelmo de la Guardia Común de Anglon, saqueado por esqueletos.
+		A pesar de ser más fuertes que el caballero promedio, la Guardia Común no participa en guerras.'
+		'''
+	CommonGuardPlateMail:
+		'''
+		'Cota de placas de la Guardia Común de Anglon, saqueada por esqueletos.
+		Alguna vez de acero brillante, el metal se ha apagado con el tiempo y está cubierto por un polvo persistente.
+		La tela roja, sin embargo, permanece sin desteñir. Los tejidos y tintes anglónicos rara vez son de mala calidad.'
+		'''
+}
+
+PureIron: {
+	AntiquePureIronHelmet:
+		'''
+		'Un diseño anticuado del casco de los guerreros del Reino de Hierro.
+		Descubierto en las Catacumbas de Gathuram por Happins, un caído.
+		Este diseño tiene pelaje para mantener el cuello y los hombros calientes en el duro entorno.'
+		'''
+	PureIronHelmet:
+		'''
+		'Un casco con visera utilizado por los Guerreros del Reino de Hierro.
+		El metal es helado al tacto y emite una niebla fría constante, sin embargo,
+		los guerreros del Reino de Hierro han sido entrenados para resistir temperaturas tan extremas.
+
+		Los Guerreros del Reino de Hierro son la fuerza militar principal de Gathuram,
+		con unidades desplegadas por todo el dominio.'
+		'''
+	PureIronChestplate:
+		'''
+		'Una coraza hecha de metal y cuero utilizada por los Guerreros del Reino de Hierro.
+		El metal es helado al tacto y emite una niebla fría constante, sin embargo,
+		los guerreros del Reino de Hierro han sido entrenados para resistir temperaturas tan extremas.
+
+		Los Guerreros del Reino de Hierro son la fuerza militar principal de Gathuram,
+		con unidades desplegadas por todo el dominio.'
+		'''
+	PureIronGreaves:
+		'''
+		'Grebas hechas de metal y cuero utilizadas por los Guerreros del Reino de Hierro.
+		El metal es helado al tacto y emite una niebla fría constante, sin embargo,
+		los guerreros del Reino de Hierro han sido entrenados para resistir temperaturas tan extremas.
+
+		Los Guerreros del Reino de Hierro son la fuerza militar principal de Gathuram,
+		con unidades desplegadas por todo el dominio.'
+		'''
+}
+
+DragonLead: {
+	DragonLeadSkull:
+		'''
+		'Un casco cuernudo forjado a partir de hueso de dragón derretido y metal, diseñado para parecerse a un cráneo de dragón.
+		Se dice que fue utilizado por los antiguos señores de la guerra de Dragonrest.
+		Los señores de la guerra eran famosos cazadores de dragones que usaban los huesos de sus víctimas para crear armas y armaduras,
+		llevando a los dragones casi a la extinción. Esto fue hasta que cada uno de ellos fue aniquilado por Goliathon, el Dios Dragón.'
+		'''
+	DragonLeadRibplate:
+		'''
+		'Una armadura forjada a partir de hueso de dragón derretido y metal, diseñada para parecerse a una caja torácica.
+		Se dice que fue utilizada por los antiguos señores de la guerra de Dragonrest.
+		Los señores de la guerra eran famosos cazadores de dragones que usaban los huesos de sus víctimas para crear armas y armaduras,
+		llevando a los dragones casi a la extinción. Esto fue hasta que cada uno de ellos fue aniquilado por Goliathon, el Dios Dragón.'
+		'''
+	DragonLeadGreaves:
+		'''
+		'Armadura de piernas forjada a partir de hueso de dragón derretido y metal.
+		Se dice que fue utilizada por los antiguos señores de la guerra de Dragonrest.
+		Los señores de la guerra eran famosos cazadores de dragones que usaban los huesos de sus víctimas para crear armas y armaduras,
+		llevando a los dragones casi a la extinción. Esto fue hasta que cada uno de ellos fue aniquilado por Goliathon, el Dios Dragón.'
+		'''
+}
+
+KS3Datalog: {
+	DatalogViewer: Mantén [Shift] para ver los registros de datos
+	Datalog1:
+		'''
+		'He alcanzado con éxito la termósfera exterior y escapado del reinicio de mi mundo.
+		Entiendo el desafío que tengo por delante, la esperanza de vida de un humano parece diminuta
+		en comparación con el tiempo que debo recorrer por el espacio, pero es mi objetivo resistir este viaje infinito.
+		Solo espero que todo valga la pena cuando regrese al nuevo mundo. He decidido escribir estos
+		registros todos los días hasta mi regreso y preservar mis encuentros para cuando vuelva.
+		Pero eso será dentro de un millón de años. Solo espero no arrepentirme.'
+		'''
+	Datalog2:
+		'''
+		'Si alguna vez olvido por qué estoy haciendo esto, lo escribiré aquí.
+		Cuando una Gran Era termina, toda la vida muere y el mundo se reinicia. Yo soy de una era anterior
+		y escapé exitosamente al espacio, ya que el reinicio no me afecta fuera del mundo.
+		Aparentemente, un reinicio toma un millón de años, así que debo viajar por el espacio durante ese período de tiempo,
+		y con suerte, debería regresar aquí dentro de un millón de años, y ver el nuevo mundo en toda su belleza.
+		Hasta donde sé, soy el único sobreviviente y el primer ser vivo en escapar.
+		Transferí mi mente humana a un cuerpo robótico, ya que ningún ser vivo puede atravesar la barrera del planeta,
+		y no tendré que preocuparme por la sed, el hambre o el sueño.'
+		'''
+	Datalog3:
+		'''
+		'Extraño.
+		Estoy empezando a tener sintomas de sed y cansancio...
+		Esto no debería pasar. Sin un alma, estomago, u ojos, estas necesidades humanas son prescindibles.
+		Si es que, por alguna razon estas necesidades me siguen afectando, esto podría pasar de un viaje a una pesadilla.
+		El método placebo de satisfacer estos requisitos no puede ser practicado sin modificaciones a mi recipiente,
+		y muchas otras ideas para resolver este desastre requieren más de lo que esta pequeña nave de escape puede ofrecer.
+		Así que, por ahora, no tengo forma de detener estos síntomas. Todavía me faltan 2 años para llegar al planeta más cercano - Nabu III.
+		De hecho, debería inventar un nuevo nombre para mi cuerpo robótico... Algo más que Robot de supervivencia Mk. 78.'
+		'''
+	Datalog4:
+		'''
+		'Mi peor miedo se está haciendo realidad.
+		Tengo una fuerte sensación de fragilidad y sed, y mi hambre ha comenzado a apoderarse de mí.
+		Solo han pasado 6 días. Aproximadamente 359,000,000 días por delante...
+		He intentado todo lo que puedo con los recursos limitados, pero estos dolorosos sentimientos no se van.
+		La mente humana es más complicada de lo que imaginaba, y al estar combinada con toda esta chatarra técnica,
+		¡solo hace más difícil para mí investigarla! Si tan solo hubiera tenido más tiempo en ese entonces,
+		¡podría haber revisado el código de este cuerpo y descubrir el error fácilmente!
+		Dejar que este dolor fantasma me consuma es todo lo que puedo hacer hasta que llegue al próximo planeta.'
+		'''
+	Datalog5:
+		'''
+		'Falta un año para llegar a Nabu III.
+		AÚN estoy lidiando con estos malditos sentimientos de hambre y cansancio,
+		y solo han empeorado desde aquí. Los humanos pueden durar 11 días sin dormir,
+		lo único que detenía el dolor después de ese punto era la muerte.
+		Ni siquiera puedo maldita sea morir de fatiga, tampoco puedo morir de hambre,
+		¿qué se supone que debo hacer? ... No debería rendirme aún, LLEGARÉ al planeta y ARREGLARÉ esto.'
+		'''
+	Datalog6:
+		'''
+		'¡Por fin!
+		Estoy lo bastante cerca de Nabu III para escanear el planeta. Todos los datos han sido registrados:
+		Parece un planeta oceánico estándar con un radio de 5605,77 km.
+		Su composición principal es de hierro al 35,3%, y la atracción gravitatoria es de 7,84 m/s².
+		Un ciclo similar al de mi mundo con una inclinación axial de 28,37°. Presión atmosférica de 91,83 kPa.
+		La mayor parte de la superficie está cubierta de capas de hielo, y el resto es océano.
+		La atmósfera es un 78,4% dióxido de azufre, y la temperatura media es de -10 °C.
+		Básicamente, un planeta helado inhabitable... Genial.'
+		'''
+	Datalog7:
+		'''
+		'Muy bien. He construido una base temporal en Nabu III.
+		La cantidad de hierro y azufre aquí ha sido muy útil.
+		Quiero decir, si fuera humano, ya estaría muerto por la falta de aire adecuado.
+		Mi plano para una nave espacial del tamaño de un país también está terminado. Ahora comienza la larga construcción.
+		El diseño será en forma de media luna, no sé por qué...
+		Probablemente porque solía mirar mucho la luna de mi mundo cuando era humano.
+		Ojalá todavía lo fuera.'
+		'''
+	Datalog8:
+		'''
+		'Este dolor hace que mi cuerpo sienta que está al borde del colapso con cada paso que doy,
+		cada vez que creo por un momento que ha llegado a su cumbre se burla de mi ingenuidad y crece más y más.
+		Pero buenas noticias: mi nave espacial enorme está terminada. Ahora puedo dejar este planeta.
+		Estoy harto de la nieve, el viejo mundo tampoco era más que nieve, solo quiero algo de verdor por una vez.
+		Por desgracia mi próximo planeta está aún más lejos de los Soles, así que no tengo muchas esperanzas...'
+		'''
+	Datalog9:
+		'''
+		'Hoy se cumplen 500 años lejos de casa.
+		Me tomó 5.5 años, pero ya estoy en el siguiente planeta - Alkonost. Esperaba llegar más rápido,
+		pero REALMENTE subestimé la cantidad de combustible que consumiría esta nave espacial gigante.
+		¡Estoy seguro de que no habría cometido ese error si no me sintiera tan terrible!
+		Vivir así es un infierno absoluto. Escanearé y leeré las estadísticas de este planeta en el próximo registro de datos'
+		'''
+	Datalog10:
+		'''
+		'Muy bien. Alkonost. Y por supuesto, ¡es OTRO PLANETA DE HIELO! ... Qué digo,
+		por supuesto que lo es. ¿Cómo pude ser tan estúpido para pensar que el planeta más lejano de los Soles
+		NO era un desastre helado? Bien, el radio es de 6059,58 km y tiene gran cantidad de titanio y hierro.
+		Eso será útil, a Nabu III le faltaba mucho titanio.
+		La gravedad es de 11,13 m/s². Un ciclo dura 32,65 horas, con una inclinación axial de 11,58°
+		Oh. El 100% de la superficie es solo hielo. La atmósfera es de alta presión y también tóxica.
+		La temperatura es... -223 °C. Tendré cuidado de no congelarme, pues dudo que pueda soportar eso.'
+		'''
+	Datalog11:
+		'''
+		'Esto es choqueante...
+		Después de explorar la superficie de Alkonost, ¡finalmente encontré algo aparte del hielo!
+		Me tomó mucho tiempo porque no puedo permanecer allí abajo por más de medio minuto.
+		Por lo que parece, parece algo hecho por el hombre... o supongo que hecho por alienígenas. Je.
+		Es la primera vez que me siento tan intrigado en mucho tiempo, pero de todos modos, sobre la estructura:
+		Estaba bajo la gruesa capa de hielo, así que tuve que perforar bastante profundo.
+		El agua ahí abajo debe estar helada, pero la curiosidad me está ganando.
+		He encontrado una entrada, y el interior está igual de frío, así que debería regresar a mi nave antes de seguir explorando.'
+		'''
+	Datalog12:
+		'''
+		'Básicamente he cosechado todo el titanio de este planeta hasta dejarlo seco.
+		La tecnología alienígena que encontré en esa extraña estructura ha sido útil,
+		la he integrado en los propulsores de mi nave espacial, así puedo llegar a los planetas mucho más rápido.
+		Hmm... debería darle un nombre a la nave... Bueno, llamé a mi robot-yo King Slayer III,
+		así que la nave debe ser igual de genial. ¿Qué tal: ¡La Nave de Slayer! O NdS para abreviar?
+		Bueno, finalmente es hora de explorar más allá del Sistema Estelar Vorti.
+		Me quedan 999,493.8 años... y mi dolor abrumador aún no se ha calmado.
+		Todas las posibles soluciones que he probado han sido en vano. Supongo que este será mi estado para siempre.'
+		'''
+	Datalog13:
+		'''
+		"En mi viaje al sistema solar más cercano, decidí aficionarme con la IA.
+		He diseñado planos para un androide simple con el propósito de
+		mantener la NdS mientras estoy lejos. Es algo para mantenerme ocupado, así que, ¿por qué no?
+		Se estima que tomará 770 años en alcanzar el proximo sistema solar,
+		y no he encontrado otra cosa en movimiento en los últimos 506 años.
+		Tener robots ocupándose de la NdS sería agradable, y estaría menos solo."
+		'''
+	Datalog14:
+		'''
+		'Bueno, he alcanzado el siguiente sistema solar.
+		3 planetas han sido escaneados, lo cual es bastante decepcionante...
+		Esperaba que hubiera más por hacer.
+		Pero supongo que está bien, los androides que he creado me han estado haciendo compañía.
+		Iré al planeta más cercano a la zona habitable, porque los robots ya se han vuelto bastante aburridos,
+		y estoy muriendo por ver vegetación real, no otro aburrido páramo helado.
+		'''
+	Datalog15:
+		'''
+		'He nombrado a este planeta Asherah, parece estar basado en hierro/silicato.
+		Su radio es gigante, aproximadamente 8800 km, con hierro como su principal composición.
+		Gravedad bastante fuerte, un ciclo ligeramente largo y una inclinación axial de 53.09º.
+		Solo el 1% de la superficie es agua, el resto parece... piedra y arena aburrida. Hmm.
+		¡Oh! ¡El escáner ha encontrado vida! Microbios, hongos, animales sensibles... ¿Qué es eso?
+		Bueno, he encontrado vida aquí, el único problema es que se ven tan feos de la muerte.
+		Se han escaneado 2.01 millones de estas criaturas inteligentes, así que llevan un buen tiempo por aquí."
+		'''
+	Datalog16:
+		'''
+		'He terminado con Asherah. Los alienígenas de allí me atacaron, así que tuve que fabricar algo de armamento.
+		Decidí crear un nuevo androide, uno con fines militares, al que he llamado Prototipo Silver.
+		A pesar de su nombre, está compuesto principalmente del titanio sobrante de Alkonost.
+		Encontré una tonelada métrica de carbón en las cavernas de Asherah, lo cual esta bien.
+		Bueno... rumbo al siguiente planeta. Solo espero que ESTE sea exuberante y verde.
+		Todos los planetas que he visitado han sido congelados o áridos.'
+		'''
+	Datalog17:
+		'''
+		'Wow, este planeta sobrepaso mis expectativas...
+		Lo llame Alatar V. Es muy pequeño, y en la superficie se ve árido.
+		Sin embargo, sus sistemas de cavernas son hermosos. Hay tantos colores y minerales valiosos.
+		He estado explorándolos durante lo que probablemente sean años ahora. Pero está bien,
+		No es como si tuviera algo mejor que hacer.
+		Pronto dejaré este planeta y me moveré al siguiente sistema solar.'
+		'''
+	Datalog18:
+		'''
+		'No he hecho uno de estos en mucho tiempo, pero debería explicar lo que pasó.
+		Estaba viajando al siguiente sistema solar, cuando de repente apareció un agujero de gusano.
+		La NdS no pudo girar lo suficientemente rápido, así que fue absorbida. Los agujeros de gusano son como portales del universo,
+		aun así esperaba llegar al final al instante, pero no, estuve atrapado en el agujero de gusano casi 1000 años.
+		Dios, fue aburrido, pero tenía a los androides para hacerme compañía. Lamentablemente, ahora no sé dónde estoy.
+		No puedo decir qué tan lejos estoy de casa, pero veo una estrella cercana, así que espero que haya algunos planetas.'
+		'''
+	Datalog19:
+		'''
+		'Hoy es el millónésimo día en el espacio. Cuando estaba escribiendo eso,
+		tuve un momento tonto en el que pensé que eran millones de años. Pero no.
+		Han pasado solo 2739.7 años, así que... ¿364,000,000 días restantes? Parece una eternidad,
+		y aun así solo ha sido el 0.27% de un millón... ¿Por qué sigo haciendo esto? ¿Cuál es el sentido ahora?
+		Cada día es un dolor, solo quiero comer, quiero dormir. Sin embargo, el universo se burla de mis esfuerzos.
+		Diría que quiero ser humano otra vez, pero siendo honesto, ya no quiero ser nada.'
+		'''
+	Datalog20:
+		'''
+		'Ya era maldita hora. Finalmente encontré un planeta verde. Pero, ¿estoy feliz con esto?
+		No realmente. Pensé que esto me haría sentir algo, pero es inútil.
+		No puedo recordar la última vez que me sentí feliz, mi culpa por forzar a mi recipiente a mantenerme vivo.
+		Pero en fin, parece que este planeta tiene vida inteligente, así que aterrizaré y veré si son amigables.
+		Si no lo son, simplemente les dispararé. Sencillo.'
+		'''
+	Datalog21:
+		'''
+		'Hoy es el año 10,000 en el espacio, solo el 1% de un millón...
+		Siento que los seres vivos no deberían poder vivir tanto tiempo.
+		Cien años para un humano son una eternidad, ¡y yo he estado aquí 100 veces más que eso!
+		He rediseñado mi cuerpo robótico otra vez, pero aún no descubro cómo acceder a mi
+		mente humana y deshacerme de esta MALDITA HAMBRUNA. ¡NO TENGO ESTÓMAGO, ¿POR QUÉ TENGO HAMBRE?!
+		¡NO TENGO OJOS, ¿POR QUÉ ESTOY TAN CANSADO?! ¡¿POR QUÉ TENGO QUE SOPORTAR ESTO MALDITA SEA?!'
+		'''
+	Datalog22:
+		'''
+		'La NdS fue atacada por unos piratas espaciales.
+		No es como si me importara, destruí sus naves, así que, ¿qué pueden hacer ahora?
+		El escáner de la NdS encontró una forma de vida en la sala de máquinas, así que probablemente debería revisarlo.
+		No tengo ganas de hacer nada, la verdad. Pero bueno, lo que sea.'
+		'''
+	Datalog23: "'Genial'"
+	Datalog24:
+		'''
+		'Ha pasado el 10% de un millon de años hasta ahora. Yay.
+		Accidentalmente me salté un día en los registros así que el 10% en realidad fue ayer, pero tampoco es como que me importe
+		Ya he explorado... 2853 planetas hasta ahora, y todos parecen empezar a verse igual.
+		Estoy cansado de los mundos de hielo, cansado de los verdecitos, cansado de los áridos... Supongo que ya nada me satisface.'
+		'''
+	Datalog25:
+		'''
+		'No me siento así de hace muchoNo me he sentido así en mucho tiempo.
+		Actualicé mi yo robótico otra vez, esta vez con más poder de ataque. Xehito me dejó probarlo en él,
+		así que tuvimos una pelea. La intensidad fue casi emocionante, láseres disparando por todas partes,
+		explosiones por doquier, fue, generalmente divertido. Pero algo me dice que solo me dejó pelear con él para animarme,
+		y lo siento Xehito, pero ese momento no duró, aún me siento vacío.'
+		'''
+	Datalog26:
+		'''
+		'Solo quedan 1000 años para llegar a un millón, y podré regresar a casa.
+		Ya he fijado mi rumbo, pero el problema es que, debido a ese agujero de gusano,
+		no sé cual es el camino a casa... Lo único que puedo hacer ahora es ir en una dirección al azar
+		y esperar lo mejor. Pero la galaxia es extensa, temo que cuando finalmente llegue a casa,
+		el próximo reinicio ya habrá comenzado, y tendría que esperar otro millón de años.
+		Si eso sucede, ya no lo intentaré más, simplemente me rendiré.'
+		'''
+	Datalog27:
+		'''
+		'¡Hoy es el millonésimo año en el espacio!
+		Desafortunadamente, no podré ver la nueva Gran Era por un tiempo.
+		Sigo perdido en el espacio.'
+		'''
+	Datalog28: "'He vuelto, ya estoy en casa.'"
+}
+
+KS3WallDatalog: {
+	Datalog1:
+		'''
+		'He creado con éxito un chip de memoria para almacenar los datos de la memoria de mi mente. Como experimento, lo
+		inyecté en un Android vacío. La idea de estos chips es permitirme construir nuevos recipientes
+		para ocuparlos.
+
+		Cuando el Android se encendió, gritó y se agitó hasta que lo volví a apagar.
+		Muy interesante, esto sugiere que la causa del dolor fantasma está directamente en mi mente.
+		Modificaré el chip y continuaré con este experimento.'
+		'''
+	Datalog2:
+		'''
+		'Continuando con este experimento, he eliminado fragmentos de recuerdos de los chips
+		y lo he probado en los Androides. Todos tuvieron el mismo efecto, excepto uno. El Android no se agitó
+		ni mostró signos de molestia. Peculiar, pues los únicos recuerdos que eliminé fueron mis tiempos como humano.
+		Quizá sea coincidencia, pero tras numerosas repeticiones, se sugiere que el dolor del Android está
+		directamente ligado a esos recuerdos.
+
+		¿Es esta la cura que busco? No puede ser tan simple. Lo probaré en mí mismo lo antes posible.'
+		'''
+	Datalog3:
+		'''
+		'Con los recursos de Nabu III, pude construir una nueva cámara criogénica.
+		Me apagó para volver a encenderme en 3 días, pero he hecho un descubrimiento terrible.
+		Seguía plenamente consciente, incluso con mi cuerpo apagado, incluso con mi mente sin energía para funcionar de forma realista,
+		seguía plenamente al tanto de mi entorno, en un vacío infinito de nada. No podía mover mi cuerpo.
+		Sin forma de reactivarme, sin forma de escapar de los confines de la cámara, solo podía esperar 3 días.
+		Pero como si no pudiera empeorar, empezaron las visiones inquietantes de la parálisis del sueño. Ya he salido de ello,
+		pero solo siento desesperanza. En fin, persistiré.'
+		'''
+	Datalog4:
+		'''
+		'No puedo caminar recto. No puedo hablar bien. Este dolor fantasma hace que mi cuerpo se retraiga, que mi voz tiemble de angustia.
+		No puedo seguir así, al menos no sin ayuda. He estado trabajando en una IA predictiva para mí.
+		Esta IA debería predecir mis movimientos y mi habla a partir de señales de mi mente. Esto me permitirá seguir moviéndome y
+		comunicándome verbalmente, pero no aliviaría mi dolor.'
+		'''
+	Datalog5:
+		'''
+		'He incorporado la IA predictiva a mi cuerpo. Es imprecisa e inestable por ahora,
+		pero usa el algoritmo de autoaprendizaje de un Android, y a su debido tiempo, acabaré pareciendo
+		curado de este dolor desde fuera - pero no desde dentro.'
+		'''
+	Datalog6:
+		'''
+		'Tomé una decisión precipitada que casi acaba con mi muerte. Mi cuerpo robótico se había roto y en ese momento,
+		solo por un minuto, tuve un estado de pura lucidez. Habría jurado que estaba curado, pero fue efímero
+		y mi mente se nubló de nuevo. Reparé mi cuerpo y creé uno nuevo, llamado Prototipo Goukisan.'
+		'''
+	Datalog7:
+		'''
+		'Entré en mi nuevo recipiente, el Prototipo Goukisan, pero sentí una sensación de extrañeza conmigo mismo y salí rápido.
+		Mi primer recipiente, el Prototipo Multium, tiene una extraña sensación de... nostalgia. A pesar de haber estado en su interior
+		básicamente toda mi vida, me recuerda a cuando aún era humano, una sensación que cualquier otro recipiente no tenía.'
+		'''
+	Datalog8:
+		'''
+		'Entré en la sala de máquinas y encontré un robot, igual que yo. Tenía placas negras y detalles verdes.
+		Estaba a punto de disparar, pero me habló. Fue la primera vez que entendí el idioma de otro
+		sin necesidad de traducirlo. Se llamaba Xehito. Era un mercenario contratado por los piratas espaciales y no le importaban
+		sus vidas, así que intercambiamos unas palabras y ahora somos - lo que se consideraría - amigos, supongo?
+		Nunca había tenido un amigo que no construyera yo mismo. Es una sensación interesante.'
+		'''
+	Datalog9:
+		'''
+		'Una epifanía me ha golpeado mientras observaba el universo. Tengo una meta más clara en mente - un propósito más claro.
+		Pero debo aprender más sobre el Mundo, el Primero y el ciclo de "supresión" que los paraliza.
+		Solo entonces podría aspirar a lograrlo.
+
+		Por los olvidados, por el Semidiós que oyó las lágrimas del Primero, por el pasado y [c/FFFFB7:el futuro].
+		Llamaré a este proyecto: 'Operación Fin del Ocaso'.'
+		'''
+	Datalog10:
+		'''
+		'Descubrí un nuevo planeta y rápidamente se hizo evidente que tiene vida inteligente. Muy inteligente.
+		Se emitió una comunicación a la sala principal exigiendo el motivo de mi repentina llegada.
+		Me teletransportaré para ver al líder del planeta. Ya lo escaneé de antemano, parece ser un
+		imperio con viajes espaciales y muchos soldados. Esto es ciertamente interesante.'
+		'''
+	Datalog11:
+		'''
+		'Xehito se quedó en el planeta del imperio para recopilar información mientras yo me fui a explorar un planeta vecino.
+		Parecía asolado por la guerra. Me topé con una ciudad en ruinas, aplanada por explosivos de alta potencia. Hay vida aquí,
+		seres humanoides con ropas andrajosas y aspecto deprimido. Está claro que esta destrucción se debe al planeta del imperio.
+		Vagué por los yermos, observé a los residentes casi muertos y oí sus súplicas de ayuda. Es difícil describir esta
+		sensación que me produce. No deseo ser un salvador alienígena para estas causas perdidas. Y aun así, tengo el impulso de ayudarlos.
+		He confirmado que su extinción es casi segura. Decidiré mis acciones mañana.'
+		'''
+	Datalog12:
+		'''
+		'He expulsado miles de drones holográficos por la atmósfera exterior del planeta y he proyectado
+		la imagen del planeta tal como es ahora - yermo y apagado. He enviado Androides a ayudar a limpiar escombros,
+		minas terrestres, ojivas sin detonar, y a recoger materiales para mis planes. Los residentes desconfían de mí.
+		Es comprensible, los seres de otros planetas no han sido amables con ellos.
+		No entiendo por qué hago esto, pero me hace sentir algo extraño.'
+		'''
+	Datalog13:
+		'''
+		'En 8 días, mi ejército y yo hemos reconstruido rascacielos, plantado semillas y brotes creados a partir de los restos
+		de otro planeta, y recogido hielo de asteroides para verterlo en los océanos. El mundo se siente vivo de nuevo,
+		los residentes de este planeta deben de sentir alivio al presenciar el renacer de su hogar.
+		Los drones holográficos siguen proyectando la imagen del planeta tal como estaba cuando llegué,
+		para que ningún forastero note mis hechos. Mi próximo objetivo será la aniquilación del planeta del imperio.'
+		'''
+	Datalog14:
+		'''
+		'¿Cómo pude ser tan idiota? Hay inocentes allí abajo, escondidos en las grietas de ese imperio corrupto,
+		y mi odio impulsivo casi los mata con solo pulsar un botón. ¡Ojalá fuera tan simple como
+		reducir el planeta a pedazos - ojalá fueran todos malas personas que lo merecen! Pero claro que no.
+		Todo este asunto de la "moralidad" duele de pensar; ¡¿por qué tiene que ser tan complicado?! Si Xehito no estuviera aquí para hacerme
+		reflexionar, ¿de qué habría servido salvar a esos inocentes si luego me iba a matar a otro grupo de inocentes?
+		No, soy... mejor que esto. Encontraré mi propia forma de ayudar a todos. Aunque sea la más difícil.'
+		'''
+	Datalog15:
+		'''
+		'Xehito tuvo que irse por ciertas razones, pero en fin.
+		Le di un regalo de despedida, era un chip de memoria, uno que contenía todos mis recuerdos.
+		Me encontrará de nuevo cuando llegue el momento.'
+
+
+		                                                                                              [c/FFFF00:(( X-X-2-X ))]
+		'''
+	Datalog16:
+		'''
+		'Sigo perdido en el espacio. Sin embargo, instalé un sistema de escáneres capaces de recoger
+		los datos de cada planeta mediante señales que viajarían indefinidamente, con la esperanza de reconocer
+		los datos de alguno y usarlo para guiarme en la dirección correcta. Las señales tardarán muchas décadas
+		en cruzar el espacio, pero a largo plazo, esto podría salvarme.'
+		'''
+}
+
+ThankYouLetter: {
+	Missed:
+		'''
+Cosas que no hiciste en esta partida, pero que puedes hacer en la siguiente:
+		'''
+	HoldShift: Mantén [Shift] para ver de lo que te has perdido
+	SpiritWalker: -Adquirir una habilidad espiritual
+	Chalice: -Adquirir un importante objeto del juicio
+	FowlEmperor: -Luchar contra un gallo poderoso
+	Thorn: -[c/bbf160:Combatir a un azote marchito del bosque]
+	Erhan: -[c/ff5533:Combatir a un sumo sacerdote]
+	Keeper: -Luchar contra una muerta viviente llena de tristeza
+	ForestNymph: -[c/bbf160:Hacerse amigo de un ser de la naturaleza y darle un hogar en un árbol]
+	SkullDigger: -Combatir a un protector no muerto bajo tierra
+	KeeperSaved: -[c/bbf160:Traer paz a una señora no muerta]
+	SkullDiggerSaved: -[c/bbf160:Traer paz a un protector no muerto]
+	Golem: -Luchar contra una extraña roca en el mundo principal
+	SoI: -Luchar contra una anomalía infecciosa
+	Nuke: -Detonar una ojiva nuclear
+	Lab: -Descubrir un laboratorio subterráneo
+	KS3: -Luchar contra un robot deprimido
+	KS3Quest: -[c/bbf160:Ayudar a un robot deprimido a reparar una nave]
+	PatientZero: -Luchar contra el último reto del laboratorio
+	ADD: -Descubrir el secreto del Gólem de Eaglecrest
+	SoullessCaverns: -Entrar en un plano de cavernas de tinta
+	Warden: -Combatir a un sin almas afligido
+	VV: -Combatir a un titiritero
+	WardenSaved: -[c/bbf160:Reunir a dos amantes afligidos]
+	KillEymen: -[c/ff5533:Combatir contra un grupo de templarios]
+	KillNoza: -[c/bbf160:Trabajar con un grupo de templarios]
+	UltimateNeb: -[c/ff5533:Combatir la última batalla del Ángel del Cosmos]
+	KillFool: -[c/ff5533:Combatir al Protector del mundo]
+	SkivixDemonSpiritQuest: -[c/bbf160:Ayudar a un espíritu demoníaco a llegar a la friendzone]
+	GorbavSaved: -Ayudar a un guardián de la puerta a aprender un idioma y huir
+	SlayerRevive: -[c/bbf160:Dar buen uso a cierto regalo]
+	TheCoffin: -Entrar en el recuerdo de un espíritu traumatizado
+	SpiritLadyQuest: -Hacer que cierto espíritu vuelva a estar completo
+	RuinedKingdom: -Entrar en un reino de antaño
+}

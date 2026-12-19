@@ -1,0 +1,169 @@
+FowlEmperor: {
+	Name: Emperador aviar
+	Modifier: Un gallo pomposo
+}
+
+Erhan: {
+	Name: Erhan
+	Modifier: Sumo sacerdote Anglónico
+}
+
+Thorn: {
+	Name: Thorn
+	Modifier: La pesadilla del bosque
+}
+
+SoI: {
+	Name: Semilla de la Infección
+	Modifier: Un crecimiento contagioso
+}
+
+Keeper: {
+	Name: La Custodia
+	Modifier: Octavia von Gailon
+}
+
+KeeperSpirit: {
+	Name: Eco de La Custodia
+	Modifier: Una esencia persistente
+}
+
+SkullDigger: {
+	Name: Skull Digger
+	Modifier: La primera creación de la Custodia
+}
+
+Calavia: {
+	Name: Calavia
+	Modifier: Guerrera del Reino de Hierro
+}
+
+Golem: {
+	Name: Gólem de Eaglecrest
+	Modifier: Guardián de los Prados de Eaglecrest
+}
+
+KS3: {
+	Name: King Slayer III
+	Modifier: Prototipo Multium
+}
+
+Behemoth: {
+	Name: Gigante Irradiado
+	Modifier: Un científico desafortunado
+}
+
+Blisterface: {
+	Name: Caratumor
+	Modifier: Un pez desafortunado
+}
+
+Janitor: {
+	Name: El Conserje
+	Modifier: Un conserje
+}
+
+Volt: {
+	Name: Protector Volt
+	Modifier: Comandante de la División Omega
+}
+
+MACE: {
+	Name: Proyecto MACE
+	Modifier: Máquina de guerra incompleta
+}
+
+Cleaver: {
+	Name: Omega Cuchilla
+	Modifier: 1er Prototipo Omega
+}
+
+Gigapora: {
+	Name: Omega Gigapora
+	Modifier: 2do Prototipo Omega
+}
+
+OO: {
+	Name: Omega Obliterador
+	Modifier: 3er Prototipo Omega
+}
+
+PZ: {
+	Name: Kari Johansson
+	Modifier: Paciente Cero
+}
+
+Ukko: {
+	Name: Ukko
+	Modifier: Antiguo dios del Clima
+}
+
+Akka: {
+	Name: Akka
+	Modifier: Antigua diosa de la Naturaleza
+}
+
+Neb: {
+	Name: Nebuleus
+	Modifier: Ángel del Cosmos
+	Ultimate: Forma definitiva
+}
+
+Automaton: {
+	Name: Autómata antiguo
+	Modifier: Una máquina viviente
+}
+
+Alrok: {
+	Name: Alrok
+	Modifier: Caballero esmeralda
+}
+
+Warden: {
+	Name: El Guardián
+	Modifier: Cáscara de la tristeza
+}
+
+WardenEcho: {
+	Name: El Eco del Guardián
+	Modifier: Una esencia persistente
+}
+
+Fool.Name: El Necio
+
+Fool2: {
+	Name: Dylith
+	Modifier: Protector de Epidotra
+}
+
+Stage3Scientist: {
+	Name: Científico Infectado Etapa 3
+	Modifier: Horror cristalino
+}
+
+VoidVentriloquist: {
+	Name: Ventrílocuo del Vacío
+	Modifier: El Maestro de hilos
+}
+
+Noza: {
+	Name: Noza
+	Modifier: Domadora del mal
+}
+
+Eymen: {
+	Name: Eymen
+	Modifier: Segador de los Condenados
+}
+
+EymenEcho: {
+	Name: Eco de Eymen
+	Modifier: Una esencia persistente
+}
+
+OS: {
+	Name: Matador Omega
+	Modifier: Prototipo final
+	Name2: Girus
+	Modifier2: Radian y
+}

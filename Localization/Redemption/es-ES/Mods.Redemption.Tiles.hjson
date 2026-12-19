@@ -1,0 +1,555 @@
+ElderWoodChestTile: {
+	ContainerName: Cofre de madera antigua
+	MapEntry0: Cofre de madera antigua
+	MapEntry1: Cofre de madera de anciano cerrado
+	MapEntry: Cofre de madera antigua
+}
+
+HolochestTile: {
+	ContainerName: Holocofre
+	MapEntry0: Holocofre
+	MapEntry1: Holocofre cerrado
+}
+
+LabChestTileLocked: {
+	ContainerName: Caja de alta seguridad
+	MapEntry0: Caja de alta seguridad
+	MapEntry1: Caja de alta seguridad cerrada
+}
+
+LabChestTileLocked2: {
+	ContainerName: Caja de alta seguridad
+	MapEntry0: Caja de alta seguridad
+	MapEntry1: Caja de alta seguridad cerrada
+}
+
+PetrifiedWoodChestTile: {
+	ContainerName: Cofre de madera petrificada
+	MapEntry: Cofre de madera petrificada
+}
+
+ShadestoneChestTile: {
+	ContainerName: Cofre de piedra sombría
+	MapEntry: Cofre de piedra sombría
+}
+
+StandardLabLockerTile: {
+	ContainerName: Taquilla de seguridad estándar
+	MapEntry: Taquilla de seguridad estándar
+}
+
+ElderWoodDresserTile: {
+	ContainerName: Aparador de madera anciana
+	MapEntry: Aparador de madera anciana
+}
+
+PetrifiedWoodDresserTile: {
+	ContainerName: Aparador de madera petrificada
+	MapEntry: Aparador de madera petrificada
+}
+
+ShadestoneDresserTile: {
+	ContainerName: Aparador de piedra sombría
+	MapEntry: Aparador de piedra sombría
+}
+
+HolochestTile_Locked.MapEntry: Holocofre cerrado
+LabChestTileLocked_Locked.MapEntry: Caja de alta seguridad cerrada
+LabChestTileLocked2_Locked.MapEntry: Caja de alta seguridad cerrada
+ArchclothThroneTile.MapEntry: Trono de Archcloth
+BabyHiveTile.MapEntry: Pequeña colmena infectada
+BigMaceTurretTile.MapEntry: Torreta MACE de laboratorio
+BiohazardSignTile.MapEntry: Señal de peligro biológico
+BotHangerTile.MapEntry: Percha de Bot
+BrokenLabBackDoor2Tile.MapEntry: Puerta de laboratorio rota
+BrokenLabBackDoorTile.MapEntry: Puerta de laboratorio rota
+ElectricitySignTile.MapEntry: Señal de electricidad
+EmptyBotHangerTile.MapEntry: Percha de Bot vacio
+GirusCorruptorTile.MapEntry: Corruptor Girus
+HazmatCorpseTile.MapEntry: Cadáver hazmat
+HospitalBedTile.MapEntry: Cama de hospital
+InfectedCorpse1Tile.MapEntry: Cadáver infectado
+InfectedCorpse2Tile.MapEntry: Cadáver infectado
+InfectedCorpse3Tile.MapEntry: Cadáver infectado
+JanitorEquipmentTile.MapEntry: Equipamiento de conserje
+KariBedTile.MapEntry: Cama de hospital de Kari
+LabBackDoor2Tile.MapEntry: Puerta de laboratorio
+LabBackDoorTile.MapEntry: Puerta de laboratorio
+LabBossDoorTile.MapEntry: Puerta reforzada
+LabBossDoorTileH.MapEntry: Puerta reforzada
+LabCabinetTile.MapEntry: Gabinete de laboratorio
+LabCeilingLampTile.MapEntry: Lámpara de techo de laboratorio
+LabCeilingMonitorTile.MapEntry: Monitor de techo de laboratorio
+LabComputerTile.MapEntry: Computadora de laboratorio
+LabCrate2Tile.MapEntry: Caja de laboratorio reforzada
+LabCrateTile.MapEntry: Caja de laboratorio
+LabIntercomTile.MapEntry: Intercomunicador de laboratorio
+LabKeycardDoorClosed.MapEntry: Puerta de laboratorio electronica cerrada
+LabKeycardDoorOpen.MapEntry: Puerta de laboratorio electronica abierta
+LabPhotoTile.MapEntry: Foto rota
+LabRailTile_L.MapEntry: Barandilla de laboratorio
+LabRailTile_Mid.MapEntry: Barandilla de laboratorio
+LabRailTile_R.MapEntry: Barandilla de laboratorio
+LabReactorTile.MapEntry: Reactor de laboratorio
+LabReceptionCouchTile.MapEntry: Sofá de recepción del laboratorio
+LabReceptionDeskTile.MapEntry: Mostrador de recepción del laboratorio
+LabReceptionMonitorsTile.MapEntry: Monitores de recepción de laboratorio
+LabWallFanTile.MapEntry: Ventilador de pared para laboratorio
+LabWorkbenchTile.MapEntry: Banco de trabajo de laboratorio
+MossTubeTile.MapEntry: Tubo de laboratorio cubierto de musgo
+RadiationPillTile.MapEntry: Píldora de radiación
+RadioactiveSignTile.MapEntry: Señal de radioactividad
+ServerCabinetTile.MapEntry: Gabinete de servidor
+SewerHoleTile.MapEntry: Agujero de alcantarilla
+SkullSignTile.MapEntry: Señal de calavera
+Stage3CorpseTile.MapEntry: Cadáver cristalizado
+TestTubesTile.MapEntry: Tubos de ensayo
+WideLabConsoleTile.MapEntry: Consola de laboratorio amplia
+XeniumRefineryTile.MapEntry: Refinería xenio
+XeniumSmelterTile.MapEntry: Fundidor xenio
+AncientAltarTile.MapEntry: Altar antiguo
+AnglonPortalTile.MapEntry: Portal Anglon
+BorealStatuetteTile.MapEntry: Estatuilla boreal
+ChickenCoopTile.MapEntry: Gallinero
+DoppelsSwordTile.MapEntry: Fragmento de espada de acero
+EaglecrestGolemPlushTile.MapEntry: Peluche de gólem de Eaglecrest
+EnergyStationTile.MapEntry: Estación de Energía
+GathicCryoFurnaceTile.MapEntry: Crio-horno Gáthico
+GathuramPortalTile.MapEntry: Portal Gathuram
+GoldenGatewayTile.MapEntry: Entrada dorada
+HangingTiedTile.MapEntry: Tied colgando
+KingChessPieceTile.MapEntry: Pieza de ajedrez del rey de mármol
+NirinCogBigTile.MapEntry: Engranaje Niric
+NirinCogMediumTile.MapEntry: Engranaje Niric
+NozaCageHangingTile.MapEntry: Jaula
+NozaCageLargeTile.MapEntry: Jaula
+NozaCageSmallTile.MapEntry: Jaula
+NozaCageTile.MapEntry: Jaula
+NuclearWarheadTile.MapEntry: Ojiva nuclear
+SlayerMedalTile.MapEntry: Medalla
+SoulCandlesTile.MapEntry: Velas de almas
+ThornPlushTile.MapEntry: Peluche de Thorn
+TrojanChickenTile.MapEntry: Réplica del pollo troyano
+PetrifiedCrateTile.MapEntry: Caja petrificada
+ShadesteelGateClose.MapEntry: Entrada de acero sombrío cerrada
+ShadesteelGateOpen.MapEntry: Entrada de acero sombrío abierta
+ShadesteelHangingCell2Tile.MapEntry: Celda colgante
+ShadesteelHangingCellTile.MapEntry: Celda colgante
+ShadesteelPortcullisClose.MapEntry: Portón de acero sombrío cerrado
+ShadesteelPortcullisClose_Unlocked.MapEntry: Portón de acero sombrío cerrado
+ShadesteelPortcullisOpen.MapEntry: Portón de acero sombrío abierto
+ShadestoneCrateTile.MapEntry: Caja de piedra sombría
+ShadestoneGateClose.MapEntry: Entrada de piedra sombría
+ShadestoneGateOpen.MapEntry: Entrada de piedra sombría
+ShadestoneMirrorTile.MapEntry: Espejo de piedra sombría especial
+WaxCandlesTile.MapEntry: Velas de cera
+AndroidInactiveTile.MapEntry: Androide Mk.I inactivo
+BiocontainerTile.MapEntry: Bio-Contenedor con una fruta de la vida
+ChessTable4DTile.MapEntry: Mesa de ajedrez 4D
+DroneShelfTile.MapEntry: Estante de drones
+PrototypeSilverInactiveTile.MapEntry: Prototipo Silver Mk.I inactivo
+SlayerChairTile.MapEntry: Silla gamer de Slayer
+SlayerFabricatorTile.MapEntry: Fabricador cibernético
+SolarPanelTile.MapEntry: Panel solar
+CryoCrystalTile.MapEntry: Crio-cristal Gáthico
+DemonScrollTile.MapEntry: Ritual prohibido
+GrubNestTile.MapEntry: Nido de larvas
+NewbMound.MapEntry: Túmulo del Necio
+NiricAutomatonRemainsTile.MapEntry: Restos de autómata
+ShadePots.MapEntry: Maceta
+SkeletonRemainsTile1.MapEntry: Restos esqueléticos
+SkeletonRemainsTile1_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile2.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile6.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7_Special.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+XenomiteCrystalBigTile.MapEntry: Cristales de xenomita
+XenomiteCrystalTile.MapEntry: Xenomita
+DragonLeadOre2Tile.MapEntry: ¿Piedra?
+DragonLeadOreTile.MapEntry: Drágon-plomo
+MasksTile.MapEntry: Fragmentos del Recipiente
+PlutoniumTile.MapEntry: Plutonio
+SolidCoriumTile.MapEntry: Corio sólido
+UraniumTile.MapEntry: Uranio
+XenomiteShardTile.MapEntry: Fragmento xenomita
+AnglonicMysticBlossomTile.MapEntry: Flor mística Anglónica
+HeartOfThornsTile.MapEntry: Corazón de espinas
+BedrockTile.MapEntry: Roca madre
+BlackHardenedSludgeTile.MapEntry: Lodo negro endurecido
+HardenedSludgeTile.MapEntry: Lodo endurecido
+JunkMetalTile.MapEntry: Ciber chatarra
+PlantMatterTile.MapEntry: Materia vegetal
+PrisonBarsBeamTile.MapEntry: Rejas de la prisión
+PrisonBarsTile.MapEntry: Rejas de la prisión
+ShadestoneBrickMossyTile.MapEntry: Ladrillo de piedra sombría cubierto de musgo
+ShadestoneBrickTile.MapEntry: Ladrillo de piedra sombría
+ShadestoneMossyTile.MapEntry: Piedra sombría cubierto de musgo
+ShadestoneRubbleTile.MapEntry: Escombro de piedra sombría
+ShadestoneSlabTile.MapEntry: Viga de piedra sombría
+ShadestoneTile.MapEntry: Piedra sombría
+ElderSapling.MapEntry: Retoño
+IrradiatedBorealSapling.MapEntry: Retoño
+IrradiatedPalmSapling.MapEntry: Retoño
+IrradiatedPuritySapling.MapEntry: Retoño
+SilverwoodChestTile.MapEntry: Cofre de madera plateada
+AngelStatue_SC.MapEntry: Estatua del Ángel de las Profundidades
+CelestineDreamsongTile.MapEntry: Canción de ensueño celestina
+DreambinderElixirTile.MapEntry: Elixir del ligasueños
+
+ShadesteelLeverTile: {
+	MapEntry: Palanca de acero sombrío
+	HoverText: Llamar al montacargas
+}
+
+ShadesteelPortcullis2Close.MapEntry: Rastrillo de acero sombrío
+ShadesteelPortcullis2Close_Unlocked.MapEntry: Rastrillo de acero sombrío
+ShadesteelPortcullis2Open.MapEntry: Rastrillo de acero sombrío
+ShadestoneMirrorTile2.MapEntry: Espejo de piedra sombría
+ShadestoneMonolith1Tile.MapEntry: Monolito de piedra sombría
+ShadestoneMonolith2Tile.MapEntry: Monolito de piedra sombría
+SielukaivoShadowbinderTile.MapEntry: Sielukaivo Ligasombras
+SongOfTheAbyssTile.MapEntry: Canción del abismo
+StalkerGateTile.MapEntry: Rejilla de acero sombrío
+SilverwoodCrateTile.MapEntry: Caja de madera plateada
+SilverwoodDresserTile.MapEntry: Cómoda de madera plateada
+SilverwoodPewTile.MapEntry: Banco de iglesia de madera plateada
+CyberTeleporterTile.MapEntry: Teletransportador cibernético
+KSBattlestationTile.MapEntry: Estación del Observatorio
+VesselChamberTile.MapEntry: Cámara del Recipiente
+SoullessRemainsTile.MapEntry: Restos sin almas
+SoullessRemainsTile2.MapEntry: Restos sin almas
+PaleBrittlecapTile.MapEntry: Quebradizo pálido
+PaleBrittlecapTile2.MapEntry: Quebradizo pálido
+ToxicAngel2Tile.MapEntry: Ángel tóxico purificado
+ToxicAngelTile.MapEntry: Ángel tóxico
+CeilingBrazierTile.MapEntry: Brasero de techo
+GroundBrazierTile.MapEntry: Brasero de suelo
+Lucerna.MapEntry: Lucerna
+WallBrazierTile.MapEntry: Brasero de pared
+AncientSlateGemTile.MapEntry: Evergold
+
+AncientAlloyGateClosed: {
+	MapEntry: Puerta de aleación antigua
+	Inspect: La maquinaria de la puerta está inactiva...
+}
+
+AncientAlloyGateOpen.MapEntry: Puerta de aleación antigua
+AncientMuralTile.MapEntry: Mural antiguo
+AncientPortalFrameTile.MapEntry: Marco de portal antiguo
+AngelStatue_RK.MapEntry: Estatua del Ángel de las Profundidades
+
+AncientSmelteryTile: {
+	MapEntry: Fundición antigua
+	Fuel: "[i:Redemption/ScorchingCoal]Combustible: "
+	Inspect: Parece haber sido descuidada mucho tiempo,[0.1] quizá pueda reavivarse con suficiente carbón...
+}
+
+HKStatueTile: {
+	Inspect0: "'Corta la injusticia, oh hoja reclamada"
+	Inspect1: Que el marchito y el miserable sean abrasados y mutilados
+	Inspect2: Tierra desgarrada por trueno y escarcha
+	Inspect3: Busca mis brasas, mi llama perdida hace tiempo...'
+}
+
+JStatueTile: {
+	Inspect0: "'He cometido errores que devastaron"
+	Inspect1: Demasiadas batallas perdidas para contar
+	Inspect2: Si pudiera retroceder en el tiempo para encontrarte
+	Inspect3: Encontraría también nuestra confianza'
+}
+
+KSStatueTile: {
+	Inspect0: "'Cenizas a las cenizas, polvo a los vientos"
+	Inspect1: Luchando por un propósito, impuro de mis pecados
+	Inspect2: Sin sueños que perseguir, no soporto detenerme
+	Inspect3: Si nunca tengo que morir
+	Inspect4: ¿Estoy siquiera vivo?'
+}
+
+NStatueTile: {
+	Inspect0: "'Hay cielos despejados"
+	Inspect1: Más adelante en el camino de nuestras vidas
+	Inspect2: El dolor que sientes ahora no es lo que parece
+	Inspect3: Atormentado por los recuerdos
+	Inspect4: Los momentos de esperanza ya no son lo que eran
+	Inspect5: Son solo reflejos de un sueño'
+}
+
+BuzzsawBigStationaryTile.MapEntry: Sierra circular antigua
+BuzzsawSmallStationaryTile.MapEntry: Sierra circular antigua
+DeadAutomatonTile.MapEntry: Autómata roto
+DeadAutomatonTile_Big.MapEntry: Autómata gigante desactivado
+DeadAutomatonTile_Body.MapEntry: Autómata roto
+DeadAutomatonTile_Drill.MapEntry: Autómata roto
+EvergoldCogBigTile.MapEntry: Engranaje de Evergold
+EvergoldCogGiantTile.MapEntry: Engranaje de Evergold
+EvergoldCogMediumTile.MapEntry: Engranaje de Evergold
+EvergoldCogSmallTile.MapEntry: Engranaje de Evergold
+GiantKeepGateClosed.MapEntry: Puerta de la Fortaleza
+GiantKeepGateOpen.MapEntry: Puerta de la Fortaleza
+HangingAutomatonTile.MapEntry: Autómata colgante
+HangingAutomatonTile2.MapEntry: Autómata colgante
+KeepVaultTile.MapEntry: Puerta antigua de la cámara
+StoneTabletTile.MapEntry: Tablilla de piedra
+WallCogTile.MapEntry: Engranaje de Evergold
+WallCogTile2.MapEntry: Engranaje de Evergold
+
+CandleBrazierTile: {
+	MapEntry: Brasero de velas
+	CandleRelit: Vela restaurada
+	CandleLevel: Nivel de vela
+}
+
+BloodCrystalTile_Large.MapEntry: Cristal de sangre
+BloodCrystalTile_LargeC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Medium.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2C.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallC.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Solid.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Solid2.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+EvergoldUrnTile.MapEntry: Urna de pizarra dorada
+AngelStatue_Broken.MapEntry: Estatua del Ángel de las Profundidades
+BloodskullRemainsTile.MapEntry: Restos esqueléticos
+GrubNestTileFake.MapEntry: "{$Mods.Redemption.Tiles.GrubNestTile.MapEntry}"
+ShinkiteTile.MapEntry: Shinkite sin refinar
+
+FoolBarrierTile: {
+	MapEntry: Barrera esmeralda
+	Inspect: El camino hacia delante está bloqueado por una poderosa barrera.
+}
+
+SquirrelStatueTile.MapEntry: Escultura de ardilla
+
+DemonSkullRemainsTile: {
+	MapEntry: Calavera demoníaca
+	Inspect: El espíritu que reside en ella rechaza tu llamada...
+}
+
+GodslayerChestTile.MapEntry: Cofre del Matadioses
+WardenAltarTile.MapEntry: Altar del Guardián
+DreamRoseTile.MapEntry: Baldosa de Rosa del sueño
+ShadowTree.MapEntry: Árbol sombrío
+BlackholeDresserTile.MapEntry: Cómoda del agujero negro
+BlackholeChestTile.MapEntry: Cofre del agujero negro
+
+CavernBiomeChestTile: {
+	MapEntry0: Cofre de la caverna
+	MapEntry1: Cofre de la caverna cerrado
+}
+
+InfectedCorpse1Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+InfectedCorpse2Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+InfectedCorpse3Fake.MapEntry: "{$Mods.Redemption.Tiles.InfectedCorpse1Tile.MapEntry}"
+HangingTiedTileFake.MapEntry: "{$Mods.Redemption.Tiles.HangingTiedTile.MapEntry}"
+XenomiteCrystalBigTileFake.MapEntry: "{$Mods.Redemption.Tiles.XenomiteCrystalBigTile.MapEntry}"
+XenomiteCrystalTileFake.MapEntry: "{$Mods.Redemption.Tiles.XenomiteCrystalTile.MapEntry}"
+BlackHardenedSludgeTileSafe.MapEntry: "{$Mods.Redemption.Tiles.BlackHardenedSludgeTile.MapEntry}"
+HardenedSludgeTileSafe.MapEntry: "{$Mods.Redemption.Tiles.HardenedSludgeTile.MapEntry}"
+ShadestoneBrickTileSafe.MapEntry: "{$Mods.Redemption.Tiles.ShadestoneBrickTile.MapEntry}"
+SkeletonRemainsTile1Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile2Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile3Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile4Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile5Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile6Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletonRemainsTile7Fake.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+PrisonBarsTileSafe.MapEntry: "{$Mods.Redemption.Tiles.PrisonBarsTile.MapEntry}"
+ShadeCandleTile.MapEntry: Vela sombría
+SoulCandleTile.MapEntry: Vela de alma
+OnyxwoodDresserTile.MapEntry: Cómoda de madera de ónice
+OnyxwoodPewTile.MapEntry: Banco de iglesia de madera de ónice
+SpaceBeaconTile.MapEntry: Baliza espacial
+
+OcStatueTile: {
+	MapEntry: Santuario del amante perdido
+	Inspect: Para aquella que me fue arrebatada...
+	Inspect2: A la querida Octavia, nuestro amor unido para siempre.
+}
+
+ShadesteelLever2Tile: {
+	MapEntry: Palanca de acero sombrío
+	HoverText1: Activar bomba
+	HoverText2: Drenar agua
+}
+
+CandleGateTile.MapEntry: Puerta de velas de piedra sombría
+CandleGateTile2.MapEntry: "{$Mods.Redemption.Tiles.CandleGateTile.MapEntry}"
+
+TimeBarrierTile: {
+	MapEntry: Barrera del tiempo
+	Inspect: El camino está bloqueado por un hechizo misterioso.
+}
+
+WoodenBallistaTile.MapEntry: Ballesta de madera
+MoonflareCandleTile.MapEntry: Vela llamalunar
+
+SpectralLanternTile: {
+	MapEntry: Linterna espectral
+	LanternsRemaining: " linternas restantes"
+	LanternsRemainingOne: " linterna restante"
+}
+
+WeightOfRegretsTile.MapEntry: "{$Mods.Redemption.Items.WeightOfRegrets.DisplayName}"
+SkeletalRemainsTile_Assassin.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_CommonGuard.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_Druid.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+SkeletalRemainsTile_OldMan.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+RestrainedRemainsTile.MapEntry: Restos del contenido
+LastLightTile.MapEntry: "{$Mods.Redemption.Items.LastLight.DisplayName}"
+AngelStakeTile.MapEntry: Estaca del Ángel de las Profundidades
+SongbookOfHymnsTile.MapEntry: Cancionero de himnos
+AntiJohnSnailCageTile.MapEntry: Jaula de caracol anti-John
+BlackChickenCageTile.MapEntry: Jaula de gallina negra
+ChickenCageTile.MapEntry: Jaula de gallina
+FlyJarTile.MapEntry: Tarro de moscas
+GoldChickenCageTile.MapEntry: Jaula de gallina dorada
+GrandLarvaCageTile.MapEntry: Jaula de gran larva
+HazmatBunnyCageTile.MapEntry: Jaula de conejo con traje protector
+JohnSnailCageTile.MapEntry: Jaula de caracol John
+KabucraCageTile.MapEntry: Jaula de Kabucra
+LeghornChickenCageTile.MapEntry: Jaula de gallina Leghorn
+MoonflareBatCageTile.MapEntry: Jaula de murciélago llamalunar
+RedChickenCageTile.MapEntry: Jaula de gallina roja
+CyberDresserTile.MapEntry: Cómoda cibernética
+BoneSpiderCageTile.MapEntry: Jaula de araña de hueso
+CoastScarabCageTile.MapEntry: Jaula de escarabajo costero
+ForretCageTile.MapEntry: Jaula de Forret
+SandskinSpiderCageTile.MapEntry: Jaula de araña piel de arena
+SpiderSwarmerCageTile.MapEntry: Jaula de araña enjambradora
+TreeBugCageTile.MapEntry: Jaula de insecto de árbol
+CommandTentTile.MapEntry: Tienda de mando
+CreedAltarTile.MapEntry: Altar del Credo
+TemplarTentTile.MapEntry: Tienda templaria
+WoodPewTile.MapEntry: Banco de iglesia de madera
+TentMarkerTile.MapEntry: Marcador de tienda
+GathicStoneHeadTile.MapEntry: Cabeza gáthica energizada
+GhostwingJarTile.MapEntry: Tarro de mariposa alafantasma
+WispBugBottleTile.MapEntry: Insecto fuego fatuo en una botella
+GiantGathicStoneHeadTile.MapEntry: Cabeza gáthica gigante
+
+HellstoneBallistaTile: {
+	MapEntry: Balista de piedra infernal
+	Repair: Reparar: [i/s30:HellstoneBar]
+}
+
+TemplarForgeTile.MapEntry: Forja de ladrillo
+TemplarRemainsTile1.MapEntry: Restos de templario
+TemplarRemainsTile2.MapEntry: Restos de templario
+TemplarRemainsTile3.MapEntry: Restos de templario
+GloomShroomFoliage.MapEntry: Champiñón tenebroso
+GloomShroomFoliage2.MapEntry: Champiñón tenebroso
+TemplarRemainsTile4.MapEntry: Restos de templario
+TemplarRemainsTile5.MapEntry: Restos de templario
+TemplarRemainsTile6.MapEntry: Restos de templario
+ArchpriestsStaffTile.MapEntry: Bastón del Archisacerdote
+CasinoDrinksTile.MapEntry: Bebida de casino
+
+CasinoJukeboxTile: {
+	MapEntry: Gramola de casino
+	Inspect: Parece estar rota...
+}
+
+NeonCardsSignTile.MapEntry: Letrero de neón de cartas
+NeonDrinksSignTile.MapEntry: Letrero de neón de bebidas
+NeonSlotsSignTile.MapEntry: Letrero de neón de tragaperras
+SlotsMachineTile.MapEntry: Tragaperras
+BastionGateTile.MapEntry: Entrada del Bastión
+BlazingThroneTile.MapEntry: Trono flameante
+BlazingThroneTileSafe.MapEntry: "{$Mods.Redemption.Tiles.BlazingThroneTile.MapEntry}"
+NozaCageForNozaTile.MapEntry: Jaula enorme del Bastión
+BoroMuralTile.MapEntry: Mural demoníaco
+AshWoodSignTile.MapEntry: Letrero de madera de fresno
+NozaSignTile.MapEntry: Letrero de madera de fresno con corazón tallado
+TemplarRemainsTile_Soulful.MapEntry: Restos de templario
+TemplarRemainsTile_Soulful2.MapEntry: Restos de templario
+JungleStatuetteTile.MapEntry: Estatuilla de la jungla
+JungleTotemTile.MapEntry: Placa de los Muertos
+JungleTotemTileFake.MapEntry: Placa de los Muertos
+KeepVaultOpenedTile.MapEntry: Cámara de la Fortaleza
+AncientSmelteryTileSafe.MapEntry: Fundición antigua
+WaxCandles2Tile.MapEntry: Velas de cera
+KeepAnvilTile.MapEntry: Yunque antiguo de la Fortaleza
+DeadAutomatonTile_BigFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Big.MapEntry}"
+DeadAutomatonTile_BodyFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Body.MapEntry}"
+DeadAutomatonTile_DrillFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile_Drill.MapEntry}"
+DeadAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.DeadAutomatonTile.MapEntry}"
+HangingAutomatonTile2Fake.MapEntry: "{$Mods.Redemption.Tiles.HangingAutomatonTile2.MapEntry}"
+HangingAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.HangingAutomatonTile.MapEntry}"
+CrystalMagnoliaTile.MapEntry: Magnolia de cristal
+BloodCrystalTile_LargeCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_LargeFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_MediumFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2CFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_Small2Fake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallCFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+BloodCrystalTile_SmallFake.MapEntry: "{$Mods.Redemption.Tiles.BloodCrystalTile_Large.MapEntry}"
+
+BastionLeverTile: {
+	MapEntry: Palanca del Bastión
+	Inspect: No puedes accionar esta palanca tú solo...
+}
+
+DemonForgeTentTile.MapEntry: Carpa del herrero demonio
+DemonShopTentTile.MapEntry: Carpa del mercader demonio
+DemonTailorTentTile.MapEntry: Carpa del artesano demonio
+BoneLeviathanPlushTile.MapEntry: Peluche de Leviatán de hueso
+MoltenGolemPlushTile.MapEntry: Peluche de Gólem fundido
+PocketOpusTile.MapEntry: Opus de bolsillo
+ClayStatuetteTile.MapEntry: Estatuilla de arcilla
+DesertStatuetteTile.MapEntry: Estatuilla desértica
+ObsidianStatuetteTile.MapEntry: Estatuilla de obsidiana
+FisherAutomatonTile.MapEntry: Autómata pescador
+AshWoodBarrelTile.MapEntry: Barril de madera de fresno
+AshWoodBarrelWideTile.MapEntry: Barril de madera de ceniza
+BastionAnvilTile.MapEntry: Yunque del Bastión
+SewingMachineTile.MapEntry: Máquina de coser
+SilverwoodBarrelTile.MapEntry: Barril de madera plateada
+OnyxwoodBarrelTile.MapEntry: Barril de madera de ónice
+EymenGraveTile.MapEntry: Lápida de Eymen
+BloodBeckonerTile.MapEntry: Invocador de sangre
+ScarletSkullTile.MapEntry: Calavera escarlata
+LostSoulBottleTile.MapEntry: Alma perdida embotellada
+ToxicAngelBigTile.MapEntry: Ángel tóxico
+FigurineTile.MapEntry: Figurita
+EvergoldCrateTile.MapEntry: Caja de Evergold
+
+EvergoldChestTile: {
+	MapEntry: Cofre de Evergold
+	MapEntry0: Cofre de Evergold
+	MapEntry1: Cofre de Evergold cerrado
+}
+
+SkeletalRemainsTile_Zealot.MapEntry: "{$Mods.Redemption.Tiles.SkeletonRemainsTile1.MapEntry}"
+GoldenTeapotTile.MapEntry: Tetera dorada
+CyberTechTile.MapEntry: Radio cibernética
+
+BastionPylonTile: {
+	MapEntry: Pilón del Bastión
+	Repair: Reparar: [i/s30:HellstoneBar]
+}
+
+BastionPylonBrokenTile.MapEntry: Pilón del Bastión roto
+SoullessAutomatonCorpseTile.MapEntry: Cadáver de autómata sin almas
+EvergoldPortcullisClose.MapEntry: Rastrillo de Evergold
+EvergoldPortcullisClose_Unlocked.MapEntry: Rastrillo de Evergold
+EvergoldPortcullisOpen.MapEntry: Rastrillo de Evergold
+KeepStardashTabletTile.Inspect: Pulsa dos veces cualquier dirección para realizar una carrera invencible.
+KeepSwordTabletTile.Inspect: Una hoja irrompible capaz de resistir engranajes y sierras.
+EvergoldCogLeverTile.MapEntry: Palanca de engranaje de Evergold
+BewitchedFoxgloveTile.MapEntry: Dedalera hechizada
+BewitchedFoxgloveTileFake.MapEntry: "{$Mods.Redemption.Tiles.BewitchedFoxgloveTile.MapEntry}"
+CrystalMagnoliaTileFake.MapEntry: "{$Mods.Redemption.Tiles.CrystalMagnoliaTile.MapEntry}"
+ForgeAutomatonTile.MapEntry: Autómata de la forja desactivado
+ForgeAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.ForgeAutomatonTile.MapEntry}"
+HeavyAutomatonRemainsTile.Inspect: El espíritu rechaza tu llamada...
+ObsidianTombTile.MapEntry: Tumba de obsidiana

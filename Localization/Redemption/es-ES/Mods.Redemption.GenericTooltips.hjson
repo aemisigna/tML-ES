@@ -1,0 +1,233 @@
+Bonuses: {
+	ChaliceLine: "[i:Redemption/ChaliceIcon]El cáliz tiene algo que decir sobre este objeto"
+	AxeBonus: 3× daño crítico y mayor probabilidad de decapitar enemigos humanoides
+	SlashBonus: Probabilidad de decapitar a enemigos tipo Humanoide, matándolos al instante
+	HammerBonus: Inflige 4x más de daño al blindaje enemigo e ignora su resistencia al retroceso
+	SpearBonus: Penetra a través del blindaje enemigo
+	ClashBonus: Choca contra ataques cortantes hostiles si se sincroniza, otorgando un 'Momento de impacto'
+	ExplodeBonus: Inflige el doble de daño al blindaje enemigo y penetra un poco su defensa
+	ArcaneBonus: Las armas arcanas son muy efectivas contra los Espíritus
+	BloodBonus: La pérdida de sangre enemiga se acumula al golpear, provocando un estallido de daño
+	CelestialBonus: Golpear al enemigo forma estrellas cerca de él; al morir, estas te darán vida y maná
+	EarthBonus: Inflige daño adicional y puede aturdir a enemigos que estén en el suelo
+	FireBonus: Posibilidad de quemar a enemigos inflamables con mayor intensidad
+	HolyBonus: Mayor daño a no muertos y demonios, posibilidad de envolver demonios en llama sagrada
+	IceBonus: Probabilidad de congelar slimes o enemigos mojados y ralentizar enemigos infectados
+	NatureBonus: Genera hojitas que otorgan defensa, al golpear un enemigo que no esté quemándose
+	PoisonBonus: Aumenta el daño a enemigos envenenados
+	PsychicBonus: Ignora el blindaje enemigo
+	ShadowBonus: Enemigos derrotados pueden soltar combustible que incrementa brevemente el daño de armas sombra
+	ThunderBonus: Electrifica e inflige más daño si el objetivo está en el agua o mojado
+	WaterBonus: Mayor daño a demonios y puede electrificar objetivos robóticos
+	WindBonus: Inflige mayor retroceso a objetivos en el aire
+	AccBonus: Total de estadísticas elementales de {0}:
+	DmgIncrease:
+		'''
+"[c/c8c8c8:* {0}% más de daño]"
+		'''
+	ResistIncrease:
+		'''
+"[c/c8c8c8:* {0}% más de resistencia]"
+		'''
+}
+
+DaggerSpiritScale: "{0}% de escala de extracción de espíritus"
+RodOfHarmonyLine: Provoca el estado de caos mientras un jefe de Mod of Redemption está activo
+AuraSentry:
+	'''
+	Invoca un centinela de apoyo
+	Solo puede haber uno activo a la vez
+	'''
+
+ArmorSetBonus: {
+	VanillaArmor: {
+		Resistance: "{0}% más de resistencia elemental contra {1}"
+		Damage: "{0}% más de daño en armas del tipo {1}"
+		SolarCelestial:
+			'''
+Estrellas del bono {0} arden con mayor intensidad, explotando en pequeños estallidos poco después de aparecer.
+Los estallidos infligen daño de {1} basado en la defensa del usuario.
+			'''
+	}
+
+	LivingWood:
+		'''
+		Daño invocador incrementado en 1
+		15% más de daño y resistencia elemental a la {0}
+		'''
+	PetrifiedWood: Reduce los efectos de la Lluvia radiactiva y del agua del Páramo
+	CommonGuardHelm1:
+		'''
+		12% más de velocidad cuerpo a cuerpo
+		Pulsa {0} para plantar una bandera en tu ubicación, otorga beneficios a los aliados cercanos
+		'''
+	CommonGuardHelm2:
+		'''
+		6% menos de daño recibido
+		Pulsa {0} para plantar una bandera en tu ubicación, otorga beneficios a los aliados cercanos
+		'''
+	SoulSoldier: +4 de daño ritual al subir tu Nivel de espíritu
+	PureIron.Bonus:
+		'''
+		20% más de resistencia elemental contra {0}
+		10% más de daño en armas elementales de {1}
+		33% de probabilidad de infligir Puro-frío
+		100% de que las armas hechas con Puro-hierro inflijan Puro-frío
+		'''
+	DragonLead.Bonus:
+		'''
+		20% más de resistencia elemental contra {0}
+		10% más de daño en armas del tipo {1}
+		33% de probabilidad de infligir LlamaDragón
+		100% de que las armas hechas con Dragón-plomo inflijan LlamaDragón
+		'''
+	SkySquires.Bonus:
+		'''
+		Todas las armas a distancia obtienen el elemento {0}
+		8% más de daño elemental y resistencia de {0}
+		'''
+
+	Hardlight: {
+		Support:
+			'''
+			Pulsa {0} para recibir apoyo de la Nave del Matador
+			'''
+		Casque: Invoca un dron que absorbe espíritus de los enemigos cercanos
+		Cowl: Invoca un dron que proporciona un suministro continuo de maná durante 10 segundos
+		Helm: Invoca 2 mini naves espaciales que orbitan alrededor tuyo y disparan láseres cada vez que atacas con un arma cuerpo a cuerpo
+		Hood:
+			'''
+			Invoca 2 drones de misiles y un dron imán
+			Aumenta en 1 tu número máximo de secuaces
+			'''
+		Visor: Hará un bombardeo de misiles desde la NdS, apuntando al enemigo más cercano a la posición del cursor
+	}
+
+	Xenomite.Bonus:
+		'''
+		6% más de daño
+		Aumenta la regeneración de energía si tienes un Paquete de Energía en tu inventario
+		Pulsa {0} para liberar gas tóxico en un radio a tu alrededor, infligiendo Viralidad
+		'''
+	Xenium:
+		'''
+		Regeneración de energía incrementada si un Paquete de Energía está presente en tu inventario
+		Presiona {0} para entrar al [c/BCF160:Modo cañón]:
+		Durante el modo cañón, todas las armas son deshabilitadas y atacar hace disparar granadas apuntables
+		"La explosión de la granada aplica vulnerabilidad al daño a los enemigos y causa daño {2} {1}"
+		'''
+	GraveKeeper:
+		'''
+		Los golpes rituales consecutivos contra un solo enemigo generarán más espíritus
+		Hasta un máximo de 5 golpes consecutivos
+		'''
+	Devilish:
+		'''
+		Los golpes rituales consecutivos crean una fuente de tres bolas de fuego
+		Las bolas de fuego infligen daño de {0} y {1}
+		15% más de daño elemental de {0}
+		'''
+	WanderingSoul:
+		'''
+		Aparecerá una linterna flotante al subir tu Nivel de espíritu
+		Dentro del radio de la linterna, aumenta el daño ritual un 30%
+		Solo puede existir una linterna a la vez, dura 10 segundos con 25 segundos de reutilización
+		'''
+	PlagueSurgeon:
+		'''
+		Hace que los golpes rituales aumenten temporalmente la vida máxima del jugador
+		La capacidad del aumento depende de tu Nivel de espíritu
+		'''
+	Wisp:
+		'''
+		10% más de escala de extracción de espíritus
+		El daño ritual asustará al objetivo
+		Los objetivos asustados sueltan más espíritus al ser golpeados
+		20% más de daño elemental de {0}
+		15% menos de resistencia elemental de {0}
+		'''
+	Blackhole:
+		'''
+		Con un Nivel de espíritu superior a 6, pulsa {0} para drenar todos los Niveles de espíritu y transformarte en un agujero negro invencible
+		El agujero negro aspira espíritus en un radio enorme durante 10 segundos
+		Aumenta el daño ritual y la vida máxima por cada Nivel de espíritu ganado durante el efecto
+		'''
+	Shade:
+		'''
+		12% más de escala de extracción de espíritus
+		Vuelve sin almas a todos los espíritus
+		Los espíritus sin almas tienen una baja probabilidad de enloquecer y volverse almas sombrías agresivas
+		Las almas sombrías aumentan el Medidor de espíritu al golpear enemigos
+		Pulsa {0} para convertir todos los espíritus cercanos en almas sombrías, drenando el Medidor de espíritu hasta agotarlo
+		20% más de resistencia elemental de {1}
+		'''
+	LightningQuartz:
+		'''
+		En combate, un rayo te sobrecargará ocasionalmente durante siete segundos, otorgándote gran velocidad de movimiento y de ataque
+		El rayo te alcanzará antes cuanto menos te muevas
+		Pulsa {0} mientras estés sobrecargado para cargar un rayo y púlsalo de nuevo para lanzarlo, terminando antes el efecto
+		Inflige menos daño cuanto más tiempo lo mantengas antes de lanzarlo, pero el daño se dispara si se lanza en el último segundo
+		10% más de daño elemental de {1}
+		15% más de resistencia elemental de {2}, 100% mientras cargas un rayo
+		Aumenta la regeneración de energía si tienes un Paquete de Energía en tu inventario
+		'''
+	Shinkite:
+		'''
+		Rozar proyectiles invoca hasta cinco Seguidores demoníacos que mejoran pasivamente tus estadísticas
+		Pulsa {0} para que los Seguidores ataquen a los enemigos cercanos
+		Pulsa {0} con cinco Seguidores para sacrificarlos a cambio de una enorme mejora de estadísticas durante varios segundos
+		10% más de daño elemental de {1}
+		20% más de resistencia elemental de {2}
+		'''
+	Vorti:
+		'''
+		Las dos estrellas del Sistema Estelar Vorti orbitan a tu alrededor
+		Pulsa {0} para hacerlas colisionar sobre ti, causando una supernova que devasta y aturde a todos los enemigos en pantalla
+		No puede aturdir a enemigos inmunes al empuje
+		1 minuto de reutilización
+		10% más de daño elemental de {1}
+		10% más de resistencia a todos los elementos
+		'''
+	Hikarite:
+		'''
+		10% más de daño elemental de {1}
+		20% más de resistencia elemental de {2}
+		Pulsa {0} para realizar un Golpe de Égida, conjurando escudos sagrados a tus costados
+		Los escudos sagrados detendrán los ataques entrantes, dañando enemigos y bloqueando proyectiles
+		Al detener 5 veces, serás [c/FFE97F:Bendecido]:
+		Estando Bendecido, pulsa {0} para conjurar una hoja sagrada, reemplazando temporalmente tu arma
+		Mantén ARRIBA y haz clic izquierdo para potenciar la hoja con magia Sagrada y dar un tajo gigante
+		Dura 20 segundos, pero se borrará al usar el tajo Sagrado
+		'''
+	ElderWood:
+		'''
+		Inmune al veneno
+		10% menos de costo del maná, en armas del tipo {0} y {1}
+		su reducción del costo de maná es de un 60%
+		8% más de daño en armas elementales de {0} y {1}
+		12% más de resistencia elemental contra {1} y {0}
+		'''
+	FlockKeeper:
+		'''
+		Invoca un rebaño cada vez mayor de ovejas espirituales
+		Los enemigos marcados serán destrozados con saña por las ovejas, exponiéndolas al daño
+		Pulsa {0} para replegar las ovejas, protegiéndolas y curándolas
+		Las ovejas espirituales solo pueden ser golpeadas por proyectiles
+		10% más de daño elemental de {1}
+		15% más de resistencia elemental de {2}
+		'''
+	BloodThresher:
+		'''
+		Otorga una cola que ataca pasivamente a los enemigos cercanos
+		Pulsa {0} para consumir todo tu Medidor de espíritu, aumentando el poder de la cola en proporción a los niveles consumidos
+		10% más de daño elemental de {1}
+		15% más de resistencia elemental de {1} y {2}
+		'''
+	OmegaOverseer:
+		'''
+		Invoca un dron medusa que recoge espíritus para electrocutar enemigos, infligiendo {0} de daño
+		El Nivel de espíritu aumenta el daño de la descarga
+		Los espíritus recogidos por el dron llenan tu Medidor de espíritu
+		10% más de daño elemental y resistencia de {0}
+		'''
+}

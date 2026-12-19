@@ -1,0 +1,380 @@
+# Hello translater people, some things to mention:
+# In .Cutscene there are things in [] brackets, such as [0.1], [@a], [1] etc.
+# DON'T touch the stuff inside those brackets as they are for either pausing text or triggering an event
+#
+# Some NPCs say words in their own made-up language sometimes, these include Calavia, Spirit Assassion, Spirit Druid, and most Demons
+# You don't have to translate those made-up words (assuming you knew what they meant in the first place)
+#
+# Quite a lot of NPCs use rather obscure older English words, such as "alas", "thus", "thee", "thou", etc.
+# I'm not sure how other languages would interpret them, so you'd probably just convert them to their modern meaning,
+# However, Erhan speaks in a comically over-the-top Old English way, which is part of his character, so if your own language has an equivalent to his speech, I recommend using it
+#
+# We thank you for your dedication.
+
+Emotes: {
+	AdamTownNPCEmote.Command: moradam
+	DaerelTownNPCEmote.Command: mordaerel
+	ForestNymphTownNPCEmote.Command: morforestnymph
+	HappinsTownNPCEmote.Command: morhappins
+	NewbTownNPCEmote.Command: morfool
+	OkvotTownNPCEmote.Command: morokvot
+	TenvonTownNPCEmote.Command: mortenvon
+	ZephosTownNPCEmote.Command: morzephos
+	RagnosTownNPCEmote.Command: morragnos
+}
+
+Currencies: {
+	AntiqueDorulCurrency: doruls antiguos
+	RuneChipCurrency: fichas de runas
+}
+
+GenericTerms: {
+	Words: {
+		Fighting: luchando contra
+		Slaying: asesinando a
+		Herb: Hierba
+	}
+
+	Choice: {
+		Yes: Sí
+		No: No
+		CallDraw: Un empate
+		Continue: Continuar
+		Spare: Perdonar
+		Fight: Luchar
+		Refuse: Negarse
+		Accept: Aceptar
+		Decline: Rechazar
+		Sorry: Lo siento
+	}
+}
+
+Biomes: {
+	WastelandPurityBiome: {
+		DisplayName: Páramo
+		TownNPCDialogueName: el Páramo
+	}
+
+	WastelandSnowBiome: {
+		DisplayName: Páramo nevado
+		TownNPCDialogueName: el Páramo nevado
+	}
+
+	WastelandDesertBiome: {
+		DisplayName: Páramo desértico
+		TownNPCDialogueName: el Páramo desertico
+	}
+
+	WastelandCorruptionBiome: {
+		DisplayName: Páramo corrupto
+		TownNPCDialogueName: el Páramo corrupto
+	}
+
+	WastelandCrimsonBiome: {
+		DisplayName: Páramo carmesí
+		TownNPCDialogueName: el Páramo carmesí
+	}
+
+	LabBiome: {
+		DisplayName: Laboratorio abandonado
+		TownNPCDialogueName: el Laboratorio abandonado
+	}
+
+	SlayerShipBiome: {
+		DisplayName: Crucero estrellado
+		TownNPCDialogueName: Crucero estrellado de Slayer
+	}
+
+	LidenBiome: {
+		DisplayName: Liden
+		TownNPCDialogueName: Liden
+	}
+
+	LidenBiomeAlpha: {
+		DisplayName: El Alfa
+		TownNPCDialogueName: el Alfa
+	}
+
+	LidenBiomeOmega: {
+		DisplayName: El Omega
+		TownNPCDialogueName: el Omega
+	}
+
+	FowlMorningBiome: {
+		DisplayName: Mañana aviar
+		TownNPCDialogueName: la Mañana aviar
+	}
+
+	BlazingBastionBiome: {
+		DisplayName: Bastión flameante
+		TownNPCDialogueName: el Bastión flameante
+	}
+
+	SoullessBiome: {
+		DisplayName: Caverna de los sin almas
+		TownNPCDialogueName: La caverna de los sin almas
+	}
+
+	SpaceBiome: {
+		DisplayName: Espacio profundo
+		TownNPCDialogueName: Espacio profundo
+	}
+
+	RuinedKingdomBiome: {
+		DisplayName: Reino arruinado
+		TownNPCDialogueName: el Reino arruinado
+	}
+
+	TemplarCampBiome: {
+		DisplayName: Campamento Templario
+		TownNPCDialogueName: el Campamento Templario
+	}
+
+	InnerSewerBiome: {
+		DisplayName: Magmaways
+		TownNPCDialogueName: los Magmaways
+	}
+
+	SpiritRealmBiome: {
+		DisplayName: Reino espiritual
+		TownNPCDialogueName: el Reino espiritual
+	}
+}
+
+Prefixes: {
+	CruxHealthTooltip: "{0:+0;-#}% de salud"
+	CruxDefenseTooltip: "{0:+0;-#}% de defensa"
+	SpiritExtractTooltip: "{0:+0;-#}% de extracción de espíritu"
+	HealthyPrefix.DisplayName: Saludable
+	DepressedPrefix.DisplayName: Deprimido
+	CrestfallenPrefix.DisplayName: Abatido
+	DeterminedPrefix.DisplayName: Determinado
+	FrenziedPrefix.DisplayName: Frenético
+	GladPrefix.DisplayName: Alegre
+	GlumPrefix.DisplayName: Sombrío
+	HardyPrefix.DisplayName: Resistente
+	IrkedPrefix.DisplayName: Irritado
+	JovialPrefix.DisplayName: Jovial
+	LoyalPrefix.DisplayName: Leal
+	StalwartPrefix.DisplayName: Firme
+	UnyieldingPrefix.DisplayName: Inquebrantable
+	VexedPrefix.DisplayName: Molesto
+	BlasphemousPrefix.DisplayName: Blasfemo
+	CovertPrefix.DisplayName: Encubierto
+	ForbiddenPrefix.DisplayName: Prohibido
+	OccultPrefix.DisplayName: Oculto
+	RustedPrefix.DisplayName: Oxidado
+	SpectralPrefix.DisplayName: Espectral
+	SpellbindingPrefix.DisplayName: Cautivador
+	StainedPrefix.DisplayName: Manchado
+	VerbotenPrefix.DisplayName: Ilegal
+	BloodthirstyPrefix.DisplayName: Sediento de sangre
+	ChillingPrefix.DisplayName: Helador
+	ClandestinePrefix.DisplayName: Clandestino
+	EtherealPrefix.DisplayName: Étereo
+	ForgottenPrefix.DisplayName: Olvidado
+	HauntingPrefix.DisplayName: Escalofriante
+	ProfanePrefix.DisplayName: Profano
+	ReverentPrefix.DisplayName: Reverente
+	RunicPrefix.DisplayName: Rúnico
+	SacrilegiousPrefix.DisplayName: Sacrílego
+	SinisterPrefix.DisplayName: Siniestro
+	UncannyPrefix.DisplayName: Inquietante
+}
+
+Subworlds: {
+	SoullessSub: {
+		DisplayName: 2.º Plano del Caos
+		LoadingName: ??? - 2.º Plano del Caos
+		LoadingName2: Ryoga - 2.º Plano del Caos
+	}
+
+	SpaceSub.DisplayName: Espacio profundo
+	CSub.DisplayName: Purgatorio
+	Memory: Entrando en un recuerdo...
+
+	MemoryVoices: {
+		0: Huye
+		1: Vete
+		2: Ayúdanos
+		3: Vienen
+		4: No podemos quedarnos aquí
+		5: Debemos irnos ya
+		6: No les hagas daño
+		7: Por favor, no nos hagas daño
+		8: ¿Qué es ese monstruo?
+		9: ¿Cómo se llegó a esto?
+		10: No pude salvarlos
+		11: No pude salvar a nadie
+		12: Todo es tan desesperanzador
+		13: Sálvanos, Archisacerdote
+		14: Sálvanos, oh Ángeles
+		15: Están todos muertos
+	}
+}
+
+DamageClasses: {
+	RitualistClass.DisplayName: daño ritualista
+	RitualistDaggerClass.DisplayName: daño ritualista
+	HikaritePickaxeClass.DisplayName: daño cuerpo a cuerpo
+}
+
+Keybinds: {
+	SpecialAbilityKey.DisplayName: Tecla Habilidad Especial
+	SpiritWalkerKey.DisplayName: Tecla Caminata Espiritual
+	SkipDialogueKey.DisplayName: "[DEBUG] Tecla para saltar diálogo"
+	DashAbilityKey.DisplayName: Tecla de habilidad de carrera
+}
+
+Conditions: {
+	DownedThorn: Tras derrotar a Thorn
+	DownedErhan: Tras derrotar a Erhan
+	DownedADD: Tras derrotar al Dúo de deidades antiguas
+	DownedBehemoth: Tras derrotar al Gigante irradiado
+	DownedBlisterface: Tras derrotar a Caratumor
+	DownedEaglecrestGolem: Tras derrotar al Gólem de Eaglecrest
+	DownedFowlEmperor: Tras derrotar al Emperador aviar
+	DownedFowlMorning: Tras derrotar el evento Mañana aviar
+	DownedJanitor: Tras derrotar a el Conserje
+	DownedKeeper: Tras derrotar a la Custodia
+	DownedMACE: Tras derrotar al Proyecto MACE
+	DownedNebuleus: Tras derrotar a Nebuleus
+	DownedOmega1: Tras derrotar a Omega Cuchilla
+	DownedOmega2: Tras derrotar a Omega Gigapora
+	DownedOmega3: Tras derrotar a Omega Obliterador
+	DownedPZ: Tras derrotar al Paciente cero
+	DownedSeed: Tras derrotar a la Semilla de la infección
+	DownedSkullDigger: Tras derrotar a Skull Digger
+	DownedVolt: Tras derrotar a Protector Volt
+	DownedSlayer: Tras derrotar a King Slayer
+	DownedBuck: Si Empalador Buck es abatido
+	BroughtCat: y tengas un gato
+	IsTBotHead: Mientras llevas una cabeza de T-Bot
+	IsJanitor: Mientras llevas el traje del conserje
+	KeycardGiven: Después de recibir una tarjeta de acceso
+	NukeDropped: Después de crear un páramo
+	NukeDroppedOrDownedMechBossAll: Después de crear un Páramo o poder entrar al laboratorio
+	IsFinlandDay: Mientras sea el Día de la Independencia de Finlandia
+	IsNotFinlandDay: Mientras no sea el Día de la Independencia de Finlandia
+	InMoonlight: Mientras estés a la luz de la luna
+	RepairedByFallen: Reparado por el Caído
+	RepairedByHollowfire: Reparado por Anr'thre
+	RepairedByBuck: Reparado por Buck
+	ForgedByHollowfire: Forjado por Anr'thre
+	ForgedByTemplar: Forjado por Erthel
+	ForgedByCalavia: Forjado por Calavia
+	DownedEarlyGameBossAndMoR: Tras derrotar a cualquier jefe al comenzar
+	DownedEoCOrBoCOrKeeper: Tras derrotar a cualquier jefe de la etapa media del pre-modo Difícil
+	DownedSkeletronOrSeed: Tras derrotar a cualquier jefe de la etapa final del pre-harmode
+	HasSpiritWalker: Después de desbloquear la Caminata espiritual
+	DeadRingerGiven: Después de encontrar la Campana difunta
+	InSoullessCaverns: Mientras estés en la Caverna de los sin almas
+	ForestNymphTrust: Mientras tengas la confianza de la Ninfa
+	OldTophat: Mientras el esqueleto colgado no esté
+	CosmicLocketCutscene: Tras ver a alguien salir del Portal Dorado
+	ElementBookObtained: Después de que el Viajero, te dé el libro
+	ElementBookQuest: Tras mostrar el Libro de bonificaciones completo al Caminante
+	InSavanna: Mientras estés en la Savanna
+	NotInSavanna: Fuera de la Sabana
+	MetJoe: Tras conocer al Espíritu Joe
+	InDeepSpace: En el Espacio Profundo
+	PocketOpusGiven: Tras encontrar el Opus de bolsillo
+	TemplarsLeft: Tras la marcha de los Templarios
+	DownedOmega4: Tras derrotar al Prototipo final
+	DownedDemonSpirit: Tras derrotar al Espíritu demoníaco vengativo
+	DownedSpiritZealot: Tras derrotar al Fanático espiritual
+	DownedBobTheBlob: Tras derrotar a Bob el Blob
+	DownedOrSavedGorbav: Tras matar o salvar al Guardián de la puerta Gor'bav
+	DownedHandyman: Tras caer el Manitas
+	DownedWanderer: Tras reavivar por completo el Árbol espectral
+	DownedTheCoffin: Tras derrotar a El Ataúd
+	DownedTimeshifter: Tras derrotar al Cambiatiempo ryogano
+	FinishedAqueducts: Tras escapar de los Acueductos sin almas
+	DownedTwinfaceSoulless: Tras derrotar por segunda vez al Sin almas de doble cara
+	DownedVV: Tras derrotar al Ventrílocuo del Vacío
+	DownedSpacePaladin: Tras derrotar al Paladín espacial
+	DownedEntombedAutomaton: Tras derrotar al Autómata sepultado
+	DownedPriestAutomaton: Tras derrotar al Autómata de la Iglesia
+	DownedErthel: Tras derrotar a Erthel
+	DownedErthelOrTemplarsLeft: Tras derrotar a Erthel o la marcha de los Templarios
+	NeverTrue: Solo con el brillo
+	AlwaysTrue: Siempre
+}
+
+BossChecklistIntegration: {
+	AbandonedLaboratory: {
+		SpawnInfo: Encuentra el laboratorio abandonado muy por debajo de la superficie y derrota a los tres primeros minijefes que se encuentran en el interior. Es necesario derrotar a todos los jefes mecánicos.
+		EntryName: Laboratorio abandonado
+	}
+
+	AbandonedLaboratory2: {
+		SpawnInfo: Usa la [i:Redemption/Keycard] para acceder a secciones posteriores del laboratorio, proporcionada por un dron después de derrotar al Señor de la Luna. Ten cuidado con lo que te espera más allá.
+		EntryName: Revisita al Laboratorio abandonado
+	}
+
+	FowlMorning: {
+		SpawnInfo: Usa el [i:Redemption/FowlWarHorn] antes del mediodía.
+		EntryName: Mañana aviar
+	}
+
+	HikariteAmbush: {
+		SpawnInfo: Acepta la 2.ª misión de Eymen o de Noza.
+		EntryName: Emboscada de Hikarite
+	}
+
+	Raveyard: {
+		SpawnInfo: Usa un [i:Redemption/SpookyPopper] antes de medianoche. Ocurre de forma natural la 6.ª noche. Después, tiene 1/8 de probabilidad de ocurrir una vez cada 3 noches, a partir de la 10.ª noche. Deja de ocurrir en Hardmode.
+		EntryName: Camposanto
+	}
+}
+
+Origins: {
+	Ritualist: {
+		DisplayName: Cultista
+		Flavor: Un ermitaño devoto que empuña el poder del alma y el espíritu
+		Description: Comienza con un conjunto completo de Soldado de almas, una daga desgastada y una urna de almas.
+	}
+
+	SkySquire: {
+		DisplayName: Escudero del cielo
+		Flavor: Un soldado del sur de Ithon que tropezó con una puerta dorada. Pronto descubrío que no había forma de regresar.
+		Description: Comienza con el conjunto completo del escudero del cielo y una nube en botella sobre una isla flotante con una entrada dorada.
+	}
+
+	SpiritWalker: {
+		DisplayName: Caminante espiritual
+		Flavor: Echa un vistazo al reino de la plenitud, y seguro encontrarás amigos.
+		Description: Comienza con 80 de salud máxima, una capa de invisibilidad, una carta crux, un paquete de cartas crux, 50 almas perdidas, 25 antorchas de hueso y la habilidad de caminante espiritual en un portal subterráneo.
+	}
+
+	Madman: {
+		DisplayName: Hombre loco
+		Flavor: Despiertas de tu tumba, en un mundo desconocido.
+		Description: Comienza con 60 de vida máxima, un casco del atardecer, una linterna desgastada, una zweihander, herramientas de acero grave y 20 doruls antiguos dentro de una tumba gáthica.
+	}
+
+	FacilityGuard: {
+		DisplayName: Guardía de instalación
+		Flavor: '''"¡Oh, genial! ¿A dónde me envió la criatura ESTA vez?"'''
+		Description: Comienza con 120 de vida máxima, sin maná, sin herramientas, el conjunto completo de guardía de instalación, 3 pistolas improvisadas, un GPS, un localizador de brotes, 3 balas de plata y 99 cadenas.
+	}
+}
+
+Achievements: {
+	FowlEmperorKilled: {
+		FriendlyName: ¡Su Plumestad!
+		Description: Destrona al Emperador aviar, el pomposo patriarca de la volatería.
+	}
+
+	OSKilled: {
+		FriendlyName: Fin del Ocaso
+		Description: Derrota al 4.º Prototipo Omega.
+	}
+}
+
+InfoDisplays: {
+	LifeRegenInfoDisplay: {
+		DisplayName: Regeneración de vida por segundo
+		LifeRegenText: "{0} de regeneración de vida por segundo"
+	}
+}

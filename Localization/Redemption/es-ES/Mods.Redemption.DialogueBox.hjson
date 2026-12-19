@@ -1,0 +1,733 @@
+Cycle: Ciclo de Opciones
+CycleD: Ciclo de Diálogo
+Quest: Misión
+CancelQuest: Cancelar misión
+New: Nuevo Diálogo Disponible
+EnterGateway: Entrar al Portal
+Who: ¿Quién eres?
+Talk: Hablar
+Crux: Solicitar Crux
+AboutYou: ¿Sobre ti?
+Back: Atrás
+HomeRequirements: Requisitos para el hogar
+RevivialPotion: Usar poción de reunión
+RequestCruxDescription: Revelado Caminando Espiritualmente
+Offer: Ofrecer {0}
+Read: Leer {0}
+Fight: Luchar
+Rematch: Revancha
+Continue: Continuar
+What: ¿Qué?
+AcceptTask: Aceptar tarea
+Exchange: Intercambiar
+Hire: Contratar
+HireExtra: Contratar extra (300 fichas de runas)
+HireDemonDesc: Este demonio se unirá a tu emboscada contra los Templarios
+Hired: Contratado
+Count: " ({0}/{1})"
+BeginAmbush: Iniciar emboscada
+NoEnoughTemplars:
+	'''
+	No hay suficientes templarios para empezar.
+	Nuevos templarios llegarán por la mañana.
+	'''
+BeginDefense: Iniciar defensa
+Farewell: Adiós
+OfferHome: Ofrecer hogar
+OfferHomeDesc: Permite que esta persona se mude a una de tus casas.
+AcceptGift: Aceptar regalo
+Attune: Sintonizar {0}
+AttuneClear: Borrar sintonía
+RaidWarning: Aviso de incursión
+
+Advice: {
+	CatergoryEncounters: Encuentros
+	CatergoryLocations: Lugares
+	CatergoryElements: Elementos
+	CatergoryTips: Consejos aleatorios
+	UGPortal: Portal Subterráneo
+	ForestNymph: Ninfa del Bosque
+	UkkoEye: El enigma del ojo
+	EaglecrestGolem: Roca extraña
+	Androids: Androides errantes
+	StarSerpent: Serpientes estelares
+	Eymen: Campamento Templario
+	Noza: El Inframundo
+	FoolLeft: La desaparición del Necio
+	Elements: Fundamentos elementales
+	Insects: Insectos geniales
+	Invisibility: Invisibilidad
+	GuardPoints: Blindaje
+	DirtyWound: Herida Sucia
+	Fool: Debajo del portal
+	Chalice: Fragmentos de cáliz
+	Spirits: Dañando a los Espíritus
+	Undead: Dañando a los No-Vivos
+	Slimes: Dañando a los Slimes
+	Erhan: Pergamino demoníaco
+	DemonFort: Fuerte demoníaco
+}
+
+Daerel: {
+	Stay1: Siéntete libre de quedarte aquí
+	Stay2: ¿Quién eres?
+	Advice: Consejo
+	TheFool: Sobre el Necio
+
+	Bow: {
+		Name: Tensar arco (10 de plata)
+		Description: Otorga mayor daño con arco y velocidad de flecha durante 6 minutos
+	}
+
+	Poison: {
+		Name: Envenenar arma (25 de plata)
+		Description: Impregna los ataques cuerpo a cuerpo y de látigo con veneno durante 10 minutos.
+	}
+}
+
+Zephos: {
+	Stay1: Siéntete libre de quedarte aquí
+	Stay2: ¿Quién eres?
+	Advice: Consejo
+
+	Sharpen: {
+		Name: Afilar (5 de plata)
+		Description: Otorga penetración de armadura a las armas cuerpo a cuerpo por 10 minutos
+	}
+
+	Sharpen2: {
+		Name: Afilar II (25 de plata)
+		Description: Otorga una penetración de armadura pesada a las armas cuerpo a cuerpo por 10 minutos
+	}
+
+	Sharpen3: {
+		Name: Afilar III (1 de oro)
+		Description: Otorga una penetración extrema de armadura a las armas cuerpo a cuerpo por 10 minutos
+	}
+
+	ShineArmor: {
+		Name: Pulir Armadura (15 de plata)
+		Description: Aumenta la defensa en 4 durante 10 minutos
+	}
+
+	ShineArmor2: {
+		Name: Pulir armadura II (80 de plata)
+		Description: Aumenta la defensa en 8 durante 10 minutos
+	}
+
+	ShineArmor3: {
+		Name: Pulir armadura III (3 de oro)
+		Description: Aumenta la defensa en 16 durante 10 minutos
+	}
+}
+
+SpiritWalkerMan: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	B0: ¿Caminando Espiritualmente?
+	C0: ¿Campana difunta?
+	C1: ¿Para qué se utiliza la Campana difunta?
+	Tophat: Solicitar el Crux del Viejo sombrero
+}
+
+SpiritNiricLady: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Nuevo reino?
+	B0: ¿Tu cadáver?
+	A2: ¿Nirin?
+	A3: ¿Desastre?
+	C0: Reino arruinado
+	C1: Dylith y Gareth
+	Offer: Ofrecer 6 Diamantes
+	7A: Usar baratija vacía
+	7B: ¿Otras ideas?
+	7C: Aceptar tarea
+}
+
+SpiritGathicMan: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Ruinas antiguas?
+	A2: ¿Dios de la Decadencia?
+	A3: ¿Falsos Dioses?
+	B0: ¿Campana difunta?
+	C0: ¿Skull Digger?
+	C1: ¿Cómo murió?
+	C2: La misión del Cavacráneos
+	C3: El Cavacráneos se ha ido
+	Offer: Ofrecer Hacha de Batalla de Acero Grave
+}
+
+SpiritDruid: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿De dónde eres?
+	A2: ¿Thamor?
+	A3: ¿Cómo llegaste aquí?
+	Offer: Ofrecer Don de la naturaleza
+}
+
+SpiritCommonGuard: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	B0: ¿Anglon?
+	A1: ¿Ricusa?
+	A2: ¿Demonios?
+	C0: ¿El hermano de Ragnos?
+	D0: ¿Bor'othan?
+	D1: Ha regresado
+	D2: El descubrimiento de los Templarios
+	Offer: Ofrecer Alabarda del Noble
+}
+
+SpiritAssassin: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	What: ¿Qué?
+	B0: ¿Gathuram?
+	A1: ¿Gothrione?
+	A2: ¿Demonio?
+	C0: ¿Bor'othan?
+	C1: Ha regresado
+	Offer: Ofrecer 3 Flores crepusculares
+}
+
+Fallen: {
+	Repair: {
+		Name: Reparar fragmentos
+		Description:
+			'''
+			Repara una combinación específica de fragmentos,
+			las armas resultantes nunca tendrán un prefijo negativo.
+			'''
+	}
+
+	CopyCruxCard: {
+		Name: Carta Crux espejo
+		Description:
+			'''
+			Da una copia de la Carta Crux que sostienes en la mano.
+			Los Caídos necesitarán una Carta Crux vacía para esto.
+			'''
+	}
+
+	Eye: ¿Origen del Ojo?
+}
+
+TBot: {
+	FloppyDisc.Description: Adam decodificará el disquete que tienes en la mano.
+	StrangeVoice: ¿Voz extraña?
+}
+
+SkullDigger: {
+	Give: Dar Anillo de Bodas
+	A0: ¿Qué tal?
+	A0B: Ubicación de Octavia
+	A1: Sí, puedes encontrarla
+	B0: No, es demasiado peligroso
+	A0C: La libertad de Octavia
+}
+
+ForestNymph: {
+	1: Ofrecer Bolsa de hierbas
+	2: Ofrecer Flor mística Anglónica
+	3: ¿Hogar?
+	4: Ofrecer construir una casa
+	5: ¿Cómo está tu casa?
+	Talk: Hablar
+	Trade: Intercambiar
+	Blessing: Bendición natural
+	Follow: Sigueme
+	SFollow: Deja de seguir
+	DHair: Decorar cabello
+	SHair: Estilizar cabello
+}
+
+Calavia: {
+	1: ¿Asistencia?
+	2: ¿Quieres regresar?
+	2Alt: ¿Por qué entraste?
+	3: ¿Quieres regresar?
+	4: Solo sé lo mismo que tú
+	4Alt: Nada en absoluto
+	5: ¿Qué harás?
+	6: ¿Puedo ayudarte con algo?
+	6Alt: Buena suerte con eso
+	7: ¿Qué necesitas?
+	7Alt: Me niego
+	8: Ofreceré ayuda
+	9: Adiós
+	9Alt: No te vayas aún
+	Ready: ¿Te sientes preparada?
+	Require: Requisitos
+	Alloy: Ofrecer 6 de Aleación Puro-hierro
+	AntiqueHelmet: Ofrecer Casco Antiguo del Reino de Hierro
+	Helmet: Ofrecer Casco del Reino de Hierro
+	Furnace: ¿Crio-Horno Gáthico?
+	Forge: Forjar
+	10: ¿Espíritu cautivo?
+	11: Explícate
+	Crux: Solicitar el Crux de Kyretha
+
+	Leave: {
+		Name: Estas lista para irte
+		Description:
+			'''
+			Decirle a Calavia que está lista para irse através del portal para llegar a casa.
+			Una vez dicho, no regresará.
+			'''
+	}
+}
+
+KS3: {
+	A0: ¿Por qué estás aquí?
+	A1: ¿Nave espacial estrellada?
+	Offer: Ofrecer uranio
+	1: ¿Eres humano?
+	2: ¿Salón de los Héroes?
+	3: ¿Laboratorio abandonado?
+	4: ¿Epidotra?
+	5: ¿El mundo natal de Adam?
+	6: Registros de datos
+}
+
+Volt: {
+	1: ¿Quién eres?
+	2: ¿Qué haces aquí?
+	3: ¿Compañeros de trabajo?
+	4: Otros T-Bots
+	5: ¿Los Alfa?
+	6: Adam
+	7: Grupo letal
+	8: ¿El Humano?
+	9: ¿Carroñeros?
+	10: ¿Girus?
+	11: ¿Por qué seguir a Girus?
+	12: ¿"Los desafortunados"?
+	13: ¿Quién te creó?
+	14: ¿Cómo te liberó Girus?
+	15: Este lugar
+	16: ¿Por qué tantos infectados?
+	17: El Conserje
+	18: Proyecto MACE
+	19: ¿Fondo del laboratorio?
+	20: ¡Desafiar!
+}
+
+Janitor: {
+	A0: ¿Qué tal?
+	A1: ¿Otros T-Bots?
+	B0: ¿Protector Volt?
+	C0: ¿Proyecto MACE?
+	D0: "{$Mods.Redemption.DialogueBox.Volt.19}"
+	E0: "{$Mods.Redemption.DialogueBox.Volt.10}"
+}
+
+Nebuleus: {
+	A0: ¿Por qué estás aquí?
+	A1: ¿Reconoces las estatuas?
+	B0: ¿Estatua del caballero?
+	B1: ¿Estatua del robot?
+	B2: ¿Estatua rota?
+	B3: ¿Estatua sin cabeza?
+	C0: ¿Sientes que te observan?
+	Look: Mirar a través de la estatua
+	D0: ¿Caballero Sagrado?
+	E0: ¿Tu pasado?
+	E1: ¿Por qué se fundaron los Héroes?
+	E2: ¿Bor'othan?
+	E3: Ha regresado
+	E4: El descubrimiento de los Templarios
+	E5: Noza lo confirmó
+	E6: ¿Qué harás?
+}
+
+SpiritJoe: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Cómo moriste?
+	A2: ¿Portal?
+	B0: ¿De dónde eras?
+	C0: ¿Tu amigo?
+	D0: ¿Esqueletos?
+	D1: ¿Por qué sacrificarte?
+}
+
+GarethGhost: {
+	A0: ¿Qué es este lugar?
+	A1: ¿Qué son los cristales rojos?
+	A2: ¿La Monstruosidad?
+	B0: ¿Quién es el Archisacerdote?
+	C0: ¿Dylith?
+	C1: ¿Hablar con Dylith?
+	C2: El mensaje de Dylith
+}
+
+Alrok: {
+	Take: Tomar la hoja
+	A0: ¿Tu espada?
+	B0: ¿Este reino?
+	B1: ¿Cavernas de los sin almas?
+	C0: ¿Cristales de sangre?
+	D0: ¿El Rey?
+	D1: ¿Encarcelamiento?
+	D2: ¿Fue a propósito?
+	Challenge: ¡Desafiar!
+}
+
+DemonSpirit: {
+	Offer: Ofrecer 5 Almas de la noche
+	OfferService: Ofrecer servicio
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Cómo moriste?
+	B0: ¿Noza?
+	C0: ¿Bastión flameante?
+	C1: ¿Tarea?
+	C2: Aceptar tarea
+	C3: Cofre en el Bastión
+	Present: Presentar el Matadioses
+	WhatIsIt: ¿Qué pasa?
+	SkivixsProtest: La protesta de Skivix
+	Skivix: ¿Skivix?
+}
+
+CloakedSpectre: {
+	Offer: Ofrecer Cartas Crux
+	Hint: Pistas
+	Hint0: Dúo esquelético
+	Hint1: Soldados anglónicos
+	Hint2: Soldados gáthicos
+	Hint3: Trío de asesinos
+	Hint4: Duelista elegante
+}
+
+SpiritAutomaton: {
+	0: ¿Buscas a alguien?
+	1: No lo sé
+	2: Puedo con ello
+	A0: ¿Ryoga?
+	A1: ¿La ruina del reino?
+	A2: ¿Las minas?
+	B0: ¿Tu cadáver?
+	B1: ¿Autómatas?
+	C0: ¿Adónde ir?
+	C1: ¿Entrada de la Fortaleza?
+	D0: ¿Tu recuerdo?
+	D1: ¿Tu mitad humana?
+	Quest: Entrar en el recuerdo
+	Replay: Repetir recuerdo
+}
+
+MurotanSpirit: {
+	QuestFinished: Tu espada descansa con Ulryth
+	A0: ¿Quién eres?
+	A1: ¿Por qué te quedaste?
+	B0: ¿Este reino?
+	B1: ¿Qué pasó?
+	C0: ¿Propósito de la Fortaleza?
+	D0: ¿Rey Gareth?
+	E0: ¿Cavernas de los sin almas?
+	F0: ¿Ulryth?
+}
+
+SpiritRyoganLady: {
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Capilla de la Fortaleza?
+	A2: ¿El Archisacerdote?
+	B0: ¿Este reino?
+	B0B: ¿Tras la ruina?
+	C0: ¿Ángeles?
+	C1: ¿Nos hemos visto antes?
+	C2: ¿Petición?
+}
+
+Ragnos: {
+	A: '''"¿Buscas a alguien?"'''
+	B: "¿El amigo de {0}?"
+	C: No lo he visto
+	D: Adiós
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿Stillgarde?
+	A2: ¿Sr. Caballero?
+	A3: ¿El Credo?
+	B0: ¿Tu ambición?
+	B1: ¿Caballero Real?
+	B2: ¿Asteria?
+	C0: ¿Encontraste a Dylith?
+	Guess: Sugerir persona desaparecida
+	GuessPerson: El {0}
+	LostKey: Perdí la llave
+	GrabKey: Coger llave de anciano
+	Present: Presentar Euri
+	Hire: Solicitar servicio
+	RefuseService: Rechazar servicio
+}
+
+SpiritZealot: {
+	A0: ¿Qué hiciste?
+	A1: ¿Caballero Sagrado?
+	B0: ¿Erhan?
+	C0: ¿Por qué robar una reliquia?
+	Blessing: Bendición
+	Offer: Ofrecer 5 Almas de la luz
+}
+
+Buck: {
+	A0: ¿Quién eres?
+	A1: ¿Estas ruinas?
+	A2: '''"¿Actividad demoníaca?"'''
+	B0: ¿Cuándo llegarán?
+	C0: ¿Puedo construir aquí?
+	Status: ¿Cómo va el servicio?
+	RecallDescription: Permite que Buck vuelva a su posición sentada.
+}
+
+Skivix: {
+	1: ¿Quién eres?
+	1A0: ¿Qué estás preparando?
+	1B0: Me iré
+	1C0: Haz que me vaya
+	1A1: ¿Cuánto llevas removiendo?
+	1B1: ":("
+	1A2: ¡¿QUÉ?!
+	2: '''"¿Alguien especial?"'''
+	2A0: ¿Quién es tu ex?
+	2B0: ¿Quién es el demonio?
+	2C0: Vale
+	2A1: ¿El Espíritu demoníaco?
+	2B1: Parecía un villano
+	2C1: Vale
+	2A2: Aceptar
+	2B2: Rechazar
+	3: ¿El cartel de fuera?
+	4: ¿Puedo ayudar?
+	5: ¿Qué tal?
+	5A0: ¡Qué terrible!
+	5B0: Qué mal
+	5C0: Bueno, vale
+	5A1: Veré a quién puedo encontrar
+	5B1: No, gracias
+	DemonSpirit: ¿Espíritu demoníaco?
+	RecallDescription: Permite que Skivix vuelva a su cabaña.
+}
+
+TemplarSmith: {
+	Smith: Herrero
+	A0: ¿Qué haces?
+	A1: ¿Por qué no peleas?
+	A2: ¿Odias a los demonios?
+	B0: ¿Los Templarios?
+	C0: El Sacerdote
+	D0: Eymen
+	EymenPriestCondition: Se desbloquea tras jurar lealtad a Eymen
+	RequestTemplars: Solicitar Templarios
+}
+
+TemplarPriest: {
+	WhyHere: ¿Por qué estás aquí?
+	WhyYou: ¿Por qué tú?
+	Problem: ¿Cuál es el problema?
+	Grace: ¿La Gracia?
+	Bless: Bendíceme
+	BlessB: Bendición
+	Quest: ¿Templarios desaparecidos?
+	Brave: Fuiste valiente
+}
+
+TemplarChef: {
+	A0: '''"¿Fanáticos frenéticos?"'''
+	A1: ¿Cuál es su objetivo?
+	A1B: ¿Cuál era su objetivo?
+	B0: Tú mismo
+	B1: ¿Por qué estás aquí?
+	C0: ¿Por qué te quedas?
+	Cook: Ofrecer ayuda
+	Cook2: Pedidos listos
+	Cook3: Empezar preparación de comida
+}
+
+AnglonicTemplar: {
+	AskFood: ¿Tu comida?
+	GiveFood: Dar comida
+	AssignDefender: Asignar a defensor
+	AssignMiner: Asignar a minero
+	AssignDefenderDesc: Este templario se centrará en luchar contigo
+	AssignMinerDesc: Este templario se centrará en minar el fragmento
+	Quest: Empezar a minar
+}
+
+Eymen: {
+	Hello: ¿Hola?
+	IAm: Lo soy
+	IAmNot: No lo soy
+	ItWas: Lo fue
+	ItWasNot: No lo fue
+	Sorry: Lo siento
+	Accept: Jurar lealtad
+	Forgot: Lo olvidé
+	Lost: Lo perdí
+	Raid: Empezar incursión
+	A0: ¿El plan de los demonios?
+	B0: Me gustan los demonios
+	B1: ¿Los matarás?
+	C0: ¿Puedes perdonarlos?
+}
+
+EymenGrave: Combatir al Eco de Eymen
+TimeMotherStatue: Combatir de nuevo al Necio
+
+ElderBalvath: {
+	Open: Abrir la puerta
+	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+	A1: ¿No sabes anglic?
+	A2: ¿Cómo te tratan?
+	A3: ¿Quieres aprender anglic?
+	B0: Hora de la incursión
+	B1: Vas a morir
+	B2: No necesitas morir
+	B3: Huye y vive
+	BDesc: Se revela tras saber cuándo atacarán los Templarios.
+}
+
+DemonBartender: {
+	BuyDrink: Comprar bebida ({0} fichas de runas)
+
+	Whiskey: {
+		A0: ¿Noza?
+		A1: ¿Demonios macizos de adorno?
+		A2: El gorila de la puerta
+		A3: ¿Iglesia de las Cenizas?
+		B0: ¿Quién es tu alma gemela?
+		C0: ¿Por qué no te vas?
+	}
+
+	Viv: {
+		A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
+		A1: ¿Compañeros de trabajo?
+		A2: ¿Noza como jefa?
+		A3: ¿Whiskey?
+		B0: ¿Quién es tu alma gemela?
+	}
+}
+
+BalvathBouncer: {
+	Request: Solicitar acceso
+	LostBauble: Perdí la baratija
+	A0: ¿Hablas anglónico?
+	A1: ¿Por qué le importa a Noza?
+	B0: ¿Qué opinas de Thoth'toz?
+	C0: ¿Quién es tu alma gemela?
+	C0B: Le gustas a la camarera
+
+	Thothtoz: {
+		A0: Charlar de cosas triviales
+		B0: ¿Estafador demonio?
+		C0: ¿Quién es tu alma gemela?
+	}
+}
+
+Noza: {
+	Accept: Aceptar oferta
+	Forgot: Lo olvidé
+	Lost: Lo perdí
+	KilledGatekeeper: Maté al guardián de la puerta
+	CageA0: ¿Por qué no escapas?
+}
+
+ShadyDemon: {
+	A0: ¿Thoth'toz?
+	A1: ¿Qué haces con tus fichas?
+	B0: ¿Tus "clientes"?
+	C0: ¿Cómo es el Demonhollow?
+	C1: ¿Iglesia de las Cenizas?
+	D0: Z?
+	D1: ¿Qué significa?
+	D2: ¿Quién es tu alma gemela?
+}
+
+DemonDealer: {
+	Chips: Obtener 10 runas {0}
+	Chips2: Obtener 100 runas {0}
+	Chips3: Obtener 1000 runas {0}
+	ChipsPrice: (1 de oro)
+	Chips2Price: (10 de oro)
+	Chips3Price: (1 de platino)
+	ChipsFree: (¡Gratis!)
+	ChipsCap: Reposición de runas en {0} día(s)
+	Blackjack: Jugar al blackjack
+}
+
+SpiritTemplar: {
+	A0: ¿Qué pasó?
+	A1: ¿Desbarajuste divino?
+}
+
+Dylith: {
+	VaultInfo: ¿Algo que mostrarme?
+	Gareth0: ¿Hablar con Gareth?
+	Gareth1: ¿Mensaje para Gareth?
+	Nirin: ¿Nirin?
+}
+
+DemonYapper.SeekRepentance: Busco el arrepentimiento
+
+HollowfireSmith: {
+	A0: ¿De dónde eres?
+	A1: ¿Te quedaste atrás?
+	A2: ¿No eres un herrero?
+	B0: ¿Qué eres?
+	B1: ¿Eres un demonio?
+	B2: ¿Qué haces aquí?
+
+	ForgeDeco: {
+		Default: Forjar mobiliario
+		Chandelier: Forjar candelabro (250 fichas de runas)
+		Throne: Forjar trono (8000 fichas de runas)
+		Desc:
+			'''
+			Mejora el siguiente mobiliario de tu inventario:
+			- [i:Redemption/GiantGoldenChandelier]
+			- [i:355]
+			'''
+	}
+}
+
+DemonShopkeeper: {
+	A0: Tejido
+	A1: Peluches
+	B0: ¿Por qué estás aquí?
+	B1: ¿Viv?
+	B2: Z?
+	C0: Proselitista
+	C1: Noza
+	C2: Los gorilas
+	C3: ¿Quién es tu alma gemela?
+}
+
+SmokerDemon: {
+	A0: ¿Quién eres?
+	A1: "{$Mods.Redemption.DialogueBox.Quest}"
+	A2: ¿Sí?
+	A3: ¿Quién es tu al-
+	B0: ¿Sigues aquí?
+	B1: ¿Quién eres tú en realidad?
+	B2: ¿Te gustan estos?
+}
+
+Puppetina: {
+	A0: Tu libertad
+	A1: ¿Qué opinas del Ventrílocuo?
+	A2: ¿Te gustaba el Ventrílocuo?
+	A3: ¿Te gustaba ser actor?
+}
+
+VV: {
+	A0: Eran actores contra su voluntad
+	A1: '''"¿Hombre en el espejo?"'''
+	A2: No puedes forzar la felicidad
+	A3: Hay mejores maneras
+	B0: Los sentimientos de Puppetina
+}
+
+RyoganTimeshifter: {
+	A0: ¿Quién eres tú en realidad?
+	B0: ¿Sierras circulares en la Fortaleza?
+	B1: ¡¿Las probaba en sí mismo?!
+	C0: Autómatas de la Fortaleza
+	C1: Me atacaron
+	D0: ¿Hablar con Dylith?
+}

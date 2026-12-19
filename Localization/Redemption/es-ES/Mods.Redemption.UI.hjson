@@ -1,0 +1,499 @@
+Choice: {
+	MyPlayer: Abre el inventario para hacer tu elección
+	OtherPlayer: "{0} debe tomar una decisión"
+}
+
+Chalice: {
+	Name: Cáliz de Alineación
+	Alignment: Alineación
+	GoodRoute: "[c/bbf160:Ruta buena]"
+	BadRoute: "[c/ff5533:Ruta mala]"
+	AntiGoodRoute: "[c/927AFF:Ruta buena caída]"
+	AntiBadRoute: "[c/FFC83F:Ruta mala redimida]"
+	ItemInterested: "[c/ffea9b:Hay algo que decir sobre el objeto que tienes en tus manos]"
+	GGInterested: "[c/ffea9b:El Cáliz tiene algo que decir sobre este lugar]"
+	HeartOfThorns:
+		'''
+		Un fragmento de plaga del bosque de Faywood, maldito por un poder ancestral.
+		Derrotar a lo que esto pueda atraer sin duda hará el bien.
+		'''
+	HeartOfThorns2: La plaga debería apaciguarse con la muerte de este desafortunado guardián.
+	DemonScroll:
+		'''
+		Un pergamino prohibido, usado para invocar grandes terrores demoníacos a la tierra.
+		Son cosas arriesgadas, no te dejes tentar por ellas; a menos que desees el camino del pecado.
+		'''
+	DemonScroll2: Intentando invocar a un demonio y {0} un sacerdote... ¿Estás bien de la cabeza?
+	WeddingRing: Una no muerta... Algo me dice que aún no ha salido de su miseria.
+	WeddingRing2: Una parte del espíritu de la amante permanece en este anillo. Tal vez algún protector pueda encontrar consuelo al conservarlo.
+	SorrowfulEssence:
+		'''
+		El protector de Octavia te está buscando. Un conflicto será inevitable.
+		Sin embargo, tal vez esto pueda traer una oportunidad para un final cortés.
+		'''
+	AbandonedTeddy: Un osito de peluche roto, portador de paz para los caídos en desgracia.
+	CyberTech:
+		'''
+		Un transmisor de señales a uno de los Héroes de la Edad Dorada.
+		Te lo advierto, tiene un temperamento bastante corto.
+		'''
+	SlayerShipEngine:
+		'''
+		Aunque sea algo pequeño, esto demuestra tu voluntad de ayudar.
+		Estoy seguro de que King Slayer lo apreciará.
+		'''
+	MemoryChip:
+		'''
+		A primera vista, parece un regalo inútil para alguien como tú.
+		Y aunque sea cierto, no dudo de que esto pueda jugar un papel crucial en el futuro.
+		'''
+	AnglonicMysticBlossom:
+		'''
+		Una belleza de la naturaleza, a menudo regalada a quienes desean bendiciones eternas.
+		Quizás algún día encuentres a una amiga digna para regalarle esto.
+		'''
+	KingsOakStaff:
+		'''
+		Un bastón que llama a las criaturas de la Naturaleza.
+		No te dejes perturbar por su espíritu verboso, pues incluso pueden convencer a cierta criatura de tu amistad.
+		'''
+	NebSummon: Esto hará aproximar a un observador silencioso para poner a prueba tu fuerza.
+	NebSummon2:
+		'''
+		 Su pasado es un misterio,
+		 Sin embargo, en mi alma sé la importancia de su papel en la protección de este mundo.
+		 Basándome en tus acciones pasadas, preveo un futuro terrible.
+		'''
+	NebSummon3: ... Ahora lo veo.
+	A0: Eres verdaderamente neutral...
+	A1N: Has hecho daño, pero aún no hay nada que no pueda ser perdonado...
+	A1: Lo has hecho bien hasta ahora...
+	A2: Estás eligiendo un camino honrado.
+	A2N: Ten cuidado, te estás desviando del camino del bien...
+	A3N: Si continúas por este camino, la justicia te aguardará.
+	A3: Estoy orgulloso de ti por mantener viva la luz que llevas dentro...
+	A4N: Estás siguiendo un camino verdaderamente peligroso
+	A4: Venciendo el mal del mundo... Realmente eres alguien especial.
+	A5N: Ya no puedes regresar...
+	A5: La luz brilla dentro de ti, pero estoy seguro de que que aún te esperan enemigos más peligrosos...
+	A6N: Ya no hay redención para ti...
+	A6: Eres el héroe que este mundo necesitaba...
+	AFallen0: Te estás desviando de la luz...
+	AFallen1: Quizá te juzgué mal...
+	AFallen2:
+		'''
+		Qué lejos has caído de la Gracia...
+		Cuando llegue el momento decisivo, ¿qué elección harás de verdad?
+		'''
+	ARedeemed0: Un pecador que busca una nueva luz...
+	ARedeemed1: No puedes deshacer el pasado, así que sigue buscando un futuro más brillante...
+	ARedeemed2:
+		'''
+		Caíste en un pozo oscuro, y ahora trepas por las paredes de tus pecados...
+		Cuando llegue el momento decisivo, ¿qué elección harás de verdad?
+		'''
+	ADDDefeat: Se desconoce cómo gobernaron estas deidades olvidadas, así que no puedo juzgar su derrota..
+	FowlDefeat: ... ¿Qué?
+	KeeperSave: Te has redimido, Octavia puede descansar en pa-
+	KS3Spared: Es un alivio que lo hayas dejado ser...
+	KS3Defeat:
+		'''
+		Indudablemente, te has dado a conocer ante los Héroes.
+		Para bien o para mal.
+		'''
+	KS3Choice: Yo lo dejaría en paz, si fuera tú.
+	NebChoice: No vayas por el camino que buscas, por favor.
+	NebDefeat: Créeme, cuando te digo esto, te has cavado a ti mismo en un agujero de 1000 metros.
+	ForestNymphHoused: A veces son los pequeños actos de bondad los que cuentan.
+	TreebarkFelled: Acabar con estas dríadas en extinción no es algo que apruebe.
+	EaglecrestDefeat: ¿Piedras vivas? Nunca había visto eso antes.
+	SkullDiggerDefeat: Una conclusión triste para este protector y amada, pero ¿quizás haya otra manera?...
+	CalaviaChoice: Ella desea que la perdonen.
+	CalaviaKilled: Qué despiadado...
+	AutomatonDefeat: Un artefacto viviente fuera de control. Quién sabe hace cuánto fue activado por última vez.
+	AlrokDefeat: La historia de este caballero fue tendenciosa, pero su hoja te será de utilidad.
+	DemonSpiritJoined: Los tratos con demonios son un negocio arriesgado.
+	WardenDefeat:
+		'''
+		Él, como todos los sin almas, no puede desaparecer realmente por medios convencionales.
+		Siento una profunda desolación en su interior.
+		'''
+	WardenSave: Que Octavia y Edwin descansen en paz sin ser molestados...
+	SkivixQuest: Actuaste con amabilidad, ¿pero con un demonio, de entre todos? No estoy seguro de mi juicio sobre esto...
+	DemonSpiritHappy:
+		'''
+		El concepto de un demonio de buen corazón se me escapa,
+		pero no puedo ignorar tus actos amables hacia ellos.
+		'''
+	NozaDefeat: Atrapado por tu propia necedad. Qué irónico.
+	NozaDefeat2: Ayudar a los Templarios ha demostrado aún más tu determinación.
+	NozaDefeat3: ... Está bien.
+	EymenDefeat: Una leyenda del pueblo de Anglon, abatida por ti.
+	DylithDefeat: ¿Entiendes lo que has hecho...?
+	GG1: ¿Un portal en el cielo? Me resulta familiar... Supongo que no permanecerá cerrado para siempre.
+	GG2: Sospecho que podremos abrir el portal ofreciendo ese sacrificio que soltó nuestro enemigo...
+	GG3: Puedes ofrecer el sacrificio al portal...
+}
+
+SpiritWalker: {
+	Name: -Caminata Espiritual-
+	Keybind: Mantén {0} durante 1 segundo para asomarte al Reino espiritual
+	ColoredName:
+		'''
+		[c/60D0D7:Caminata Espiritual]
+		'''
+	Description:
+		'''
+Otorga interacciones sin restricciones con los espíritus y te permite golpear a los enemigos del Reino Espiritual usando cualquier arma.
+Mientras estés en el Reino Espiritual, pueden aparecer Corrientes Espirituales, lo que te da una forma de transportar restos casi
+llenos de alma a la [i:Redemption/DeadRinger]Campana difunta.
+		'''
+}
+
+Stardash: {
+	Name: -Carrera estelar-
+	Keybind: Pulsa dos veces cualquier dirección para realizar una carrera estelar
+	ColoredName:
+		'''
+		"[c/F8DEFB:Carrera estelar]"
+		'''
+	Description:
+		'''
+		Pulsa dos veces cualquier dirección para realizar una carrera estelar, otorgando invulnerabilidad mientras corres.
+		Haz clic izquierdo en este botón para activar o desactivar la habilidad.
+		'''
+}
+
+Truesight: {
+	Name: -Visión verdadera-
+	Keybind: Te permite sumergirte más en el Reino espiritual mientras caminas por los espíritus
+	ColoredName:
+		'''
+		"[c/8160E6:Visión verdadera]"
+		'''
+	Description: Traduce automáticamente el idioma de los sin almas y otorga la capacidad de sumergirte más en el Reino espiritual.
+}
+
+TimeArtifact.Name: -Artefacto temporal-
+
+KS3WallDatalog: {
+	Datalog1:
+		'''
+		[c/ADEBFF:Registro de datos #466,110]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog1}
+		'''
+	Datalog2:
+		'''
+		[c/ADEBFF:Registro de datos #466,111]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog2}
+		'''
+	Datalog3:
+		'''
+		[c/ADEBFF:Registro de datos #933]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog3}
+		'''
+	Datalog4:
+		'''
+		[c/ADEBFF:Registro de datos #184,999]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog4}
+		'''
+	Datalog5:
+		'''
+		[c/ADEBFF:Registro de datos #18,500]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog5}
+		'''
+	Datalog6:
+		'''
+		[c/ADEBFF:Registro de datos #2,042,280]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog6}
+		'''
+	Datalog7:
+		'''
+		[c/ADEBFF:Registro de datos #2,042,281]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog7}
+		'''
+	Datalog8:
+		'''
+		[c/ADEBFF:Registro de datos #5,385,431]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog8}
+		'''
+	Datalog9:
+		'''
+		[c/ADEBFF:Registro de datos #8,022,208]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog9}
+		'''
+	Datalog10:
+		'''
+		[c/ADEBFF:Registro de datos #9,145,620]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog10}
+		'''
+	Datalog11:
+		'''
+		[c/ADEBFF:Registro de datos #9,145,621]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog11}
+		'''
+	Datalog12:
+		'''
+		[c/ADEBFF:Registro de datos #9,145,622]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog12}
+		'''
+	Datalog13:
+		'''
+		[c/ADEBFF:Registro de datos #9,145,629]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog13}
+		'''
+	Datalog14:
+		'''
+		[c/ADEBFF:Registro de datos #9,145,630]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog14}
+		'''
+	Datalog15:
+		'''
+		[c/ADEBFF:Registro de datos #170,001,202]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog15}
+		'''
+	Datalog16:
+		'''
+		[c/ADEBFF:Registro de datos #365,000,663]
+		{$Mods.Redemption.SpecialTooltips.KS3WallDatalog.Datalog16}
+		'''
+}
+
+KSBattlestationTile: {
+	1:
+		'''
+		[c/ADEBFF:Observaciones planetarias #1]
+
+		'He empezado a estudiar Epidotra en busca de señales de inestabilidad. Se envió un pequeño dron al núcleo del planeta,
+		que transmitiría la temperatura. Los resultados fueron los esperados, hasta que el dron estuvo a no menos de 30 km del
+		punto central absoluto. De pronto no envió nada. Fue como si dejara de existir. Tras más pruebas, la conclusión
+		más lógica era... un vacío en el centro del planeta. Esto es preocupante. Volveré a probar en una fecha futura para
+		ver si el vacío ha cambiado de forma.'
+		'''
+	2:
+		'''
+		[c/ADEBFF:Observaciones planetarias #2]
+
+		'Han pasado 2 días desde la primera prueba. Los resultados mostraron que el vacío era mayor que antes,
+		aunque solo por milímetros. Avisé al Semidiós de esta noticia, pero no supo qué hacer al respecto.
+		Las pruebas futuras concluyeron que el vacío en el centro del planeta crecía extremadamente despacio, pero crecía al fin y al cabo.'
+
+		                                                                                                              [c/FFFF00:(( 8-X-X-X ))]
+		'''
+	3:
+		'''
+		[c/ADEBFF:Observaciones planetarias #3]
+		'El mundo no resistirá otro Gran Reinicio. He calculado la inestabilidad y esta es la conclusión a la que he llegado.
+		Soy en parte culpable, pues ni siquiera debería estar vivo. Los Reinicios fueron creados por el Primero como arreglo temporal de
+		su insondable aflicción. Ya sea vivo o inerte, existir más allá de lo previsto es una tensión para uno mismo.
+		El otro planeta, Liden, es un virus foráneo causado por la inestabilidad, y puede ser señal de que no hay vuelta atrás.
+		Ni él ni yo deberíamos existir.
+
+		No estaba destinado a sobrevivir. Nada lo estaba.'                                                                                              [c/FFFF00:(( X-0-X-X ))]
+		'''
+	4:
+		'''
+		[c/ADEBFF:Observaciones planetarias #4]
+		'De un modo retorcido, este vacío puede ser exactamente lo que he estado buscando. Una energía infinita teórica, de algún modo
+		contenida en una forma finita de materia. He comprendido mejor el proceso de mi Operación.
+
+		Sin embargo... hay una reticencia dentro de mí. Este mundo, los Héroes, mis... "amigos"... Son meras distracciones,
+		pero por Dios qué efectivas son. Es exasperante cuánto me hacen preocuparme. Cuánto se preocupan..
+		Bueno, tarde o temprano habrá que actuar. Aún tengo tiempo. Mucho.
+		El Fin del Ocaso lo arreglará todo.'                                                                                                         [c/FFFF00:(( X-X-X-2 ))]
+		'''
+}
+
+StoneTablet: {
+	1:
+		'''
+		¡Salve a Gareth, rey de nuestro bendito reino!
+		Que su bondad y honor traigan prosperidad a nuestra tierra,
+		y que quienes cosechan nuestra tierra con pecado hallen redención.
+
+		Oh bendito reino, cura nuestras penas y temores,
+		déjanos vivir entre las riquezas que ofrece,
+		déjanos desplegar nuestras alas y volar sobre nuestras dudas,
+
+		La devoción a este bendito reino y a nuestro primer rey,
+		nos liberará de las ataduras del tiempo,
+		y nos dejará superar nuestra humanidad por el bien mayor.
+
+		Seguiremos viviendo.
+		'''
+	2:
+		'''
+		Por la presente declaro el encarcelamiento de Alrok,
+		Quien traiciona el honor de Gareth pierde su derecho a una vida libre.
+		El título de 'Caballero esmeralda' ha sido arrancado de su corazón y su voluntad borrada,
+		sin embargo, su hoja no puede romperse, y así su voluntad perdura a pesar de nuestros esfuerzos,
+		La hoja, 'Danza esmeralda', es irrompible con nuestras capacidades actuales,
+		por lo tanto se ha roto en su lugar su derecho a la hoja.
+		La hemos asegurado en la gran cámara de la Fortaleza.
+
+		Firmado, Archisacerdote Delta
+		'''
+	3:
+		'''
+		Se ha hecho un descubrimiento intrigante en las minas.
+
+		Grietas en el lecho de roca conducen a nuevas cavernas de cristales rojos, los mineros han expresado gran malestar al estar cerca de ellos.
+
+		Los síntomas son desagradables y se han descrito como sangre hirviendo y piel pelándose, así que exploraremos con gran cautela.
+
+		También se oyen voces estridentes dentro de estas cavernas rojas, suponemos que podrían ser esqueletos; quizá de otra civilización que se asentó más allá del lecho de roca y fue aniquilada - ya sea por los cristales - o por una amenaza mayor.
+		'''
+	4:
+		'''
+		Los cadáveres rojos nos han desbordado, oigo los gritos de mujeres y hombres que huyen y se esconden en sus casas. Escribo esto con tanta prisa como late mi corazón, pues sé que mi tiempo llega a su fin.
+
+		El Archisacerdote construyó un portal a otro reino, muchos ya han escapado. Nuestro célebre Riki ayudó a los ancianos y lisiados a llegar al portal, pero yo declino con respeto.
+
+		Me quedaré en este bendito reino hasta que la ruina se lo lleve, pues es el único hogar que acepto, de vivos y de muertos. Oh Ángeles, concedan a este bendito reino la merced de un gran regreso, en un tiempo muy lejano. No lo dejen dormir entre escombros.
+
+		Adiós mis hijos, mis hijas. Adiós, y prosperen al otro lado.
+		'''
+	5:
+		'''
+		Los intentos de repeler esta invasión han sido en vano.
+		El futuro de este reino es incierto, pero no perderemos la esperanza. Quienes deseen entrar en las minas, atiendan mi advertencia: den media vuelta.
+
+		Los cristales que crecen nos queman la piel, las espinas vivas y los peñascos atrapan a los incautos, y no - repito, NO - despierten a las calaveras durmientes. Hemos descubierto que solo perciben el movimiento rápido, así que abran bien los ojos y pisen con cuidado cuando las vean.
+
+		Mi grupo logró pasar junto a una sin molestarla. Todos habríamos escapado de no ser porque un esqueleto cristalizado chocó con ella y la despertó de todos modos...
+		'''
+}
+
+AngelTravelUI: {
+	Choose: Elige tu destino
+	SC: Caverna de los sin almas
+	RK: Reino arruinado
+	SF: Bosque sombrío
+	RM: Minas en ruinas
+	Aqueducts: Acueductos
+	TS: Plaza del pueblo
+	Temple: El Templo
+	KC: Capilla de la Fortaleza
+}
+
+ElementPanelUI: {
+	Button: Mostrar estadísticas elementales
+	Title: Estadísticas
+	Resistance: Resistencia elemental
+	Damage: Daño elemental
+}
+
+PassivePanelUI: {
+	Button: Alternar efectos pasivos
+	Title: Efectos pasivos
+	NoPassives: No tienes efectos pasivos desbloqueados.
+}
+
+SlotsUI: {
+	RuneChips: ¡+{0} fichas de runas!
+	BonusSpin: Giro extra
+	Coupon: +1 cupón
+	BettingAmount: Cantidad de apuesta
+	Payout: Pago
+	Rerolls: Repeticiones: {0}
+	Collect: ¡Cobrar!
+	Spin: ¡Girar!
+	PerSymbol: (Por símbolo)
+	Substitute: Sustituto (75% del orig.)
+	MinBet: ¡Se requiere una apuesta mínima de 10!
+}
+
+BlackjackUI: {
+	Start: ¡Empezar!
+	Stay: Plantarse
+	Hit: Pedir
+	Rules:
+		'''
+		- El objetivo es conseguir un valor total de cartas más cercano a 21 que el crupier, sin pasarte de 21.
+		- Puedes subir tu apuesta tras empezar una partida (hasta +1000).
+		- Un As puede valer 1 u 11, a tu elección.
+		- Una J puede reducir a la mitad o duplicar tu valor actual, a tu elección.
+		- (Pedir) para revelar una carta nueva.
+		- (Plantarse) para hacer tu apuesta y sumar las puntuaciones.
+		- ¡Si tu valor total supera 21, o es menor o igual al del crupier, pierdes!
+		- ¡Pago 2x por ganar!
+		- ¡Pago 4x por conseguir un 21 exacto!
+		'''
+	Loss: ¡Has perdido!
+	Tied: ¡Has empatado!
+	Push: "  ¡Empate!"
+	Bust: "  ¡Pasado!"
+	Halve: Reducir a la mitad
+	Double: Duplicar
+	AceChoice: ¿Quieres que este As valga (1) u (11)?
+	JackChoice: ¿Quieres que esta J (reduzca a la mitad) o (duplique) tu valor actual?
+	PlayerCards: "Cartas de {0}"
+	DealerCards: Cartas del crupier
+}
+
+CookingMinigameUI: {
+	NextOrder: Siguiente pedido
+	Missed: ¡Fallaste!
+	Perfect: ¡¡Perfecto!!
+	Great: ¡Genial!
+	Good: ¡Bien!
+	Nice: ¡Bonito!
+	Decent: ¡Decente!
+	Bad: ¡Mal!
+	Terrible: ¡Terrible!
+
+	Info: {
+		Bread:
+			'''
+			Deja caer los ingredientes correctos sobre el pan en el orden correcto.
+			¡Mantenlos lo más cerca posible del centro del pan!
+			'''
+		Stew:
+			'''
+			Llena el cuenco de guiso y luego deja caer los ingredientes correctos encima.
+			¡Mantenlos lo más cerca posible del centro del cuenco!
+			'''
+		Salad:
+			'''
+			Deja caer los ingredientes correctos sobre la ensalada.
+			¡Mantenlos lo más cerca posible del centro del cuenco!
+			'''
+	}
+
+	Ingredients: {
+		0: Ingredientes
+		Mutton: Cordero
+		Beef: Ternera
+		Chicken: Pollo
+		Mushroom: Champiñón
+		Carrots: Zanahorias
+		Potatoes: Patatas
+		Onions: Cebollas
+		Celery: Apio
+		Cheese: Queso
+		CheeseCrumbs: Migas de queso
+		Ham: Jamón
+		Lettuce: Lechuga
+		Tomatoes: Tomates
+		Peppers: Pimientos
+		Sausages: Salchichas
+		Bacon: Beicon
+		Spinach: Espinacas
+		WildHerbs: Hierbas silvestres
+		RoastedNuts: Frutos secos tostados
+		DriedBerries: Bayas secas
+	}
+}
+
+WingsSlotUI: {
+	Wings: Alas
+	WingsDye: Tinte de alas
+}
+
+BookOfBonusesInGameNotification: Nuevo efecto de bonificación descubierto: {0}
+SearchText: Buscar...
+Continue: "[i:Redemption/NextPageArrow] [c/999999:Haz clic derecho para acelerar el diálogo]"
+SpeedUp: Acelerar diálogo
+SpareTimer: Perdonado en: {0}
+Beta: "[Un jugador]"
+CyberTeleporter: Teletransportar

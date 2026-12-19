@@ -1,0 +1,124 @@
+Progression: {
+	ThornDowned: La flora del bosque florece...
+	GoodSkeletron: Las cavernas heladas comienzan a brillar...
+	BadSkeletron: Las cavernas se calientan con hueso de dragón...
+	LabOpen: Los sistemas de defensa del laboratorio han fallado...
+	LabAccessPanel1: La seguridad láser del sector Alfa ha sido desactivada
+	LabAccessPanel2: La seguridad láser del sector Gamma ha sido desactivada
+	LabAccessPanel3: La seguridad láser del sector Sigma ha sido desactivada
+	LabAccessPanel4: La seguridad láser del sector Ómicron ha sido desactivada
+	LabAccessPanel5: La seguridad láser de la Bóveda ha sido desactivada
+	LabAccessPanel6: Se ha desactivado toda la seguridad láser
+	LabAccessPanelUsed1: La seguridad láser de Alfa ya está desactivada
+	LabAccessPanelUsed2: La seguridad láser de Gamma ya está desactivada
+	LabAccessPanelUsed3: La seguridad láser de Sigma ya está desactivada
+	LabAccessPanelUsed4: La seguridad láser de Ómicron ya está desactivada
+	LabAccessPanelUsed5: La seguridad láser de la Bóveda ya está desactivada
+	LabAccessPanelUsed6: Seguridad láser ya desactivada
+	OmegaCall: Un nuevo prototipo Omega puede ser activado usando el ´Transmisor Omega´
+	FoolLeft: El bufón se ha ido...
+	FoolReturn: ¡El Necio ha regresado!
+	WastelandGrow: Una infección crece en el páramo...
+	PortalRumble: Un portal retumba... (Comprueba el mapa para localizarlo)
+	Return: ¡{0} ha regresado!
+	GoldenGateway: ¡Al abrirse el portal, seres poderosos de Epidotra inundan la isla!
+	GGShinkite: La ceniza del inframundo se agita...
+	GGTemplars: ¡Los Templarios han llegado!
+	Departed: "¡{0} se ha marchado!"
+	DemonPortalOpen: ¡Se ha abierto un portal demoníaco en el Bastión!
+	AncientSmelteryLit: ¡La antigua maquinaria del reino se ha reactivado!
+	GirusTransmission: Transmisión entrante...
+}
+
+Death: {
+	Infested: ¡{0} estalló en larvas!
+	DirtyWound: "{0} tuvo una infección mortal"
+	Swarmed: "{0} fue mordido hasta la muerte"
+	Xenomite: "{0} fue cristalizado"
+	Radiation: "{0} fue irradiado"
+	Incandesence: "{0} fue muy glorioso"
+	Ensnared: "{0} fue consumido por las espinas"
+	Nuclear1: "{0} vio un segundo amanecer"
+	Nuclear2: "{0} fue borrado de la faz de {1}"
+	Nuclear3: "{0} experimentó el día del juicio final"
+	Nuclear4: "{0} se convirtió en una sombra en el suelo"
+	Nuclear5: "{0} salió con una explosión"
+	Nuclear6: "{0} no encontró un refrigerador a tiempo"
+	DoorStuck: "{0} experimentó un atascamiento"
+	BoilingBlood: "La carne de {0} entró en erupción"
+	Wanderer1: "{0} perdió su identidad"
+	Wanderer2: "{0} se fundió con las sombras"
+	CoffinSkeleton0: "{0} asistió a su propio funeral"
+	CoffinSkeleton1: "{0} se convirtió en abono"
+	CoffinSkeleton2: "{0} fue condenado a escuchar Astronomia"
+	CoffinSkeleton3: "{0} fue enviado a Volcano Manor"
+	CoffinSkeleton4: "{0} empezó a hacer cosplay de vampiro"
+	Squish: "{0} se convirtió en una tortita"
+	DeepSpace1: "{0} fue devorado por el espacio"
+	DeepSpace2: "{0} ardió mientras se congelaba"
+	DeepSpace3: "{0} olvidó que necesitaba respirar"
+	DeepSpace4: "{0} quedó atrapado en órbita"
+	DeepSpace5: "{0} dio el paso equivocado para la humanidad"
+	DeepSpace6: "{0} quería ser un satélite"
+	DeepSpace7: "{0} fue audazmente adonde ningún hombre había ido antes"
+	DeepSpace8: "{0} pensó que el cielo era el límite"
+	DeepSpace9: "{0} necesitaba algo de espacio"
+}
+
+Event: {
+	ChickBegin: ¡La legión aviar se lanza al ataque!
+	ChickRetreat: ¡Las gallinas se retiran!
+	SkeletonParty1: Los esqueletos están planeando una fiesta al anochecer...
+	SkeletonParty2: ¡Los esqueletos están de fiesta!
+	SkeletonParty3: Los esqueletos reconsideraron la fiesta de esta noche...
+	SkeletonParty4: ¡Los esqueletos se aburrieron y se fueron a casa!
+	Again: " de nuevo."
+	BlobbleSwarm: ¡Ha llegado un enjambre de blobbles!
+	HikariteLanded: ¡Ha aterrizado un fragmento del cielo!
+	HikariteSky: El cielo centellea con luz celestial...
+}
+
+Other: {
+	Warning1: ADVERTENCIA: ¡No se puede localizar una determinada estructura, se recomienda crear un nuevo mundo!
+	Warning2: ADVERTENCIA: ¡No se puede localizar una estructura importante, se requiere crear un nuevo mundo!
+	Caution: PRECAUCIÓN: Tienes habilitada una configuración Chistosita que afecta la generación de mundos. Si creaste un mundo ahora mismo, verifica cuál tienes habilitado y deshabilítalo para la próxima vez.
+	Keeper1: Gritos de tormento resuenan en esta noche...
+	Keeper2: La Custodia notó el osito de peluche abandonado que llevas...
+	Keeper3: El espíritu de La Custodia se desvanece...
+	Keeper4: El espíritu de La Custodia se desvanece...
+	SkullDigger: El espíritu de Skull Digger se desvanece...
+	GolemSpawn: Una piedra durmiente aparece...
+	NebGone: Nebuleus no se ve por ninguna parte...
+	SoullessPortalDisappear: Un Portal de almas sombrías se ha desvanecido por sí solo...
+	SoullessPortalOpen: Se ha abierto un Portal de almas sombrías...
+	SoullessPortalClose: Se ha cerrado un Portal de almas sombrías...
+	NPCWokeUp: ¡{0} se ha despertado!
+	Warden1: El Guardián notó el osito abandonado que llevas...
+	Warden2: El espíritu del Guardián se desvanece...
+	WardenCandle: Se ha apagado una vela...
+	Restless: Te sientes inquieto...
+	ShadowForestChange: El bosque se agita...
+	Unconscious: "{0} quedó inconsciente..."
+	Slain: "{0} ha muerto..."
+	WarheadConditions1: La bomba está demasiado cerca de las paredes indestructibles
+	WarheadConditions2: La bomba debe activarse en la superficie y en los confines del mundo
+	NothingHappens: No ocurre nada...
+	Decapitated: ¡Decapitado!
+	NoTargets: ¡No se encontraron objetivos!
+	BloodLoss: ¡PERDIDA DE SANGRE!
+	GuardBroken: ¡Blindaje roto!
+	Vanished: "{0} desapareció de la vista..."
+	Destroyed: "¡{0} fue destruido!"
+	NewTemplars: ¡Han llegado nuevos templarios!
+	NewTemplars2: ¡Ha llegado una unidad de templarios!
+	OmegaCallFail: Nadie responde a la llamada...
+	GorbavRun: ¡El Guardián de la puerta Gor'bav huyó para vivir otro día!
+	MPWarning:
+		'''
+		IMPORTANTE: Mod of Redemption NO es totalmente jugable en multijugador, se requiere un jugador para la mejor experiencia.
+		           Si aun así quieres jugar en multijugador, ¡espera errores que rompen el juego!
+		           ¡Se está trabajando en el multijugador para la próxima gran actualización!
+
+		Para desactivar este mensaje, ve a Configuración del mod > Mod of Redemption > Configuración personal > Desactivar aviso de multijugador
+		'''
+}
