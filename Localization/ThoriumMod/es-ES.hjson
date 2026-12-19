@@ -1,5 +1,222 @@
 Mods: {
 	ThoriumMod: {
+		Achievements: {
+			ALotARangAchievement: {
+				FriendlyName: Un Boomerang de Botín
+				Description: Recoge {0} objetos con un boomerang de botín hallado en cofres de lo profundo del subsuelo.
+			}
+
+			AMarblelousVictoryAchievement: {
+				FriendlyName: Una Victoria Marmórea
+				Description: Derrota al {$NPCs.BuriedChampion.DisplayName}, un guerrero sin igual que se creía perdido en los anales del tiempo.
+			}
+
+			BadBloodAchievement: {
+				FriendlyName: Mala Sangre
+				Description: Descubre una misteriosa cámara manchada de sangre oculta en lo profundo del subsuelo.
+			}
+
+			BasicLichAchievement: {
+				FriendlyName: Liche Básico
+				Description: Derrota al {$NPCs.Lich.DisplayName}, el discípulo cadavérico del profanador de la vida.
+			}
+
+			BeheldAndFelledAchievement: {
+				FriendlyName: Contemplado y Abatido
+				Description: Derrota al {$NPCs.FallenBeholder.DisplayName}, un azote sobrenatural de otra dimensión.
+			}
+
+			ChiefOfStaffAchievement: {
+				FriendlyName: Jefe de Personal
+				Description: Consigue una racha de curación de {0} o más.
+			}
+
+			DownForTheViscountAchievement: {
+				FriendlyName: Abajo el Vizconde
+				Description: Derrota al {$NPCs.Viscount.DisplayName}, el déspota descomunal de las cavernas.
+			}
+
+			EarlyThunderBirdAchievement: {
+				FriendlyName: Ave (del Trueno) Madrugadora
+				Description: Derrota a {$NPCs.TheGrandThunderBird.DisplayName} en menos de {0} minutos reales tras entrar en un mundo recién generado.
+			}
+
+			EventHorizonAchievement: {
+				FriendlyName: Horizonte de Sucesos
+				Description: Atrapa a {0} o más enemigos a la vez en un único agujero negro.
+			}
+
+			FlowerPlowerAchievement: {
+				FriendlyName: Arrasaflores
+				Description: Derrota a {$NPCs.CorpseBloom.DisplayName}, una flora nociva que acecha en la jungla subterránea.
+			}
+
+			FullEnsembleAchievement: {
+				FriendlyName: Conjunto Completo
+				Description: Ten activas todas las potenciaciones de bardo al mismo tiempo.
+			}
+
+			FullUpAchievement: {
+				FriendlyName: A Tope
+				Description: Alcanza la máxima inspiración y velocidad de movimiento posibles sin accesorios ni pociones.
+			}
+
+			GettingToTheCoreAchievement: {
+				FriendlyName: Llegando al Núcleo
+				Description: Fabrica un núcleo de terrarium, la aleación de metal de un planeta entero.
+			}
+
+			GoneButNotForgottenAchievement: {
+				FriendlyName: Ido, pero no Olvidado
+				Description: Derrota a {$NPCs.ForgottenOne.DisplayName}, el ser de pesadilla que acecha en lo más profundo de las profundidades.
+			}
+
+			GuardianAngelAchievement: {
+				FriendlyName: Ángel de la Guarda
+				Description: Salva a un aliado con un hechizo de curación justo antes de que muera.
+			}
+
+			GutBusterAchievement: {
+				FriendlyName: Rompepanzas
+				Description: Suministra al {$NPCs.Cook.DisplayName} todos los ingredientes posibles que pueda usar.
+			}
+
+			HellOfAFindAchievement: {
+				FriendlyName: Un Hallazgo Infernal
+				Description: Descubre un cofre escarlata en los niveles más profundos del subsuelo, llenos de magma, y abre su contenido.
+			}
+
+			HitTheBeatAchievement: {
+				FriendlyName: Al Ritmo
+				Description: Derrota a un enemigo de un solo golpe con un instrumento grande totalmente potenciado.
+			}
+
+			HomeTurfAchievement: {
+				FriendlyName: Campo Propio
+				Description: Planta y haz crecer un árbol exótico sobre césped astral.
+			}
+
+			ImagineAchievement: {
+				FriendlyName: Imagina...
+				Description: Lleva {0} pares de zapatos en tu único par de piernas. De algún modo.
+			}
+
+			JellyfishJamboreeAchievement: {
+				FriendlyName: Jolgorio de Medusas
+				Description: Derrota a la {$NPCs.QueenJellyfish.DisplayName}, la matriarca mutante de todas las medusas.
+			}
+
+			KeepingTrackAchievement: {
+				FriendlyName: Llevando la Cuenta
+				Description: Completa todos los contratos de monstruos que da el {$NPCs.Tracker.DisplayName}.
+			}
+
+			MakeItRainAchievement: {
+				FriendlyName: Hazlo Llover
+				Description: Recoge más de {0} de platino usando objetos generadores de dinero.
+			}
+
+			MakingGreatStridesAchievement: {
+				FriendlyName: Dando Grandes Zancadas
+				Description: Derrota a un {$NPCs.BoreanStrider.DisplayName}, una araña gigantesca que solo aparece en las ventiscas más duras.
+			}
+
+			MirrorMatchAchievement: {
+				FriendlyName: Duelo de Espejos
+				Description: Derrota al {$NPCs.Illusionist.DisplayName}, un artífice arcano que acecha desde una dimensión reflejada.
+			}
+
+			MonsterMashAchievement: {
+				FriendlyName: Monstruo Remendado
+				Description: Derrota a {$NPCs.PatchWerk.DisplayName}, un monstruoso amalgama de la noche ensangrentada.
+			}
+
+			NewKidsOnTheBlockAchievement: {
+				FriendlyName: Nuevos en el Barrio
+				Description: Consigue que todos los nuevos NPC de ciudad vivan en tu mundo.
+			}
+
+			NoSwingWastedAchievement: {
+				FriendlyName: Ningún Golpe en Vano
+				Description: Derrota a un jefe usando únicamente golpes de desenvaine.
+			}
+
+			OooSparklyAchievement: {
+				FriendlyName: ¡Ooo! ¡Brillante!
+				Description: Extrae tu primera pepita de mineral extraño y desconocido.
+			}
+
+			PainInTheGlassAchievement: {
+				FriendlyName: Dolor de Cristal
+				Description: Déjate engañar {0} veces por los objetos falsos de un espejo travieso.
+			}
+
+			PrivateCollectionAchievement: {
+				FriendlyName: Colección Privada
+				Description: Consigue uno de cada cuadro de Thorium Mod.
+			}
+
+			RagnarokedTheHouseAchievement: {
+				FriendlyName: Ragnaröked la Casa
+				Description: Derrota a todos los jefes y minijefes de Thorium Mod.
+			}
+
+			SaviorOfTerrariaAchievement: {
+				FriendlyName: Salvador de Terraria
+				Description: Detén a {$Common.ThePrimordials}, un trío de amenazas que desgarran la realidad, y salva Terraria.
+			}
+
+			ShockAndCawAchievement: {
+				FriendlyName: Choque y Graznido
+				Description: Derrota a {$NPCs.TheGrandThunderBird.DisplayName}, el deslumbrante vigilante de los cielos del desierto.
+			}
+
+			TheBestYouCanBeAchievement: {
+				FriendlyName: Lo Mejor que Puedes Ser
+				Description: Consigue y consume todas las mejoras permanentes, tanto las conocidas como las nuevas.
+			}
+
+			TookForGraniteAchievement: {
+				FriendlyName: Por Sentado, Granito
+				Description: Derrota a la {$NPCs.GraniteEnergyStorm.DisplayName}, una anomalía sobrecargada que energiza las cuevas de granito.
+			}
+
+			ToolsOfTheTradeAchievement: {
+				FriendlyName: Herramientas del Oficio
+				Description: Consigue y aprende todas las técnicas secretas de lanzador.
+			}
+
+			UseYourImaginationAchievement: {
+				FriendlyName: Usa tu Imaginación
+				Description: Fabrica un fragmento de inspiración con estrellas caídas y torio, y consúmelo.
+			}
+
+			UtterlyFinishedOffAchievement: {
+				FriendlyName: Completamente Liquidado
+				Description: Derrota al {$NPCs.StarScouter.DisplayName}, un turista de un planeta lejano.
+			}
+
+			WaterYouExpectingAchievement: {
+				FriendlyName: ¿Qué Esperabas?
+				Description: Adéntrate en las profundidades acuáticas bajo el océano y encuentra un cofre del tesoro perdido.
+			}
+
+			WaveDasherAchievement: {
+				FriendlyName: Surcaolas
+				Description: Descubre y consume tu primera ola de cristal bajo el océano.
+			}
+
+			WorldlyAffairAchievement: {
+				FriendlyName: Asunto Mundano
+				Description: Consigue y usa un motor de mundo para cambiar la dificultad del mundo.
+			}
+
+			YouMustBeJokingAchievement: {
+				FriendlyName: Debes de Estar Bromeando...
+				Description: Usa un motor de mundo cuando no importa. El botón está ahí mismo, ¿lo sabías?
+			}
+		}
+
 		Announcements: {
 			WorldEngineChange: La dificultad del mundo ha cambiado a {0}.
 			LodestoneWarning1: ¡Tu mundo ha sido destrozado con {$Tiles.LodeStone.MapEntry}!
@@ -235,7 +452,7 @@ Mods: {
 
 			BeetleCarapace: {
 				DisplayName: Caparazón de Escarabajo
-				Description: Reducción de daño aumentada y daño reflejado
+				Description: Aumenta un {0}% la resistencia al daño y refleja daño
 			}
 
 			BlightFever: {
@@ -433,9 +650,9 @@ Mods: {
 				Description: Tus hechizos curativos restauran vida adicional
 			}
 
-			AuraDamageReduction: {
-				DisplayName: Aura: Reducción de Daño
-				Description: Tu aliado aumenta tu reducción de daño en un 12%
+			AuraDamageResistance: {
+				DisplayName: Aura: Resistencia al Daño
+				Description: Tu aliado te otorga un {0}% más de resistencia al daño
 			}
 
 			BloodBoost: {
@@ -480,7 +697,7 @@ Mods: {
 
 			CrystalWishBuff: {
 				DisplayName: Deseo de Cristal
-				Description: Tu aliado ha aumentado tu reducción de daño en un 10%
+				Description: Tu aliado te ha otorgado un {0}% más de resistencia al daño
 			}
 
 			Cured: {
@@ -520,12 +737,13 @@ Mods: {
 
 			DreamMegaphoneBuff: {
 				DisplayName: Megáfono de los Sueños
-				Description: El daño se incrementa en un 20%
+				Description: El daño se incrementa en un {0}%
 			}
 
 			DreamMegaphoneDebuff: {
 				DisplayName: Megáfono de los Sueños
-				Description: Recibes un 40% más de daño
+				Description: ""
+				Effect: "{0}% menos de resistencia al daño"
 			}
 
 			DreamWeaversHoodDebuff: {
@@ -558,9 +776,9 @@ Mods: {
 				Description: Recibes 10 de daño adicional por ataques radiantes
 			}
 
-			ForgottenCrossNecklaceBuff: {
+			TheLostCrossBuff: {
 				DisplayName: Defensa Sagrada
-				Description: Tu defensa ha aumentado en 14 puntos
+				Description: Tu defensa ha aumentado en {0}
 			}
 
 			GlowingPotionBuff: {
@@ -625,7 +843,7 @@ Mods: {
 
 			MarrowScepterBuff: {
 				DisplayName: Armadura Ósea
-				Description: La reducción de daño aumenta un 15%
+				Description: Aumenta un {0}% la resistencia al daño
 			}
 
 			Mortality: {
@@ -650,7 +868,7 @@ Mods: {
 
 			ProtectiveEnergy: {
 				DisplayName: Energía Protectora
-				Description: Reducción de daño aumentada en un 5%
+				Description: Aumenta un {0}% la resistencia al daño
 			}
 
 			QuickRecovery: {
@@ -660,7 +878,7 @@ Mods: {
 
 			SerpentsBubbleWandBuff: {
 				DisplayName: Burbuja de la Serpiente
-				Description: Aumenta la regeneración de vida y la reducción de daño en un 10%
+				Description: Aumenta la regeneración de vida y un {0}% la resistencia al daño
 			}
 
 			ShieldDroneBeaconBuff: {
@@ -686,7 +904,7 @@ Mods: {
 
 			SpiritualistProtectionBuff: {
 				DisplayName: Guardián: Protección
-				Description: La reducción de daño ha aumentado un 30%
+				Description: Aumenta un {0}% la resistencia al daño
 			}
 
 			SpiritualistRecoveryBuff: {
@@ -1220,7 +1438,7 @@ Mods: {
 
 			RapierBuff: {
 				DisplayName: Postura de Parada
-				Description: El daño recibido se reduce en un 10%
+				Description: Aumenta un {0}% la resistencia al daño
 			}
 
 			RealityBearer: {
@@ -1240,7 +1458,7 @@ Mods: {
 
 			YoyoProtectionBuff: {
 				DisplayName: Protección de yoyó
-				Description: Aumenta un {0}% la reducción de daño contra el próximo golpe que recibas
+				Description: Aumenta un {0}% la resistencia al daño contra el próximo golpe que recibas
 			}
 
 			YoyoProtectionDebuff: {
@@ -1540,7 +1758,7 @@ Mods: {
 
 			VampiresCurseBuff: {
 				DisplayName: Maldición del Vampiro
-				Description: ¡Has sido transformado a la fuerza en un murciélago débil!
+				Description: ¡Has sido transformado a la fuerza en un murciélago indefenso!
 			}
 
 			WarmongerBuff: {
@@ -1653,11 +1871,6 @@ Mods: {
 				DisplayName: Pistola Sarcástica - Hielo
 				Description: NULL
 			}
-
-			MagickStaffDebuff: {
-				Description: Aplastado por los elementos menores de Terraria
-				DisplayName: Decadencia Elemental
-			}
 		}
 
 		Conditions: {
@@ -1728,8 +1941,8 @@ Mods: {
 			}
 
 			DamageReduction: {
-				DisplayName: Reducción de Daño
-				Tooltip: +{0}% de reducción de daño
+				DisplayName: Resistencia al Daño
+				Tooltip: +{0}% de resistencia al daño
 			}
 
 			Defense: {
@@ -2326,11 +2539,6 @@ Mods: {
 					Hace sonar una oleada de semillas atrayentes
 					Al dañar enemigos, recuperas vida brevemente
 					'''
-			}
-
-			BloomWeave: {
-				DisplayName: Tejido Florido
-				Tooltip: "'La calidad de esta tela no se parece a nada que hayas visto antes'"
 			}
 
 			BoneTrumpet: {
@@ -3601,7 +3809,7 @@ Mods: {
 				DisplayName: Instigador del Miedo
 				Tooltip:
 					'''
-					6% menos de daño recibido
+					Aumenta un {0}% la resistencia al daño
 					Los enemigos tienen menos probabilidades de atacarte
 					'''
 			}
@@ -4677,7 +4885,8 @@ Mods: {
 					'''
 					'Infundida con sangre eterna'
 					Los enemigos tienen más probabilidades de atacarte
-					20% de probabilidad de neutralizar completamente el daño recibido
+					Aumenta un {0}% la resistencia al daño
+					{1}% de probabilidad de bloquear el daño recibido
 					'''
 			}
 
@@ -4705,7 +4914,8 @@ Mods: {
 				Tooltip:
 					'''
 					'Infundida con sangre eterna'
-					Aumenta la velocidad de movimiento en 15%
+					Aumenta un {0}% la resistencia al daño
+					Aumenta un {1}% la velocidad de movimiento
 					'''
 			}
 
@@ -4719,7 +4929,7 @@ Mods: {
 				Tooltip:
 					'''
 					'Infundida con sangre eterna'
-					Aumenta la reducción de daño en un 10%
+					Aumenta un {0}% la resistencia al daño
 					'''
 				SetBonus: Aumenta la vida máxima en {0}
 			}
@@ -5291,8 +5501,8 @@ Mods: {
 				DisplayName: Ametralladora Escarabajo
 				Tooltip:
 					'''
-					Aumenta la reducción de daño en un 10% mientras disparas
-					Reduce la velocidad de movimiento en un 50% mientras disparas
+					Aumenta un {0}% la resistencia al daño mientras disparas
+					Reduce un {1}% la velocidad de movimiento mientras disparas
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
 			}
@@ -5344,9 +5554,9 @@ Mods: {
 				DisplayName: Escudo Explosivo
 				Tooltip:
 					'''
-					El daño recibido se reduce en un 10%
+					Aumenta un {0}% la resistencia al daño
 					Inmune al retroceso enemigo y los enemigos son más propensos a atacarte
-					Cada 3 segundos, recibir daño desatará una explosión volátil a tu alrededor
+					Cada {1} {^1:segundo;segundos}, recibir daño desatará una explosión volátil a tu alrededor
 					El daño de la explosión escala con tu defensa
 					'''
 			}
@@ -5361,8 +5571,8 @@ Mods: {
 				Tooltip:
 					'''
 					Tu daño con yoyos inflige congelamiento y puede congelar enemigos
-					Dañar a un enemigo con un yoyo te otorga 10% de reducción de daño hasta que recibas daño
-					Este efecto se recarga durante 15 segundos tras protegerte
+					Dañar a un enemigo con un yoyo te otorga un {0}% más de resistencia al daño hasta que recibas daño
+					Este efecto se recarga durante {1} segundos tras protegerte
 					'''
 			}
 
@@ -5470,9 +5680,9 @@ Mods: {
 				Tooltip:
 					'''
 					'El mismo tejido de esta capa ha sido diseñado para guiarte en los días más duros'
-					Ganas rápidamente hasta 20% de reducción de daño con el tiempo
-					Recibir daño reduce brevemente este bono a -10% de reducción de daño
-					Mientras el bono esté por encima de 0%, recuperas hasta 2 de vida y bloqueas ataques de 1 de daño
+					Aumenta la resistencia al daño hasta un {0}% con el tiempo
+					Recibir daño reduce este bono de resistencia al daño a -{1}%
+					Mientras el bono esté por encima de {2}%, recuperas hasta {3} de vida y bloqueas ataques de {4} de daño
 					'''
 			}
 
@@ -5697,8 +5907,8 @@ Mods: {
 				DisplayName: Megáfono Onírico
 				Tooltip:
 					'''
-					'¿¡ESTO ESTÁ ENCENDIDO!?'~
-					Aumenta el daño que recibes en un 40% durante 30 segundos
+					'¿¡ESTO ESTÁ ENCENDIDO!?~'
+					Reduce un {0}% la resistencia al daño por cada jugador potenciado durante {1} segundos, hasta un -{2}%
 					'''
 			}
 
@@ -6080,7 +6290,7 @@ Mods: {
 
 			HeartOfStone: {
 				DisplayName: Corazón de Piedra
-				Tooltip: Tu defensa aumentará según tu profundidad
+				Tooltip: Aumenta la defensa cuanto más profundo estés bajo tierra
 			}
 
 			HeartOfTheJungle: {
@@ -6102,8 +6312,8 @@ Mods: {
 				DisplayName: Puerta Celestial
 				Tooltip:
 					'''
-					Propulsa rápidamente una tormenta de armas celestiales que otorgan 'Mirada Sagrada'
-					El daño contra enemigos con Mirada Sagrada aumenta un 15%
+					Propulsa rápidamente una tormenta de armas celestiales que bendicen brevemente a los enemigos golpeados con '{$Buffs.HolyGlare.DisplayName}'
+					Todo el daño infligido a enemigos afectados por {$Buffs.HolyGlare.DisplayName} aumenta un {0}%
 					'''
 			}
 
@@ -6685,7 +6895,7 @@ Mods: {
 					'Uno debe cuidarse de su codicia interior'
 					Todos los ataques hacen que los enemigos suelten más oro
 					Golpear enemigos hace que caigan monedas adicionales
-					El daño recibido aumenta en un 10%
+					Reduce un {0}% la resistencia al daño
 					'''
 			}
 
@@ -6833,7 +7043,7 @@ Mods: {
 
 			Saba: {
 				DisplayName: Saba
-				Tooltip: Dispara rayos oculares gemelos
+				Tooltip: Cada quinto golpe descarga un rayo láser
 			}
 
 			SacredHeart: {
@@ -6849,8 +7059,8 @@ Mods: {
 				DisplayName: Bolsa de Velo Arenoso
 				Tooltip:
 					'''
-					Causar daño con un yoyó otorga 10% de reducción de daño hasta que recibas daño
-					Este efecto necesita 15 segundos para recargarse
+					Causar daño con un yoyó otorga un {0}% más de resistencia al daño hasta que recibas daño
+					Este efecto necesita {1} segundos para recargarse
 					'''
 			}
 
@@ -7782,7 +7992,7 @@ Mods: {
 					'''
 					'Vuélvete tan imparable como las mareas'
 					{0}% más de daño cuerpo a cuerpo
-					El daño recibido se reduce en {1}%
+					Aumenta un {1}% la resistencia al daño
 					Regeneración de vida aumentada en {2}
 					Produce una globulina flotante cada {3} {^3:segundo;segundos}
 					Cada globulina aumenta tu defensa en {4}%
@@ -8654,7 +8864,11 @@ Mods: {
 
 			AquaiteScythe: {
 				DisplayName: Guadaña de Aquaíta
-				Tooltip: Gira rápidamente una guadaña acuática a tu alrededor
+				Tooltip:
+					'''
+					Gira rápidamente una guadaña acuática a tu alrededor
+					Mientras giras, puedes moverte libremente por el agua
+					'''
 			}
 
 			ArchangelHeart: {
@@ -8822,7 +9036,7 @@ Mods: {
 				Tooltip:
 					'''
 					Gira rápidamente un bastón hecho de hueso a tu alrededor
-					El primer golpe de cada giro puede liberar un hueso ardiente
+					Libera huesos ardientes periódicamente al dañar a los enemigos
 					'''
 			}
 
@@ -8870,7 +9084,7 @@ Mods: {
 					'''
 					Al presionar la tecla '{$Keybinds.ArmorAbility.DisplayName}' invocas un aura grande alrededor del cursor a costa de {0} de maná
 					Los aliados tocados por el aura ganan daño aumentado, reducción de daño, defensa y recuperación de vida
-					Los enemigos tocados por el aura sufren deslumbramiento sagrado y reciben {1}% más de daño de todas las fuentes
+					Los enemigos tocados por el aura sufren '{$Buffs.HolyGlare.DisplayName}' y reciben {1}% más de daño de todas las fuentes
 					'''
 			}
 
@@ -8916,11 +9130,7 @@ Mods: {
 
 			ChristmasCheer: {
 				DisplayName: Espíritu Navideño
-				Tooltip:
-					'''
-					Gira rápidamente el espíritu de la Navidad a tu alrededor
-					Lanza un carámbano congelante e inofensivo con cada golpe
-					'''
+				Tooltip: Gira el espíritu de la Navidad a tu alrededor, intentando congelar a los enemigos cercanos
 			}
 
 			CleansingWaterPouch: {
@@ -9155,11 +9365,11 @@ Mods: {
 				DisplayName: Coraza del Paladín Caído
 				Tooltip:
 					'''
-					-30% de daño no radiante
-					+30% de daño radiante
-					+8% de probabilidad de crítico radiante
-					+15% de reducción de daño
-					Los hechizos de curación restauran 2 puntos de vida adicionales
+					-{0}% de daño no radiante
+					+{1}% de daño radiante
+					+{2}% de probabilidad de crítico radiante
+					+{3}% de resistencia al daño
+					Los hechizos de curación restauran {4} puntos de vida adicionales
 					'''
 			}
 
@@ -9167,9 +9377,10 @@ Mods: {
 				DisplayName: Máscara del Paladín Caído
 				Tooltip:
 					'''
-					-20% de daño no radiante
-					+20% de daño radiante
-					+3% de probabilidad de crítico radiante
+					-{0}% de daño no radiante
+					+{1}% de daño radiante
+					+{2}% de probabilidad de crítico radiante
+					+{3}% de resistencia al daño
 					Aumenta la tasa de regeneración de vida
 					'''
 				SetBonus: Al recibir daño, curas a los aliados cercanos un {0}% del daño recibido
@@ -9179,12 +9390,13 @@ Mods: {
 				DisplayName: Grebas del Paladín Caído
 				Tooltip:
 					'''
-					-25% de daño no radiante
-					+25% de daño radiante
-					+4% de probabilidad de crítico radiante
-					-15% de coste de maná
-					+20% de velocidad de movimiento
-					Los hechizos de curación restauran 1 punto de vida adicional
+					-{0}% de daño no radiante
+					+{1}% de daño radiante
+					+{2}% de probabilidad de crítico radiante
+					+{3}% de resistencia al daño
+					-{4}% de coste de maná
+					+{5}% de velocidad de movimiento
+					Los hechizos de curación restauran {6} puntos de vida adicionales
 					'''
 			}
 
@@ -9210,11 +9422,9 @@ Mods: {
 				DisplayName: Collar de Cruz Olvidada
 				Tooltip:
 					'''
-					'Te recuerda a un viejo amigo...'
-					Los hechizos de curación aumentan la defensa del objetivo en 14 durante 15 segundos
+					{$Items.TheLostCross.Tooltip@0}
 					Aumenta el tiempo de invulnerabilidad tras recibir daño
 					'''
-				FluffTooltip: "'Te recuerda a un viejo amigo...'"
 			}
 
 			Gauze: {
@@ -9254,14 +9464,18 @@ Mods: {
 				DisplayName: Bendición Sagrada
 				Tooltip:
 					'''
-					Dispara un pulso de luz que bendice a los enemigos con ‘Mirada Sagrada’
-					Todo el daño infligido a enemigos con Mirada Sagrada aumenta en un 15%
+					Dispara un pulso de luz que bendice a los enemigos con '{$Buffs.HolyGlare.DisplayName}'
+					Todo el daño infligido a enemigos afectados por {$Buffs.HolyGlare.DisplayName} aumenta un {0}%
 					'''
 			}
 
 			HallowedScythe: {
 				DisplayName: Guadaña Sagrada
-				Tooltip: Gira rápidamente una guadaña sagrada a tu alrededor
+				Tooltip:
+					'''
+					Gira rápidamente una guadaña sagrada a tu alrededor
+					Aplica brevemente '{$Buffs.HolyGlare.DisplayName}' a los enemigos, aumentando un {0}% el daño que reciben de todas las fuentes
+					'''
 			}
 
 			HeadMirror: {
@@ -9563,7 +9777,7 @@ Mods: {
 				Tooltip:
 					'''
 					Gira rápidamente un bastón de cristal a tu alrededor
-					El primer golpe de cada giro libera una ráfaga de cristales
+					Libera periódicamente una ráfaga de cristales al dañar a los enemigos
 					'''
 			}
 
@@ -9643,7 +9857,7 @@ Mods: {
 				Tooltip:
 					'''
 					Gira rápidamente un bastón místico a tu alrededor
-					El primer golpe de cada giro cura a todos los aliados cercanos
+					Cura periódicamente a todos los aliados cercanos al dañar a los enemigos
 					'''
 			}
 
@@ -10164,8 +10378,8 @@ Mods: {
 				Tooltip:
 					'''
 					Gira rápidamente una hemo-guadaña a tu alrededor
-					Lanza un doble pulso de sangre que roba fuerza vital
 					Al infligir daño directo, otorga a los aliados cercanos la capacidad de robar vida con sus ataques
+					Libera periódicamente sangre que roba fuerza vital al dañar a los enemigos
 					'''
 			}
 
@@ -10174,14 +10388,18 @@ Mods: {
 				Tooltip:
 					'''
 					Gira rápidamente una nega-guadaña a tu alrededor
-					Lanza un doble pulso de llama corrupta
 					Al infligir daño directo, otorga a los aliados cercanos la capacidad de infligir llama sombría con sus ataques
+					Libera periódicamente llamas corruptoras al dañar a los enemigos
 					'''
 			}
 
 			TrueHallowedScythe: {
 				DisplayName: Guadaña Sagrada Verdadera
-				Tooltip: Gira rápidamente una guadaña encantada a tu alrededor
+				Tooltip:
+					'''
+					Gira rápidamente una guadaña encantada a tu alrededor
+					Aplica brevemente '{$Buffs.HolyGlare.DisplayName}' a los enemigos, aumentando un {0}% el daño que reciben de todas las fuentes
+					'''
 			}
 
 			TurnUndead: {
@@ -10197,7 +10415,7 @@ Mods: {
 				DisplayName: Bastón del Crepúsculo
 				Tooltip:
 					'''
-					Clic izquierdo: libera un orbe de energía curativa a costa de maná  
+					Clic izquierdo: libera un orbe de energía curativa a costa de maná
 					Clic derecho: libera un orbe de energía sombría a costa de vida
 					'''
 				UsesManaAndLife: Usa {0} de maná y {1} de vida
@@ -10207,8 +10425,8 @@ Mods: {
 				DisplayName: Centelleo
 				Tooltip:
 					'''
-					Invoca un espíritu compuesto de estrellas distantes  
-					El espíritu generará energía curativa que los jugadores podrán recoger si estás herido  
+					Invoca un espíritu compuesto de estrellas distantes
+					El espíritu generará energía curativa que los jugadores podrán recoger si estás herido
 					Se gasta 10 de maná al generar energía curativa
 					'''
 				ScalingTooltip:
@@ -10236,7 +10454,7 @@ Mods: {
 				DisplayName: Forjaguerras
 				Tooltip:
 					'''
-					Clic derecho: genera un yunque mágico en la posición del cursor  
+					Clic derecho: genera un yunque mágico en la posición del cursor
 					Golpear el yunque crea un campo de metal protector para aliados
 					'''
 			}
@@ -10245,9 +10463,9 @@ Mods: {
 				DisplayName: Túnica del Hechicero
 				Tooltip:
 					'''
-					-25% de daño no radiante  
-					+25% de daño radiante  
-					+7% de probabilidad de crítico radiante  
+					-25% de daño no radiante
+					+25% de daño radiante
+					+7% de probabilidad de crítico radiante
 					Los hechizos de curación restauran 2 puntos de vida adicionales
 					'''
 			}
@@ -10664,11 +10882,8 @@ Mods: {
 
 			TheLostCross: {
 				DisplayName: La Cruz Perdida
-				Tooltip:
-					'''
-					'Te recuerda a un viejo amigo...'
-					Los hechizos de curación aumentan la defensa del objetivo en 14 durante 15 segundos
-					'''
+				Tooltip: Los hechizos de curación aumentan la defensa del objetivo en {0} durante {1} segundos
+				FluffTooltip: "'Te recuerda a un viejo amigo...'"
 			}
 
 			WitherStaff: {
@@ -10725,8 +10940,9 @@ Mods: {
 					'''
 				SetBonus:
 					'''
-					La reducción de daño aumenta en {0}% por cada {1}% de vida perdida
-					La reducción máxima se alcanza con {2}% mientras estás por debajo de {1}% de vida
+					Los enemigos tienen más probabilidades de atacarte
+					Aumenta un {0}% la resistencia al daño por cada {1}% de vida perdida
+					El aumento de resistencia al daño alcanza su máximo de {2}% mientras estás por debajo del {1}% de vida
 					'''
 			}
 
@@ -10883,7 +11099,7 @@ Mods: {
 				DisplayName: Catalizador Turbio
 				Tooltip:
 					'''
-					La maná máxima aumenta en 20  
+					La maná máxima aumenta en 20
 					Cada sexto hechizo es gratuito y te devuelve el coste de maná
 					'''
 			}
@@ -10917,7 +11133,7 @@ Mods: {
 				DisplayName: Esporas
 				Tooltip:
 					'''
-					Lanza una cápsula de esporas teledirigida que infecta a los enemigos con 'El Resplandor'  
+					Lanza una cápsula de esporas teledirigida que infecta a los enemigos con 'El Resplandor'
 					Si el enemigo muere, se liberan más cápsulas de esporas
 					'''
 			}
@@ -10931,7 +11147,7 @@ Mods: {
 				DisplayName: Piedra de la Marea
 				Tooltip:
 					'''
-					La maná máxima aumenta en 20  
+					La maná máxima aumenta en 20
 					Mientras sostienes un arma mágica, recuperas el 3% de tu maná máximo por segundo
 					'''
 			}
@@ -10940,7 +11156,7 @@ Mods: {
 				DisplayName: Portal Temporal
 				Tooltip:
 					'''
-					Canaliza un gran campo de magia ralentizadora  
+					Canaliza un gran campo de magia ralentizadora
 					Los enemigos y proyectiles hostiles dentro del campo se ralentizan
 					'''
 			}
@@ -10959,7 +11175,7 @@ Mods: {
 				DisplayName: Leotardos del Caballero Blanco
 				Tooltip:
 					'''
-					+10% de daño mágico  
+					+10% de daño mágico
 					+8% de velocidad de movimiento
 					'''
 			}
@@ -10968,12 +11184,12 @@ Mods: {
 				DisplayName: Máscara del Caballero Blanco
 				Tooltip:
 					'''
-					+5% de daño mágico  
+					+5% de daño mágico
 					+5% de probabilidad de crítico mágico
 					'''
 				SetBonus:
 					'''
-					{0}% del maná que gastas se almacena como energía, hasta un máximo de {1}  
+					{0}% del maná que gastas se almacena como energía, hasta un máximo de {1}
 					Al presionar la tecla '{$Keybinds.ArmorAbility.DisplayName}', gastarás energía para restaurar hasta {2} de maná y {3} de vida
 					'''
 			}
@@ -10982,7 +11198,7 @@ Mods: {
 				DisplayName: Túnica del Caballero Blanco
 				Tooltip:
 					'''
-					+5% de daño mágico  
+					+5% de daño mágico
 					+6% de probabilidad de crítico mágico
 					'''
 			}
@@ -10991,7 +11207,7 @@ Mods: {
 				DisplayName: Notas de Investigación Alienígena
 				Tooltip:
 					'''
-					'Hay menciones de vacas por todos lados en esto'  
+					'Hay menciones de vacas por todos lados en esto'
 					Invoca una sonda alienígena curiosa
 					'''
 			}
@@ -11173,7 +11389,7 @@ Mods: {
 				DisplayName: Ira del Destructor
 				Tooltip:
 					'''
-					No requiere munición  
+					No requiere munición
 					Dispara rápidamente flechas láser
 					'''
 			}
@@ -11192,8 +11408,8 @@ Mods: {
 				DisplayName: Avaricia del Holandés
 				Tooltip:
 					'''
-					Lanza una ráfaga dorada mágica que puede recoger monedas a distancia  
-					Aumenta su tamaño y daño por cada moneda recogida hasta un 100%  
+					Lanza una ráfaga dorada mágica que puede recoger monedas a distancia
+					Aumenta su tamaño y daño por cada moneda recogida hasta un 100%
 					Los enemigos asesinados soltarán más dinero
 					'''
 			}
@@ -11217,7 +11433,7 @@ Mods: {
 				DisplayName: Cañón de Mano
 				Tooltip:
 					'''
-					Te permite lanzar Cargas Ardientes  
+					Te permite lanzar Cargas Ardientes
 					Tiene un retroceso extremadamente alto que te lanza hacia atrás
 					'''
 			}
@@ -11276,7 +11492,7 @@ Mods: {
 				DisplayName: Timón del Barco
 				Tooltip:
 					'''
-					Lanza hasta dos grandes timones  
+					Lanza hasta dos grandes timones
 					Los enemigos asesinados soltarán más dinero
 					'''
 			}
@@ -11285,8 +11501,8 @@ Mods: {
 				DisplayName: Taser de Chispas
 				Tooltip:
 					'''
-					Lanza un tajo eléctrico con arco estático  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza un tajo eléctrico con arco estático
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -11323,7 +11539,7 @@ Mods: {
 				DisplayName: Disfraz Sagrado Antiguo
 				Tooltip:
 					'''
-					+25% de daño con armas arrojadizas  
+					+25% de daño con armas arrojadizas
 					+8% de velocidad y probabilidad crítica con armas arrojadizas
 					'''
 			}
@@ -11357,7 +11573,7 @@ Mods: {
 				DisplayName: Túnica de Aguamarina
 				Tooltip:
 					'''
-					La maná máxima aumenta en 40  
+					La maná máxima aumenta en 40
 					Reduce el uso de maná en un 8%
 					'''
 			}
@@ -11401,13 +11617,13 @@ Mods: {
 				DisplayName: Casco de Conducto
 				Tooltip:
 					'''
-					+12% de daño con armas marcianas  
-					+5% de reducción de daño  
-					+10% de probabilidad de golpe crítico
+					+{0}% de daño con armas marcianas
+					+{1}% de probabilidad de golpe crítico
+					+{2}% de resistencia al daño
 					'''
 				SetBonus:
 					'''
-					Al moverte, generas hasta {0} anillos estáticos, cada uno otorga escudo de vida  
+					Al moverte, generas hasta {0} anillos estáticos, cada uno otorga escudo de vida
 					Al estar completamente cargado, una burbuja de energía te protegerá de un ataque
 					'''
 			}
@@ -11416,9 +11632,9 @@ Mods: {
 				DisplayName: Leotardos de Conducto
 				Tooltip:
 					'''
-					+16% de daño con armas marcianas  
-					+5% de reducción de daño  
-					+20% de velocidad de movimiento
+					+{0}% de daño con armas marcianas
+					+{1}% de resistencia al daño
+					+{2}% de velocidad de movimiento
 					'''
 			}
 
@@ -11426,9 +11642,9 @@ Mods: {
 				DisplayName: Traje Conductivo
 				Tooltip:
 					'''
-					+22% de daño con armas marcianas  
-					+8% de reducción de daño  
-					Aumenta el daño en 1 por cada enemigo cercano
+					+{0}% de daño con armas marcianas
+					+{1}% de resistencia al daño
+					Aumenta el daño en {2} por cada enemigo cercano
 					'''
 			}
 
@@ -11481,7 +11697,7 @@ Mods: {
 				DisplayName: Guía para Superar la Pena
 				Tooltip:
 					'''
-					Evita que los aliados afecten tu movimiento o posición  
+					Evita que los aliados afecten tu movimiento o posición
 					Haz clic derecho para desactivar los efectos
 					'''
 			}
@@ -11490,7 +11706,7 @@ Mods: {
 				DisplayName: Guía para Superar la Pena (Inactiva)
 				Tooltip:
 					'''
-					Evita que los aliados afecten tu movimiento o posición  
+					Evita que los aliados afecten tu movimiento o posición
 					Los efectos están actualmente inactivos, haz clic derecho para reactivarlos
 					'''
 			}
@@ -11499,12 +11715,12 @@ Mods: {
 				DisplayName: Sombrero Sagrado
 				Tooltip:
 					'''
-					+10% de velocidad de regeneración de inspiración  
+					+10% de velocidad de regeneración de inspiración
 					+8% de daño sinfónico y velocidad de ejecución
 					'''
 				SetBonus:
 					'''
-					Te vuelves inmune tras golpear a un enemigo  
+					Te vuelves inmune tras golpear a un enemigo
 					Aumenta la duración de tus potenciadores sinfónicos en {0} {^0:segundo;segundos}
 					'''
 			}
@@ -11513,13 +11729,13 @@ Mods: {
 				DisplayName: Capucha Sagrada
 				Tooltip:
 					'''
-					-20% de daño no radiante  
-					+20% de daño radiante  
+					-20% de daño no radiante
+					+20% de daño radiante
 					-20% de coste de maná y aumenta la regeneración de maná
 					'''
 				SetBonus:
 					'''
-					Te vuelves inmune tras golpear a un enemigo  
+					Te vuelves inmune tras golpear a un enemigo
 					Los hechizos de curación restauran {0} puntos de vida adicionales
 					'''
 			}
@@ -11528,7 +11744,7 @@ Mods: {
 				DisplayName: Disfraz Sagrado
 				Tooltip:
 					'''
-					+25% de daño con armas arrojadizas  
+					+25% de daño con armas arrojadizas
 					+8% de velocidad de lanzamiento y probabilidad de crítico
 					'''
 			}
@@ -11537,7 +11753,7 @@ Mods: {
 				DisplayName: Talismán Maldito
 				Tooltip:
 					'''
-					'Consume a tus enemigos desde dentro hacia afuera'  
+					'Consume a tus enemigos desde dentro hacia afuera'
 					Los enemigos golpeados reciben +50% de daño por efectos de daño en el tiempo
 					'''
 			}
@@ -11588,7 +11804,7 @@ Mods: {
 				DisplayName: Mano del Mago
 				Tooltip:
 					'''
-					Te permite controlar una 'mano mágica' que puede levantar enemigos, NPCs del pueblo o ítems cercanos  
+					Te permite controlar una 'mano mágica' que puede levantar enemigos, NPCs del pueblo o ítems cercanos
 					No puede interactuar con objetos si está demasiado lejos del jugador
 					'''
 			}
@@ -11612,7 +11828,7 @@ Mods: {
 				DisplayName: Medallón de Magma
 				Tooltip:
 					'''
-					'Parece hecho de un material familiar'  
+					'Parece hecho de un material familiar'
 					Los enemigos que golpees reciben 50% más de daño de efectos de quemadura prolongados
 					'''
 			}
@@ -11646,7 +11862,7 @@ Mods: {
 				DisplayName: Túnica de Ópalo
 				Tooltip:
 					'''
-					La maná máxima aumenta en 40  
+					La maná máxima aumenta en 40
 					Reduce el consumo de maná en un 8%
 					'''
 			}
@@ -11710,7 +11926,7 @@ Mods: {
 				DisplayName: Anillo de Unidad
 				Tooltip:
 					'''
-					Aumenta el daño en 1  
+					Aumenta el daño en 1
 					Aumenta el daño en 1 adicional por cada jugador cercano que también lo tenga equipado
 					'''
 			}
@@ -11779,7 +11995,7 @@ Mods: {
 				Tooltip:
 					'''
 					'No dejes que te derrumbe...'
-					Reapareces un 33% más rápido y con 15% más de vida  
+					Reapareces un 33% más rápido y con 15% más de vida
 					También obtienes más tiempo de invulnerabilidad y velocidad de movimiento al reaparecer
 					'''
 			}
@@ -11793,7 +12009,7 @@ Mods: {
 				DisplayName: Zancadas de Resorte
 				Tooltip:
 					'''
-					Te permite hacer un super salto triple  
+					Te permite hacer un super salto triple
 					Aumenta la resistencia a las caídas y permite saltos automáticos
 					'''
 			}
@@ -11847,7 +12063,7 @@ Mods: {
 				DisplayName: Bloque de Queso Antiguo
 				Tooltip:
 					'''
-					'Todos empezamos en algún lugar'  
+					'Todos empezamos en algún lugar'
 					Invoca una rata mascota que te seguirá
 					'''
 			}
@@ -11866,8 +12082,8 @@ Mods: {
 				DisplayName: Caparazón de Escarabajo Astral
 				Tooltip:
 					'''
-					El daño recibido se reduce en un 5%  
-					Generas constantemente un escudo de 20 de vida
+					Aumenta un {0}% la resistencia al daño
+					Generas constantemente un escudo de {1} de vida
 					'''
 			}
 
@@ -11875,7 +12091,7 @@ Mods: {
 				DisplayName: Apuñalador
 				Tooltip:
 					'''
-					Golpear la espalda de un enemigo siempre resulta en un golpe crítico con 400% de daño  
+					Golpear la espalda de un enemigo siempre resulta en un golpe crítico con 400% de daño
 					Mientras sostienes esta arma, los enemigos tienen mucha menos probabilidad de atacarte
 					'''
 			}
@@ -11884,9 +12100,9 @@ Mods: {
 				DisplayName: Bola y Cadena
 				Tooltip:
 					'''
-					'Esta cosa pesa bastante'  
-					Reduce el daño recibido en 10%  
-					Disminuye ligeramente la velocidad de movimiento y la altura del salto  
+					'Esta cosa pesa bastante'
+					Aumenta un {0}% la resistencia al daño
+					Disminuye ligeramente la velocidad de movimiento y la altura del salto
 					Otorga inmunidad a las bolas con cadena de los tambaleantes
 					'''
 			}
@@ -11925,7 +12141,7 @@ Mods: {
 				DisplayName: Fruta de Cactus
 				Tooltip:
 					'''
-					'A pesar de las espinas, parece sabrosa...'  
+					'A pesar de las espinas, parece sabrosa...'
 					Otorga inmunidad a los estados alterados al consumirla
 					'''
 			}
@@ -11964,7 +12180,7 @@ Mods: {
 				DisplayName: Cristal del Miramuerte
 				Tooltip:
 					'''
-					'Aquellos que observan su muerte demasiado, pronto enloquecen...'  
+					'Aquellos que observan su muerte demasiado, pronto enloquecen...'
 					Te teletransporta a tu última ubicación de muerte
 					'''
 			}
@@ -12043,7 +12259,7 @@ Mods: {
 				DisplayName: Verdugo
 				Tooltip:
 					'''
-					Golpes continuos aumentan la velocidad y el daño  
+					Golpes continuos aumentan la velocidad y el daño
 					Los ataques cargados al máximo reducen la defensa del enemigo
 					'''
 			}
@@ -12057,11 +12273,11 @@ Mods: {
 				DisplayName: Casco del Exiliado
 				Tooltip:
 					'''
-					'Cuando le dieron la espalda a Terraria, él les dio la espalda a ellos...'  
-					-8% de daño recibido  
-					+12% de daño  
-					+6% de probabilidad de crítico  
-					Tu Demonio Contratado inflige 50% más de daño y aplica llama sombría a los enemigos golpeados
+					'Cuando le dieron la espalda a Terraria, él les dio la espalda a ellos...'
+					+{0}% de daño
+					+{1}% de probabilidad de crítico
+					+{2}% de resistencia al daño
+					Tu Demonio Contratado inflige {3}% más de daño y aplica llama sombría a los enemigos golpeados
 					'''
 			}
 
@@ -12084,8 +12300,8 @@ Mods: {
 				DisplayName: Cristal de Portal
 				Tooltip:
 					'''
-					Te permite establecer un portal al que puedes regresar rápidamente  
-					Clic derecho para establecer tu portal  
+					Te permite establecer un portal al que puedes regresar rápidamente
+					Clic derecho para establecer tu portal
 					Clic izquierdo para teletransportarte a él
 					'''
 			}
@@ -12119,8 +12335,8 @@ Mods: {
 				DisplayName: Olla Hirviendo
 				Tooltip:
 					'''
-					Lanza rápidamente una botella con fugas de lava  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					Lanza rápidamente una botella con fugas de lava
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -12134,7 +12350,7 @@ Mods: {
 				DisplayName: Cuchillo Cinético
 				Tooltip:
 					'''
-					Lanza un tajo de cuchillo controlable que consume maná lentamente  
+					Lanza un tajo de cuchillo controlable que consume maná lentamente
 					Infringe daño adicional si atraviesa enemigos activamente
 					'''
 			}
@@ -12153,7 +12369,7 @@ Mods: {
 				DisplayName: Pinzas Resistentes
 				Tooltip:
 					'''
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -12187,7 +12403,7 @@ Mods: {
 				DisplayName: Garra de Cangrejo Masiva
 				Tooltip:
 					'''
-					Súbete a un cangrejo gigante  
+					Súbete a un cangrejo gigante
 					Mientras estás montado, puedes caminar sobre líquidos
 					'''
 			}
@@ -12201,7 +12417,7 @@ Mods: {
 				DisplayName: Amuleto del Monstruo
 				Tooltip:
 					'''
-					'Vamos a ponernos serios...'  
+					'Vamos a ponernos serios...'
 					Mientras estás en combate, tu daño, defensa y recuperación de vida aumentan con el tiempo
 					'''
 			}
@@ -12210,8 +12426,8 @@ Mods: {
 				DisplayName: Corazón del Nigromante
 				Tooltip:
 					'''
-					'Un líquido oscuro permanece dentro del corazón'  
-					Aumenta tu número máximo de torretas en 1  
+					'Un líquido oscuro permanece dentro del corazón'
+					Aumenta tu número máximo de torretas en 1
 					Disminuye tu regeneración de vida en un 20%
 					'''
 				SpecialTooltip: Los enemigos golpeados por la punta de los látigos de invocación reciben un {0}% de daño extra y generan hasta [c/{1}:{2}] moscas
@@ -12286,7 +12502,7 @@ Mods: {
 				DisplayName: Espejo del Hechicero
 				Tooltip:
 					'''
-					Te teletransporta a una ubicación aleatoria  
+					Te teletransporta a una ubicación aleatoria
 					Destabiliza tu cuerpo por 10 segundos después de usarlo
 					'''
 			}
@@ -12320,7 +12536,7 @@ Mods: {
 				DisplayName: Lanzapapas
 				Tooltip:
 					'''
-					'Parece que el Cocinero es un verdadero artesano'  
+					'Parece que el Cocinero es un verdadero artesano'
 					Usa papas como munición
 					'''
 			}
@@ -12329,7 +12545,7 @@ Mods: {
 				DisplayName: Maza de Vapor
 				Tooltip:
 					'''
-					'¡Cuidado si le pones el ventilador al máximo!'  
+					'¡Cuidado si le pones el ventilador al máximo!'
 					Cuando estás en el suelo, atrae enemigos cercanos y los corta en pedazos
 					'''
 			}
@@ -12348,7 +12564,7 @@ Mods: {
 				DisplayName: La Mina Marina
 				Tooltip:
 					'''
-					'Hay que estar loco para usar un explosivo encadenado'  
+					'Hay que estar loco para usar un explosivo encadenado'
 					Mientras gira, cada cuatro golpes lanza una explosión ardiente
 					'''
 			}
@@ -12367,7 +12583,7 @@ Mods: {
 				DisplayName: Desintegrador Vega
 				Tooltip:
 					'''
-					Convierte balas de mosquete en una dispersión de golpes energéticos  
+					Convierte balas de mosquete en una dispersión de golpes energéticos
 					Tiene una probabilidad de descargar un rayo inestable
 					'''
 			}
@@ -12387,14 +12603,29 @@ Mods: {
 				Tooltip: Dispara un torbellino torrencial
 			}
 
+			ABardPaint: {
+				DisplayName: Un Bardo
+				Tooltip: "'B. Mitts'"
+			}
+
 			AdorationoftheGoldBunnyPaint: {
 				DisplayName: Adoración al Conejo Dorado
 				Tooltip: "'H. Sixfore'"
 			}
 
+			AHealerFromTheDarkPaint: {
+				DisplayName: Un Sanador de la Oscuridad
+				Tooltip: "'B. Mitts'"
+			}
+
 			AquaticParadisePaint: {
 				DisplayName: Paraíso Acuático
 				Tooltip: "'C. Sonds'"
+			}
+
+			AThrowerPaint: {
+				DisplayName: Un Lanzador
+				Tooltip: "'B. Mitts'"
 			}
 
 			AToastPaint: {
@@ -12410,6 +12641,11 @@ Mods: {
 			BlankPainting: {
 				DisplayName: Pintura en Blanco
 				Tooltip: "'¡Podrías pintar cualquier cosa!'"
+			}
+
+			BornOfAbyssPaint: {
+				DisplayName: Nacido del Abismo
+				Tooltip: "'T. J. Proto'"
 			}
 
 			ChorusofAndrewPaint: {
@@ -12432,6 +12668,11 @@ Mods: {
 				Tooltip: "'S. Day'"
 			}
 
+			DownTheBunnyHillPaint: {
+				DisplayName: Colina Abajo del Conejito
+				Tooltip: "'M. Tea'"
+			}
+
 			EarthenEnergyPaint: {
 				DisplayName: Energía Terrenal
 				Tooltip: "'B. Mitts'"
@@ -12440,6 +12681,11 @@ Mods: {
 			EmpireofNightPaint: {
 				DisplayName: Imperio de la Noche
 				Tooltip: "'M. B. Nana'"
+			}
+
+			EnnuiPaint: {
+				DisplayName: Hastío
+				Tooltip: "'B. Mitts'"
 			}
 
 			EntirelyHerePaint: {
@@ -12451,9 +12697,9 @@ Mods: {
 				DisplayName: Momentos Finales
 				Tooltip:
 					'''
-					'D. Man'  
-					'Esta pintura conmemora a los valientes terrarianos que dieron  
-					su vida para proteger este mundo de la Amenaza del Torio  
+					'D. Man'
+					'Esta pintura conmemora a los valientes terrarianos que dieron
+					su vida para proteger este mundo de la Amenaza del Torio
 					Que no los olvidemos...'
 					'''
 			}
@@ -12476,6 +12722,16 @@ Mods: {
 			InconspicuousTunnelPaint: {
 				DisplayName: Túnel Poco Sospechoso
 				Tooltip: "'H. Sixfore'"
+			}
+
+			IsThisAPigronPaint: {
+				DisplayName: ¿Esto es un Cerdidragón?
+				Tooltip: "'O. Land'"
+			}
+
+			ItWasMadeForMeToSlamInPaint: {
+				DisplayName: Fue Hecho para que Yo lo Machaque
+				Tooltip: "'T. J. Proto'"
 			}
 
 			JellyintheWaterPaint: {
@@ -12503,6 +12759,11 @@ Mods: {
 				Tooltip: "'S. Cratch'"
 			}
 
+			LoadEmUpPaint: {
+				DisplayName: Cárgalos
+				Tooltip: "'Grafiteado por B. Mitts'"
+			}
+
 			LoudFootstepsPaint: {
 				DisplayName: Pisadas Fuertes
 				Tooltip: "'M. Earl'"
@@ -12513,9 +12774,29 @@ Mods: {
 				Tooltip: "'T. Flat'"
 			}
 
+			NidekTondoPaint: {
+				DisplayName: Nidek Tondo
+				Tooltip: "'O. Land'"
+			}
+
 			PaintedPiratePaint: {
 				DisplayName: Pirata Pintado
 				Tooltip: "'H. Carter'"
+			}
+
+			PlantsVsEatersPaint: {
+				DisplayName: Plantas contra Devoradores
+				Tooltip: "'N. Blu'"
+			}
+
+			PocketPalette1Paint: {
+				DisplayName: Paleta de Bolsillo 1
+				Tooltip: "'B. Mitts'"
+			}
+
+			PocketPalette2Paint: {
+				DisplayName: Paleta de Bolsillo 2
+				Tooltip: "'B. Mitts'"
 			}
 
 			PumpkinPaint: {
@@ -12558,6 +12839,11 @@ Mods: {
 				Tooltip: "'H. Sixfore'"
 			}
 
+			TheFallPaint: {
+				DisplayName: La Caída
+				Tooltip: "'E. Jimenez'"
+			}
+
 			TheFoggyFiferPaint: {
 				DisplayName: El Gaitero Nebuloso
 				Tooltip: "'B. Mitts'"
@@ -12573,9 +12859,19 @@ Mods: {
 				Tooltip: "'N. Blu'"
 			}
 
+			ThunderBeyondTheFlamePaint: {
+				DisplayName: Trueno Más Allá de la Llama
+				Tooltip: "'Anne Bourbonie'"
+			}
+
 			ThunderbirdPaint: {
 				DisplayName: Ave del Trueno
 				Tooltip: "'Desenterrado por S. Dew'"
+			}
+
+			ThunderInHarmonyPaint: {
+				DisplayName: Trueno en Armonía
+				Tooltip: "'Anne Bourbonie'"
 			}
 
 			ThunderOverDesertSkiesPaint: {
@@ -12586,6 +12882,11 @@ Mods: {
 			TitanicTrioPaint: {
 				DisplayName: Trío Titánico
 				Tooltip: "'S. Day'"
+			}
+
+			TrackerAboveTheSeaOfCloudsPaint: {
+				DisplayName: Rastreador sobre el Mar de Nubes
+				Tooltip: "'O. Land'"
 			}
 
 			TrackerandHermitsPaint: {
@@ -13117,7 +13418,7 @@ Mods: {
 				DisplayName: Plato Decorativo
 				Tooltip:
 					'''
-					Coloca una pieza decorativa de comida elegida  
+					Coloca una pieza decorativa de comida elegida
 					Haz clic derecho para cambiar el estilo
 					'''
 			}
@@ -13132,7 +13433,7 @@ Mods: {
 				# Life regen is increased when near a campfire
 				Tooltip:
 					'''
-					{$ItemTooltip.Campfire}  
+					{$ItemTooltip.Campfire}
 					Puede colocarse bajo el agua
 					'''
 			}
@@ -13566,7 +13867,7 @@ Mods: {
 				DisplayName: Bloque Marino con Fugas
 				Tooltip:
 					'''
-					'Filtra agua constantemente...'  
+					'Filtra agua constantemente...'
 					Solo filtrará agua si hay otro bloque de Profundidades Acuáticas dentro de {0} casillas debajo
 					'''
 			}
@@ -13580,7 +13881,7 @@ Mods: {
 				DisplayName: Bloque Marino Musgoso con Fugas
 				Tooltip:
 					'''
-					'Filtra agua constantemente...'  
+					'Filtra agua constantemente...'
 					Solo filtrará agua si hay otro bloque de Profundidades Acuáticas dentro de {0} casillas debajo
 					'''
 			}
@@ -15493,7 +15794,7 @@ Mods: {
 				DisplayName: Resonador de Medusa
 				Tooltip:
 					'''
-					Invoca a la Reina Medusa  
+					Invoca a la Reina Medusa
 					Solo se puede usar en la playa durante el día
 					'''
 			}
@@ -15522,8 +15823,8 @@ Mods: {
 				DisplayName: Colgante de Brisa Marina
 				Tooltip:
 					'''
-					'Quienes porten este colgante no temerán las profundidades...'  
-					Aumenta tu capacidad de respiración en un 50% y te otorga la habilidad de nadar  
+					'Quienes porten este colgante no temerán las profundidades...'
+					Aumenta tu capacidad de respiración en un 50% y te otorga la habilidad de nadar
 					Aumenta tu daño en un 10% cuando estás mojado
 					'''
 			}
@@ -15557,7 +15858,7 @@ Mods: {
 				DisplayName: Bolsa de Dardos
 				Tooltip:
 					'''
-					+10% de daño con armas de dardos  
+					+10% de daño con armas de dardos
 					La mayoría de los dardos tienen una probabilidad de ser recuperables tras el impacto
 					'''
 			}
@@ -15591,7 +15892,7 @@ Mods: {
 				DisplayName: Micro Lanzador
 				Tooltip:
 					'''
-					Dispara una ola dispersa de microcohetes teledirigidos  
+					Dispara una ola dispersa de microcohetes teledirigidos
 					Consume dos cohetes por uso
 					'''
 			}
@@ -15634,7 +15935,7 @@ Mods: {
 				DisplayName: Aplastador
 				Tooltip:
 					'''
-					Lanza una ráfaga de balas  
+					Lanza una ráfaga de balas
 					Tiene un retroceso extremadamente alto que te lanza hacia atrás
 					'''
 			}
@@ -15678,8 +15979,8 @@ Mods: {
 				DisplayName: Trigun
 				Tooltip:
 					'''
-					'Desata la estampida'  
-					Dispara en ráfagas de tres tiros  
+					'Desata la estampida'
+					Dispara en ráfagas de tres tiros
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
 			}
@@ -15728,8 +16029,8 @@ Mods: {
 				DisplayName: Grebas de Arenisca
 				Tooltip:
 					'''
-					'Envuelto por los vientos del desierto'  
-					+3% de velocidad de movimiento  
+					'Envuelto por los vientos del desierto'
+					+3% de velocidad de movimiento
 					+5% de daño con armas arrojadizas
 					'''
 			}
@@ -15738,8 +16039,8 @@ Mods: {
 				DisplayName: Casco de Arenisca
 				Tooltip:
 					'''
-					'Envuelto por los vientos del desierto'  
-					+2% de velocidad de movimiento  
+					'Envuelto por los vientos del desierto'
+					+2% de velocidad de movimiento
 					+5% de daño con armas arrojadizas
 					'''
 			}
@@ -15753,8 +16054,8 @@ Mods: {
 				DisplayName: Cota de Malla de Arenisca
 				Tooltip:
 					'''
-					'Envuelto por los vientos del desierto'  
-					+5% de velocidad de movimiento  
+					'Envuelto por los vientos del desierto'
+					+5% de velocidad de movimiento
 					+5% de daño con armas arrojadizas
 					'''
 			}
@@ -15773,8 +16074,8 @@ Mods: {
 				DisplayName: Lanzador Gauss
 				Tooltip:
 					'''
-					Lanza un suministro ilimitado de dagas de energía  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza un suministro ilimitado de dagas de energía
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -15803,8 +16104,8 @@ Mods: {
 				DisplayName: Llamador Estelar
 				Tooltip:
 					'''
-					'Uno debe tomar precauciones antes de contactar lo desconocido...'  
-					Envía una señal al espacio exterior  
+					'Uno debe tomar precauciones antes de contactar lo desconocido...'
+					Envía una señal al espacio exterior
 					Solo se puede usar en las tierras altas del cielo
 					'''
 			}
@@ -15841,7 +16142,11 @@ Mods: {
 
 			DurasteelBlade: {
 				DisplayName: Espada de Duracero
-				Tooltip: "'Forjada magistralmente por el Herrero'"
+				Tooltip:
+					'''
+					'Forjada magistralmente por el Herrero'
+					Los golpes te otorgan un escudo de {0} de vida, hasta un máximo de {1}
+					'''
 			}
 
 			DurasteelChainsaw: {
@@ -15853,7 +16158,7 @@ Mods: {
 				DisplayName: Coraza de Duracero
 				Tooltip:
 					'''
-					'Forjada magistralmente por el Herrero'  
+					'Forjada magistralmente por el Herrero'
 					+8% de daño
 					'''
 			}
@@ -15867,7 +16172,7 @@ Mods: {
 				DisplayName: Grebas de Duracero
 				Tooltip:
 					'''
-					'Forjadas magistralmente por el Herrero'  
+					'Forjadas magistralmente por el Herrero'
 					+8% de velocidad de movimiento
 					'''
 			}
@@ -15876,10 +16181,10 @@ Mods: {
 				DisplayName: Casco de Duracero
 				Tooltip:
 					'''
-					'Forjado magistralmente por el Herrero'  
+					'Forjado magistralmente por el Herrero'
 					+5% de probabilidad de golpe crítico
 					'''
-				SetBonus: Daño recibido reducido en {0}%
+				SetBonus: Aumenta un {0}% la resistencia al daño
 			}
 
 			DurasteelJackhammer: {
@@ -15909,7 +16214,11 @@ Mods: {
 
 			SteelBlade: {
 				DisplayName: Espada de Acero
-				Tooltip: "'Forjada con destreza por el Herrero'"
+				Tooltip:
+					'''
+					'Forjada con destreza por el Herrero'
+					Los golpes te otorgan un escudo de {0} de vida, hasta un máximo de {1}
+					'''
 			}
 
 			SteelBow: {
@@ -15935,7 +16244,7 @@ Mods: {
 			SteelHelmet: {
 				DisplayName: Casco de Acero
 				Tooltip: "'Forjado con destreza por el Herrero'"
-				SetBonus: Daño recibido reducido en {0}%
+				SetBonus: Aumenta un {0}% la resistencia al daño
 			}
 
 			SteelPickaxe: {
@@ -15947,8 +16256,8 @@ Mods: {
 				DisplayName: Hacha Arrojadiza de Acero
 				Tooltip:
 					'''
-					'Forjada con destreza por el Herrero'  
-					Inflige 25% más de daño al caer desde un arco  
+					'Forjada con destreza por el Herrero'
+					Inflige 25% más de daño al caer desde un arco
 					Vuela más lejos según la distancia del cursor con respecto al jugador
 					'''
 			}
@@ -15973,7 +16282,7 @@ Mods: {
 				DisplayName: Traje Astral
 				Tooltip:
 					'''
-					Aumenta tu número máximo de centinelas en 1  
+					Aumenta tu número máximo de centinelas en 1
 					Aumenta tu número máximo de súbditos en 1
 					'''
 			}
@@ -15987,7 +16296,7 @@ Mods: {
 				DisplayName: Bastón del Corazón Sangrante
 				Tooltip:
 					'''
-					Invoca un corazón palpitante que salpica sangre sobre los enemigos cercanos  
+					Invoca un corazón palpitante que salpica sangre sobre los enemigos cercanos
 					Si el corazón daña a más de 5 enemigos en una sola salpicadura, entrará en pánico y atacará más rápido
 					'''
 			}
@@ -15996,7 +16305,7 @@ Mods: {
 				DisplayName: Estandarte de Batalla
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, el daño de invocación del usuario aumenta en 5
 					'''
 			}
@@ -16005,7 +16314,7 @@ Mods: {
 				DisplayName: Estandarte de Recompensa
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, el daño de invocación generará algunas monedas
 					'''
 			}
@@ -16014,7 +16323,7 @@ Mods: {
 				DisplayName: Estandarte de Combate
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Cuando estás cerca, tu reducción de daño aumenta un 3% por cada espacio máximo de súbdito
 					'''
 			}
@@ -16023,7 +16332,7 @@ Mods: {
 				DisplayName: Estandarte de Moral
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, el daño de invocación del usuario tiene una pequeña probabilidad de curar
 					'''
 			}
@@ -16032,7 +16341,7 @@ Mods: {
 				DisplayName: Estandarte Piadoso
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, ...
 					'''
 			}
@@ -16041,7 +16350,7 @@ Mods: {
 				DisplayName: Estandarte de Poder
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, la torreta más cercana del usuario inflige 100% más de daño
 					'''
 			}
@@ -16050,7 +16359,7 @@ Mods: {
 				DisplayName: Estandarte de Precisión
 				Tooltip:
 					'''
-					{$Common.Tooltips.BannerPlacement}  
+					{$Common.Tooltips.BannerPlacement}
 					Mientras estés cerca, el daño de invocación del usuario tiene un 5% de probabilidad de golpe crítico
 					'''
 			}
@@ -16059,7 +16368,7 @@ Mods: {
 				DisplayName: Bastón de Mariposas
 				Tooltip:
 					'''
-					'Lo último en tecnología de mariposas'  
+					'Lo último en tecnología de mariposas'
 					Invoca 3 mariposas aleatorias para atacar a tus enemigos
 					'''
 			}
@@ -16083,8 +16392,8 @@ Mods: {
 				DisplayName: Escorpión de Cristal
 				Tooltip:
 					'''
-					'Aun atrapado en cristal, su aguijón conserva poder letal'  
-					Los ataques de súbditos tienen 15% de probabilidad de generar un escorpión de cristal  
+					'Aun atrapado en cristal, su aguijón conserva poder letal'
+					Los ataques de súbditos tienen 15% de probabilidad de generar un escorpión de cristal
 					Los ataques de súbditos infligen 3 de daño adicional mientras haya un escorpión activo
 					'''
 			}
@@ -16098,7 +16407,7 @@ Mods: {
 				DisplayName: Bastón Encantado
 				Tooltip:
 					'''
-					Invoca un escudo orbitante defensivo que aturde a los enemigos al golpearlos  
+					Invoca un escudo orbitante defensivo que aturde a los enemigos al golpearlos
 					Después de golpear, el escudo debe regenerarse
 					'''
 			}
@@ -16112,7 +16421,7 @@ Mods: {
 				DisplayName: Huevo Incubado
 				Tooltip:
 					'''
-					'Una incubación espeluznante ha ocurrido'  
+					'Una incubación espeluznante ha ocurrido'
 					Los ataques de súbditos y torretas tienen 10% de probabilidad de generar una horda de arañas
 					'''
 			}
@@ -16121,9 +16430,9 @@ Mods: {
 				DisplayName: Leotardos de Flor de Vida
 				Tooltip:
 					'''
-					'Eres uno con la naturaleza'  
-					Aumenta tu número máximo de súbditos  
-					+8% de daño de invocación  
+					'Eres uno con la naturaleza'
+					Aumenta tu número máximo de súbditos
+					+8% de daño de invocación
 					+15% de velocidad de movimiento
 					'''
 			}
@@ -16132,9 +16441,9 @@ Mods: {
 				DisplayName: Túnica de Flor de Vida
 				Tooltip:
 					'''
-					'Eres uno con la naturaleza'  
-					Aumenta tu número máximo de súbditos  
-					+10% de daño de invocación  
+					'Eres uno con la naturaleza'
+					Aumenta tu número máximo de súbditos
+					+10% de daño de invocación
 					Aumenta el retroceso de los súbditos
 					'''
 			}
@@ -16143,13 +16452,13 @@ Mods: {
 				DisplayName: Máscara de Flor de Vida
 				Tooltip:
 					'''
-					'Eres uno con la naturaleza'  
-					Aumenta tu número máximo de súbditos  
+					'Eres uno con la naturaleza'
+					Aumenta tu número máximo de súbditos
 					+8% de daño de invocación
 					'''
 				SetBonus:
 					'''
-					Los ataques de súbditos y torretas tienen {0}% de probabilidad de curarte al golpear  
+					Los ataques de súbditos y torretas tienen {0}% de probabilidad de curarte al golpear
 					No puedes recuperar más de {1} de vida cada {2} {^2:segundo;segundos}
 					'''
 			}
@@ -16163,19 +16472,12 @@ Mods: {
 				DisplayName: Bellota de Madera Viva
 				Tooltip:
 					'''
-					Invoca un brote de árbol viviente como tu familiar  
-					Solo puedes tener un familiar a la vez  
-					Clic derecho para seleccionar acciones para tu familiar  
-					Clic izquierdo para realizar la acción seleccionada
+					Invoca un brote de árbol viviente como tu familiar controlable
+					El Brote ataca automáticamente a los enemigos cercanos mientras sostengas esto como arma
+					[c/c87dff:Clic izquierdo] para lanzar una ráfaga de hojas
+					[c/c87dff:Clic central] para reunirse en el suelo cerca de la posición del cursor
+					[c/c87dff:Clic derecho] para invocar una oleada de raíces venenosas
 					'''
-
-				FamiliarStage: {
-					Return: Volver
-					Rally: Reunir
-					Target: Objetivo
-					Attack: Atacar
-					Ability: Habilidad
-				}
 			}
 
 			LivingWoodBoots: {
@@ -16198,7 +16500,7 @@ Mods: {
 				DisplayName: Savia de Madera Viva
 				Tooltip:
 					'''
-					Aumenta el daño de invocación en 1  
+					Aumenta el daño de invocación en 1
 					Aumenta el retroceso de los súbditos
 					'''
 			}
@@ -16217,9 +16519,9 @@ Mods: {
 				DisplayName: Cráneo Necrótico
 				Tooltip:
 					'''
-					+10% de daño de invocación  
-					Aumenta tu número máximo de súbditos  
-					Aumenta tu número máximo de torretas  
+					+10% de daño de invocación
+					Aumenta tu número máximo de súbditos
+					Aumenta tu número máximo de torretas
 					Los ataques de súbditos y torretas infligen 2 de daño adicional tras matar a un enemigo
 					'''
 				SpecialTooltip: Los enemigos golpeados por la punta de los látigos de invocación reciben un {0}% de daño extra, quedan malditos y generan hasta [c/{1}:{2}] fuegos fatuos
@@ -16230,8 +16532,8 @@ Mods: {
 				DisplayName: Filacteria
 				Tooltip:
 					'''
-					'La muerte no es el final para ti...'  
-					Recibir daño letal te devolverá al 25% de vida cada cuatro minutos  
+					'La muerte no es el final para ti...'
+					Recibir daño letal te devolverá al 25% de vida cada cuatro minutos
 					La recuperación de vida aumenta mientras la filacteria no esté en enfriamiento
 					'''
 			}
@@ -16240,8 +16542,8 @@ Mods: {
 				DisplayName: Arácnido Prehistórico
 				Tooltip:
 					'''
-					'Fósil de una época donde los arácnidos eran reyes'  
-					Los ataques de los súbditos tienen un 10% de probabilidad de generar una araña ámbar  
+					'Fósil de una época donde los arácnidos eran reyes'
+					Los ataques de los súbditos tienen un 10% de probabilidad de generar una araña ámbar
 					Los ataques de los súbditos infligen 2 de daño adicional mientras haya una araña ámbar activa
 					'''
 			}
@@ -16250,7 +16552,7 @@ Mods: {
 				DisplayName: Cristal de Adivinación
 				Tooltip:
 					'''
-					Aumenta tu número máximo de torretas  
+					Aumenta tu número máximo de torretas
 					Al presionar la tecla '{$Keybinds.AccessoryAbility.DisplayName}', se activa una mayor distancia de visión
 					'''
 			}
@@ -16259,8 +16561,8 @@ Mods: {
 				DisplayName: Piedra del Alma
 				Tooltip:
 					'''
-					'La piedra se alimenta lentamente de tu alma'  
-					+10% de daño de invocación  
+					'La piedra se alimenta lentamente de tu alma'
+					+10% de daño de invocación
 					Reduce tu vida máxima en 20
 					'''
 			}
@@ -16280,8 +16582,8 @@ Mods: {
 				Tooltip: Aumenta tu número máximo de súbditos en 1
 				SetBonus:
 					'''
-					Aumenta tu número máximo de súbditos en {0}  
-					Matar enemigos o dañar jefes continuamente genera esencias espirituales  
+					Aumenta tu número máximo de súbditos en {0}
+					Matar enemigos o dañar jefes continuamente genera esencias espirituales
 					Tras generar {1} esencias, se consumen al instante para curarte {2} de vida
 					'''
 			}
@@ -16291,8 +16593,8 @@ Mods: {
 				Tooltip: Aumenta tu número máximo de centinelas en 1
 				SetBonus:
 					'''
-					Aumenta tu número máximo de centinelas en {0}  
-					Matar enemigos o dañar continuamente a jefes genera esencias de alma  
+					Aumenta tu número máximo de centinelas en {0}
+					Matar enemigos o dañar continuamente a jefes genera esencias de alma
 					Al generar {1} esencias, se consumen instantáneamente para curarte {2} de vida
 					'''
 			}
@@ -16301,7 +16603,7 @@ Mods: {
 				DisplayName: Pez Escupidor
 				Tooltip:
 					'''
-					Invoca a un pez acuático que escupe hacia los enemigos  
+					Invoca a un pez acuático que escupe hacia los enemigos
 					El pez solo puede ser invocado dentro de un cuerpo de agua
 					'''
 			}
@@ -16310,7 +16612,7 @@ Mods: {
 				DisplayName: Reloj del Guardián de Vapor
 				Tooltip:
 					'''
-					Aumenta el daño de invocación en {0}%  
+					Aumenta el daño de invocación en {0}%
 					Tus centinelas duran para siempre y ganan hasta {1}% de daño en un periodo de {2} {^2:minuto;minutos}
 					'''
 			}
@@ -16339,7 +16641,7 @@ Mods: {
 				DisplayName: Bombardero de Terrario
 				Tooltip:
 					'''
-					Dispara rápidamente misiles cromáticos  
+					Dispara rápidamente misiles cromáticos
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
 			}
@@ -16348,9 +16650,9 @@ Mods: {
 				DisplayName: Coraza de Terrario
 				Tooltip:
 					'''
-					'Todos caerán ante tu poder...'  
-					La vida máxima aumenta en {0} y la regeneración de vida en {1}  
-					Daño aumentado en {2}%  
+					'Todos caerán ante tu poder...'
+					La vida máxima aumenta en {0} y la regeneración de vida en {1}
+					Daño aumentado en {2}%
 					Probabilidad de crítico aumentada en {3}%
 					'''
 			}
@@ -16369,10 +16671,10 @@ Mods: {
 				DisplayName: Defensor de Terrario
 				Tooltip:
 					'''
-					La vida máxima aumenta en 20  
-					Prolonga la invulnerabilidad tras ser golpeado  
-					Otorga inmunidad a la mayoría de estados alterados, retroceso y bloques ardientes  
-					Cuando tienes más del 25% de vida, absorbes el 25% del daño infligido a jugadores cercanos de tu equipo  
+					La vida máxima aumenta en 20
+					Prolonga la invulnerabilidad tras ser golpeado
+					Otorga inmunidad a la mayoría de estados alterados, retroceso y bloques ardientes
+					Cuando tienes más del 25% de vida, absorbes el 25% del daño infligido a jugadores cercanos de tu equipo
 					Cuando tienes menos del 25% de vida, regeneras rápidamente vida y obtienes defensa aumentada
 					'''
 			}
@@ -16386,9 +16688,9 @@ Mods: {
 				DisplayName: Grebas de Terrario
 				Tooltip:
 					'''
-					'Todos caerán ante tu poder...'  
-					La vida máxima aumenta en {0} y la regeneración de vida en {1}  
-					Daño aumentado en {2}%  
+					'Todos caerán ante tu poder...'
+					La vida máxima aumenta en {0} y la regeneración de vida en {1}
+					Daño aumentado en {2}%
 					Velocidad de movimiento aumentada en {3}%
 					'''
 			}
@@ -16397,14 +16699,14 @@ Mods: {
 				DisplayName: Casco de Terrario
 				Tooltip:
 					'''
-					'Todos caerán ante tu poder...'  
-					La vida máxima aumenta en {0} y la regeneración de vida en {1}  
-					Daño aumentado en {2}%  
+					'Todos caerán ante tu poder...'
+					La vida máxima aumenta en {0} y la regeneración de vida en {1}
+					Daño aumentado en {2}%
 					Mejora la visión en la oscuridad
 					'''
 				SetBonus:
 					'''
-					Las energías de Terraria buscarán protegerte en combate  
+					Las energías de Terraria buscarán protegerte en combate
 					Al presionar la tecla '{$Keybinds.ArmorAbility.DisplayName}', podrás cambiar y seleccionar un Enfoque de Clase
 					'''
 
@@ -16416,7 +16718,7 @@ Mods: {
 
 					Melee: {
 						Name: Enfoque Cuerpo a Cuerpo
-						Description: "{0}% de reducción de daño aumentada"
+						Description: Aumenta un {0}% la resistencia al daño
 					}
 
 					Ranged: {
@@ -16455,8 +16757,8 @@ Mods: {
 				DisplayName: Guadaña Sagrada de Terrarium
 				Tooltip:
 					'''
-					Gira rápidamente una guadaña prismática a tu alrededor  
-					Libera energía de terrarium dañina al usarse
+					Gira rápidamente una guadaña prismática a tu alrededor
+					Libera energía de terrarium dañina a tu alrededor mientras giras
 					'''
 			}
 
@@ -16474,9 +16776,9 @@ Mods: {
 				DisplayName: Propulsores de Partículas de Terrarium
 				Tooltip:
 					'''
-					Permite volar, correr a gran velocidad y mejora la movilidad sobre hielo  
-					+12% de velocidad de movimiento  
-					Puedes caminar sobre agua, miel y lava  
+					Permite volar, correr a gran velocidad y mejora la movilidad sobre hielo
+					+12% de velocidad de movimiento
+					Puedes caminar sobre agua, miel y lava
 					Otorga inmunidad a bloques ardientes y a la lava
 					'''
 			}
@@ -16490,8 +16792,8 @@ Mods: {
 				DisplayName: Cuchillo Ondulante de Terrarium
 				Tooltip:
 					'''
-					Lanza un suministro ilimitado de cuchillos energéticos con infusión elemental  
-					El uso excesivo del arma te agota, reduciendo mucho su daño  
+					Lanza un suministro ilimitado de cuchillos energéticos con infusión elemental
+					El uso excesivo del arma te agota, reduciendo mucho su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -16525,7 +16827,7 @@ Mods: {
 				DisplayName: Alas de Terrarium
 				Tooltip:
 					'''
-					Permite vuelo mejorado, mayor altura de salto y caída lenta  
+					Permite vuelo mejorado, mayor altura de salto y caída lenta
 					Emite un suave resplandor arcoíris
 					'''
 			}
@@ -16534,7 +16836,7 @@ Mods: {
 				DisplayName: Banda de Reposición
 				Tooltip:
 					'''
-					Aumenta la regeneración de Vida y Maná  
+					Aumenta la regeneración de Vida y Maná
 					Recibir más de 3 de daño recupera algo de Vida y Maná
 					'''
 			}
@@ -16551,14 +16853,18 @@ Mods: {
 
 			MagicThorHammer: {
 				DisplayName: Martillo de Thor: Mágico
-				Tooltip: Clic derecho en tu inventario para activar el Modo Cuerpo a Cuerpo
+				Tooltip:
+					'''
+					Al derrotar a un enemigo se liberan chispas hacia otros enemigos cercanos
+					Clic derecho en tu inventario para activar el Modo Cuerpo a Cuerpo
+					'''
 			}
 
 			MeleeThorHammer: {
 				DisplayName: Martillo de Thor: Cuerpo a Cuerpo
 				Tooltip:
 					'''
-					Tiene una probabilidad de aturdir a los enemigos al golpearlos  
+					Cada quinto golpe aturde al objetivo y te otorga velocidad de ataque brevemente
 					Clic derecho en tu inventario para activar el Modo a Distancia
 					'''
 			}
@@ -16570,7 +16876,11 @@ Mods: {
 
 			RangedThorHammer: {
 				DisplayName: Martillo de Thor: A Distancia
-				Tooltip: Clic derecho en tu inventario para activar el Modo Mágico
+				Tooltip:
+					'''
+					Gana velocidad de ataque por cada enemigo cercano a tu alrededor
+					Clic derecho en tu inventario para activar el Modo Mágico
+					'''
 			}
 
 			StrangeCrate: {
@@ -16616,7 +16926,7 @@ Mods: {
 				DisplayName: Grebas de Torio
 				Tooltip:
 					'''
-					'Late con energía'  
+					'Late con energía'
 					+2% de probabilidad de golpe crítico
 					'''
 			}
@@ -16625,7 +16935,7 @@ Mods: {
 				DisplayName: Casco de Torio
 				Tooltip:
 					'''
-					'Late con energía'  
+					'Late con energía'
 					+2% de probabilidad de golpe crítico
 					'''
 				SetBonus: El daño infligido aumenta en {0}%
@@ -16635,7 +16945,7 @@ Mods: {
 				DisplayName: Cota de Torio
 				Tooltip:
 					'''
-					'Late con energía'  
+					'Late con energía'
 					+2% de probabilidad de golpe crítico
 					'''
 			}
@@ -16659,7 +16969,7 @@ Mods: {
 				DisplayName: Escudo de Torio
 				Tooltip:
 					'''
-					La defensa aumenta en 3  
+					La defensa aumenta en 3
 					Generas constantemente un escudo de 16 puntos de vida
 					'''
 			}
@@ -16688,8 +16998,8 @@ Mods: {
 				DisplayName: Fin del Ángel
 				Tooltip:
 					'''
-					Clava cuatro lanzas cósmicas en un enemigo para causar una gran explosión de daño  
-					El uso excesivo de esta arma te agota, reduciendo enormemente su daño  
+					Clava cuatro lanzas cósmicas en un enemigo para causar una gran explosión de daño
+					El uso excesivo de esta arma te agota, reduciendo enormemente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -16698,7 +17008,7 @@ Mods: {
 				DisplayName: Frasco Afrodisíaco
 				Tooltip:
 					'''
-					Estalla en una nube de humo seductor al impactar  
+					Estalla en una nube de humo seductor al impactar
 					Vuelve increíblemente atractiva cualquier nube de gas de plaga cercana
 					'''
 			}
@@ -16712,7 +17022,7 @@ Mods: {
 				DisplayName: Hacha Hoja
 				Tooltip:
 					'''
-					Las hojas de hacha se incrustan en los bloques al impactar  
+					Las hojas de hacha se incrustan en los bloques al impactar
 					Haz clic derecho para hacer que todas las hojas regresen hacia ti
 					'''
 			}
@@ -16726,7 +17036,7 @@ Mods: {
 				DisplayName: Bate Tosco
 				Tooltip:
 					'''
-					Clic derecho para lanzar una pelota al aire  
+					Clic derecho para lanzar una pelota al aire
 					Clic izquierdo para batear, golpeando cualquier pelota cercana
 					'''
 			}
@@ -16740,7 +17050,7 @@ Mods: {
 				DisplayName: Shuriken Florido
 				Tooltip:
 					'''
-					Estalla en pétalos giratorios tras un breve retardo  
+					Estalla en pétalos giratorios tras un breve retardo
 					Daño a enemigos te otorga recuperación de vida brevemente
 					'''
 			}
@@ -16754,7 +17064,7 @@ Mods: {
 				DisplayName: Agarre Óseo
 				Tooltip:
 					'''
-					Recoger un objeto arrojadizo tiene un 33% de probabilidad de duplicarlo y aumentar tu velocidad de lanzamiento  
+					Recoger un objeto arrojadizo tiene un 33% de probabilidad de duplicarlo y aumentar tu velocidad de lanzamiento
 					Este efecto solo se puede activar una vez cada medio segundo fuera de combate
 					'''
 			}
@@ -16788,8 +17098,8 @@ Mods: {
 				DisplayName: Carnwennan
 				Tooltip:
 					'''
-					Lanza tres imágenes de la legendaria daga  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza tres imágenes de la legendaria daga
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -16808,7 +17118,7 @@ Mods: {
 				DisplayName: Bomba Mecánica
 				Tooltip:
 					'''
-					Explota en un pequeño campo de dilatación temporal  
+					Explota en un pequeño campo de dilatación temporal
 					Los enemigos y proyectiles hostiles dentro del campo se ralentizan
 					'''
 			}
@@ -16822,7 +17132,7 @@ Mods: {
 				DisplayName: Frasco de Combustión
 				Tooltip:
 					'''
-					Estalla en llamas al impactar  
+					Estalla en llamas al impactar
 					Provoca que el gas de plaga cercano explote violentamente
 					'''
 			}
@@ -16831,7 +17141,7 @@ Mods: {
 				DisplayName: Frasco Corrosivo
 				Tooltip:
 					'''
-					Estalla en una nube tóxica al impactar  
+					Estalla en una nube tóxica al impactar
 					Convierte el gas de plaga cercano en altamente corrosivo
 					'''
 			}
@@ -16840,7 +17150,7 @@ Mods: {
 				DisplayName: Globo del Corruptor
 				Tooltip:
 					'''
-					Clic izquierdo para lanzar un globo lleno de fuego maldito  
+					Clic izquierdo para lanzar un globo lleno de fuego maldito
 					Clic derecho para lanzar un dardo débil que puede reventar el globo y liberar su contenido
 					'''
 			}
@@ -16854,7 +17164,7 @@ Mods: {
 				DisplayName: Globo de Cristal
 				Tooltip:
 					'''
-					Clic izquierdo para lanzar un globo de cristal deslumbrante  
+					Clic izquierdo para lanzar un globo de cristal deslumbrante
 					Clic derecho para lanzar un dardo débil que puede reventar el globo y liberar su contenido
 					'''
 			}
@@ -16868,7 +17178,7 @@ Mods: {
 				DisplayName: Parche del Hombre Muerto
 				Tooltip:
 					'''
-					Los golpes críticos con armas arrojadizas marcan al objetivo como condenado  
+					Los golpes críticos con armas arrojadizas marcan al objetivo como condenado
 					Si muere en cinco segundos, daña fuertemente y desgarra a todos los enemigos cercanos
 					'''
 			}
@@ -16882,8 +17192,8 @@ Mods: {
 				DisplayName: Colmillo de Dragón
 				Tooltip:
 					'''
-					Explota en un cono de fuego de dragón al golpear  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Explota en un cono de fuego de dragón al golpear
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -16892,7 +17202,7 @@ Mods: {
 				DisplayName: Electro-Reboteador
 				Tooltip:
 					'''
-					Lanza un platillo volador que regresa y puede paralizar enemigos al golpear  
+					Lanza un platillo volador que regresa y puede paralizar enemigos al golpear
 					15% de probabilidad de no ser consumido al lanzarse
 					'''
 			}
@@ -16901,8 +17211,8 @@ Mods: {
 				DisplayName: Desentrañador
 				Tooltip:
 					'''
-					Lanza una daga viscosa que te cura al impactar con un enemigo  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza una daga viscosa que te cura al impactar con un enemigo
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -16921,7 +17231,7 @@ Mods: {
 				DisplayName: Globo Supurante
 				Tooltip:
 					'''
-					Clic izquierdo para lanzar un globo lleno de ícor  
+					Clic izquierdo para lanzar un globo lleno de ícor
 					Clic derecho para lanzar un dardo débil que puede reventar el globo y liberar su contenido
 					'''
 			}
@@ -16930,7 +17240,7 @@ Mods: {
 				DisplayName: Lanzador Fúngico
 				Tooltip:
 					'''
-					Lanza un hongo frágil que se rompe al golpear a un enemigo  
+					Lanza un hongo frágil que se rompe al golpear a un enemigo
 					El daño infecta al objetivo con micelio
 					'''
 			}
@@ -16939,7 +17249,7 @@ Mods: {
 				DisplayName: Guardián Fúngico
 				Tooltip:
 					'''
-					+12% de daño con armas arrojadizas  
+					+12% de daño con armas arrojadizas
 					+5% de velocidad de lanzamiento
 					'''
 			}
@@ -16948,8 +17258,8 @@ Mods: {
 				DisplayName: Gorro Fúngico
 				Tooltip:
 					'''
-					+8% de daño con armas arrojadizas  
-					33% de probabilidad de no consumir objetos arrojadizos  
+					+8% de daño con armas arrojadizas
+					33% de probabilidad de no consumir objetos arrojadizos
 					Aumenta tus puntos máximos de técnica en 1
 					'''
 			}
@@ -16958,7 +17268,7 @@ Mods: {
 				DisplayName: Leotardos Fúngicos
 				Tooltip:
 					'''
-					+10% de daño con armas arrojadizas  
+					+10% de daño con armas arrojadizas
 					+5% de probabilidad de golpe crítico arrojadizo
 					'''
 			}
@@ -16967,7 +17277,7 @@ Mods: {
 				DisplayName: Contenedor de Gas
 				Tooltip:
 					'''
-					Expulsa gas nocivo de plaga al impactar contra un enemigo o superficie  
+					Expulsa gas nocivo de plaga al impactar contra un enemigo o superficie
 					El gas de plaga puede reaccionar con otras mezclas de frascos, activando efectos volátiles distintos
 					'''
 			}
@@ -16991,8 +17301,8 @@ Mods: {
 				DisplayName: Angustia de la Luz
 				Tooltip:
 					'''
-					Lanza una daga maldita por la luz, que consume lentamente a los enemigos que golpea  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					Lanza una daga maldita por la luz, que consume lentamente a los enemigos que golpea
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17011,8 +17321,8 @@ Mods: {
 				DisplayName: Agarre Magneto
 				Tooltip:
 					'''
-					Aumenta el rango de recolección de armas arrojadizas en el suelo  
-					Recolectar un arma arrojadiza tiene 33% de probabilidad de duplicarla y aumentar tu velocidad de lanzamiento  
+					Aumenta el rango de recolección de armas arrojadizas en el suelo
+					Recolectar un arma arrojadiza tiene 33% de probabilidad de duplicarla y aumentar tu velocidad de lanzamiento
 					Este efecto solo puede activarse una vez cada medio segundo fuera de combate
 					'''
 			}
@@ -17021,7 +17331,7 @@ Mods: {
 				DisplayName: Cantimplora de Sirena
 				Tooltip:
 					'''
-					Las armas arrojadizas no consumibles tardan un 60% más en agotarte  
+					Las armas arrojadizas no consumibles tardan un 60% más en agotarte
 					Cuanto menos agotado estés, más daño (hasta 15%) harán las armas arrojadizas no consumibles
 					'''
 			}
@@ -17040,7 +17350,7 @@ Mods: {
 				DisplayName: Granada de Morel
 				Tooltip:
 					'''
-					Lanza una ráfaga de esporas brillantes al colisionar  
+					Lanza una ráfaga de esporas brillantes al colisionar
 					El daño infecta al objetivo con micelio
 					'''
 			}
@@ -17049,7 +17359,7 @@ Mods: {
 				DisplayName: Puñal de Náyade
 				Tooltip:
 					'''
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17063,7 +17373,7 @@ Mods: {
 				DisplayName: Frasco de Nitrógeno
 				Tooltip:
 					'''
-					Explota en una nube congelante al impactar  
+					Explota en una nube congelante al impactar
 					Congela instantáneamente el gas de plaga cercano
 					'''
 			}
@@ -17077,8 +17387,8 @@ Mods: {
 				DisplayName: Antorcha Olímpica
 				Tooltip:
 					'''
-					El daño con armas arrojadizas aumenta tu velocidad de movimiento en 1% hasta un 25%  
-					El daño con armas arrojadizas aumenta tu velocidad de lanzamiento en 0.4% hasta un 10%  
+					El daño con armas arrojadizas aumenta tu velocidad de movimiento en 1% hasta un 25%
+					El daño con armas arrojadizas aumenta tu velocidad de lanzamiento en 0.4% hasta un 10%
 					Estos efectos desaparecen tras 3 segundos sin hacer daño arrojadizo
 					'''
 			}
@@ -17087,7 +17397,7 @@ Mods: {
 				DisplayName: Empuñadura Acolchada
 				Tooltip:
 					'''
-					Recoger un objeto de lanzamiento tiene un 25% de probabilidad de duplicarlo  
+					Recoger un objeto de lanzamiento tiene un 25% de probabilidad de duplicarlo
 					Este efecto solo puede activarse una vez cada medio segundo mientras estás fuera de combate
 					'''
 			}
@@ -17101,8 +17411,8 @@ Mods: {
 				DisplayName: Losa del Faraón
 				Tooltip:
 					'''
-					Lanza una losa de piedra piramidal ancestral que libera gusanos teledirigidos al impactar  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					Lanza una losa de piedra piramidal ancestral que libera gusanos teledirigidos al impactar
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17116,7 +17426,7 @@ Mods: {
 				DisplayName: Bolsa del Pirata
 				Tooltip:
 					'''
-					Los enemigos eliminados con daño de lanzamiento liberan una ráfaga de monedas dañinas  
+					Los enemigos eliminados con daño de lanzamiento liberan una ráfaga de monedas dañinas
 					Los enemigos golpeados por las monedas son desgarrados y sueltan más dinero al morir
 					'''
 			}
@@ -17125,8 +17435,8 @@ Mods: {
 				DisplayName: Atuendo del Doctor de la Peste
 				Tooltip:
 					'''
-					'¿Qué brebaje tan repugnante estarás preparando?'  
-					+14% de daño con armas arrojadizas  
+					'¿Qué brebaje tan repugnante estarás preparando?'
+					+14% de daño con armas arrojadizas
 					+10% de velocidad de lanzamiento
 					'''
 			}
@@ -17135,8 +17445,8 @@ Mods: {
 				DisplayName: Leotardos del Doctor de la Peste
 				Tooltip:
 					'''
-					'¿Qué brebaje tan repugnante estarás preparando?'  
-					+14% de daño con armas arrojadizas  
+					'¿Qué brebaje tan repugnante estarás preparando?'
+					+14% de daño con armas arrojadizas
 					+10% de probabilidad de crítico con armas arrojadizas
 					'''
 			}
@@ -17145,9 +17455,9 @@ Mods: {
 				DisplayName: Máscara del Doctor de la Peste
 				Tooltip:
 					'''
-					'¿Qué brebaje tan repugnante estarás preparando?'  
-					+12% de daño con armas arrojadizas  
-					33% de probabilidad de no consumir objetos arrojadizos  
+					'¿Qué brebaje tan repugnante estarás preparando?'
+					+12% de daño con armas arrojadizas
+					33% de probabilidad de no consumir objetos arrojadizos
 					Aumenta tus puntos máximos de técnica en 1
 					'''
 			}
@@ -17156,7 +17466,7 @@ Mods: {
 				DisplayName: Frasco de Plasma
 				Tooltip:
 					'''
-					Estalla en una nube solar al impactar  
+					Estalla en una nube solar al impactar
 					Hace que el gas de peste cercano arda violentamente, aturdiendo a los enemigos cercanos
 					'''
 			}
@@ -17170,8 +17480,8 @@ Mods: {
 				DisplayName: Rasgador de Grietas
 				Tooltip:
 					'''
-					Atrae a los enemigos antes de explotar violentamente en energía del vacío  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					Atrae a los enemigos antes de explotar violentamente en energía del vacío
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17180,8 +17490,8 @@ Mods: {
 				DisplayName: Puño Cohete
 				Tooltip:
 					'''
-					'Perfecto para noquear a alguien a un kilómetro'  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					'Perfecto para noquear a alguien a un kilómetro'
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17200,8 +17510,8 @@ Mods: {
 				DisplayName: Kusarigama Sombrío
 				Tooltip:
 					'''
-					Lanza una guadaña encadenada que aturde al regresar  
-					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño  
+					Lanza una guadaña encadenada que aturde al regresar
+					El uso excesivo de esta arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17210,9 +17520,9 @@ Mods: {
 				DisplayName: Atuendo del Maestro Sombrío
 				Tooltip:
 					'''
-					'Vive en las sombras y ataca con precisión'  
-					+15% de daño con armas arrojadizas  
-					+10% de velocidad de lanzamiento  
+					'Vive en las sombras y ataca con precisión'
+					+15% de daño con armas arrojadizas
+					+10% de velocidad de lanzamiento
 					+30% de velocidad de proyectil arrojadizo
 					'''
 			}
@@ -17221,9 +17531,9 @@ Mods: {
 				DisplayName: Máscara del Maestro Sombrío
 				Tooltip:
 					'''
-					'Vive en las sombras y ataca con precisión'  
-					+20% de daño con armas arrojadizas  
-					33% de probabilidad de no consumir objetos arrojadizos  
+					'Vive en las sombras y ataca con precisión'
+					+20% de daño con armas arrojadizas
+					33% de probabilidad de no consumir objetos arrojadizos
 					Aumenta tus puntos máximos de técnica en 2
 					'''
 			}
@@ -17232,9 +17542,9 @@ Mods: {
 				DisplayName: Pisadas del Maestro Sombrío
 				Tooltip:
 					'''
-					'Vive en las sombras y ataca con precisión'  
-					+20% de daño con armas arrojadizas  
-					+20% de probabilidad de crítico con armas arrojadizas  
+					'Vive en las sombras y ataca con precisión'
+					+20% de daño con armas arrojadizas
+					+20% de probabilidad de crítico con armas arrojadizas
 					+15% de velocidad de movimiento
 					'''
 			}
@@ -17258,7 +17568,7 @@ Mods: {
 				DisplayName: Rompe Helados
 				Tooltip:
 					'''
-					Clavar cinco conos de helado en un enemigo reduce su defensa permanentemente  
+					Clavar cinco conos de helado en un enemigo reduce su defensa permanentemente
 					15% de probabilidad de no consumirse al lanzar
 					'''
 			}
@@ -17272,7 +17582,7 @@ Mods: {
 				DisplayName: Sandalias del Espartano
 				Tooltip:
 					'''
-					El portador puede correr muy rápido  
+					El portador puede correr muy rápido
 					Mientras te mueves, generas puntos de técnica 25% más rápido
 					'''
 			}
@@ -17291,8 +17601,8 @@ Mods: {
 				DisplayName: Tijeras del Acechador
 				Tooltip:
 					'''
-					Golpear al mismo objetivo cuatro veces consecutivas causa una explosión sangrienta  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Golpear al mismo objetivo cuatro veces consecutivas causa una explosión sangrienta
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17301,8 +17611,8 @@ Mods: {
 				DisplayName: Devorador de Estrellas
 				Tooltip:
 					'''
-					Cada devorador de estrellas clavado en un enemigo aumenta en 25% el daño del siguiente  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Cada devorador de estrellas clavado en un enemigo aumenta en 25% el daño del siguiente
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17316,8 +17626,8 @@ Mods: {
 				DisplayName: Pudrición del Pantano
 				Tooltip:
 					'''
-					Puede infestar a un enemigo hasta cinco veces, causando daño acumulativo infinito  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Puede infestar a un enemigo hasta cinco veces, causando daño acumulativo infinito
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17326,9 +17636,9 @@ Mods: {
 				DisplayName: Pergamino de Técnica en Blanco
 				Tooltip:
 					'''
-					'Se usa para fabricar habilidades técnicas únicas'  
-					Después de activar una técnica, inflige daño con armas arrojadizas para cargar puntos de técnica  
-					Los puntos de técnica se degradan con el tiempo si no sigues haciendo daño  
+					'Se usa para fabricar habilidades técnicas únicas'
+					Después de activar una técnica, inflige daño con armas arrojadizas para cargar puntos de técnica
+					Los puntos de técnica se degradan con el tiempo si no sigues haciendo daño
 					Presiona la tecla '{$Keybinds.ThrowingTechnique.DisplayName}' para usar la habilidad de tu técnica activa
 					'''
 			}
@@ -17337,9 +17647,9 @@ Mods: {
 				DisplayName: Cuchillo de Terra
 				Tooltip:
 					'''
-					Clic izquierdo para lanzar dagas de terra rápidamente  
-					Clic derecho para lanzar un cuchillo perforante de terra que daña constantemente al objetivo  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Clic izquierdo para lanzar dagas de terra rápidamente
+					Clic derecho para lanzar un cuchillo perforante de terra que daña constantemente al objetivo
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17358,7 +17668,7 @@ Mods: {
 				DisplayName: Guía de Lanzamiento Experto: Volumen II
 				Tooltip:
 					'''
-					+10% de daño arrojadizo  
+					+10% de daño arrojadizo
 					El 20% de tu daño arrojadizo se duplica
 					'''
 			}
@@ -17367,8 +17677,8 @@ Mods: {
 				DisplayName: Guía de Lanzamiento Experto: Volumen III
 				Tooltip:
 					'''
-					+10% de daño arrojadizo  
-					+10% de velocidad de lanzamiento  
+					+10% de daño arrojadizo
+					+10% de velocidad de lanzamiento
 					El 25% de tu daño arrojadizo se duplica
 					'''
 			}
@@ -17382,8 +17692,8 @@ Mods: {
 				DisplayName: Carnwennan Verdadera
 				Tooltip:
 					'''
-					Lanza cinco imágenes encantadas de la legendaria daga  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza cinco imágenes encantadas de la legendaria daga
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17392,9 +17702,9 @@ Mods: {
 				DisplayName: Destripamiento Verdadero
 				Tooltip:
 					'''
-					Lanza una daga que consume vida  
-					Golpear a un enemigo libera una lluvia de sangre sobre él  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza una daga que consume vida
+					Golpear a un enemigo libera una lluvia de sangre sobre él
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17403,9 +17713,9 @@ Mods: {
 				DisplayName: Angustia de la Luz Verdadera
 				Tooltip:
 					'''
-					Lanza una daga que devora la luz  
-					Golpear a un enemigo libera una andanada de corrupción sobre él  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza una daga que devora la luz
+					Golpear a un enemigo libera una andanada de corrupción sobre él
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17419,8 +17729,8 @@ Mods: {
 				DisplayName: Hacha Voltáica
 				Tooltip:
 					'''
-					Lanza hasta tres hachas paralizantes a los enemigos  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Lanza hasta tres hachas paralizantes a los enemigos
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17444,8 +17754,8 @@ Mods: {
 				DisplayName: Grebas de Enano Blanco
 				Tooltip:
 					'''
-					+20% de daño con armas arrojadizas  
-					+20% de probabilidad de golpe crítico con armas arrojadizas  
+					+20% de daño con armas arrojadizas
+					+20% de probabilidad de golpe crítico con armas arrojadizas
 					+20% de velocidad de movimiento
 					'''
 			}
@@ -17454,8 +17764,8 @@ Mods: {
 				DisplayName: Guardia de Enano Blanco
 				Tooltip:
 					'''
-					+15% de daño con armas arrojadizas  
-					+15% de velocidad de lanzamiento  
+					+15% de daño con armas arrojadizas
+					+15% de velocidad de lanzamiento
 					+30% de velocidad de proyectil
 					'''
 			}
@@ -17464,7 +17774,7 @@ Mods: {
 				DisplayName: Cortador de Enano Blanco
 				Tooltip:
 					'''
-					Lanza una andanada de dagas con carga celestial  
+					Lanza una andanada de dagas con carga celestial
 					15% de probabilidad de no ser consumido al lanzar
 					'''
 			}
@@ -17473,8 +17783,8 @@ Mods: {
 				DisplayName: Máscara de Enano Blanco
 				Tooltip:
 					'''
-					+25% de daño con armas arrojadizas  
-					33% de probabilidad de no consumir el objeto arrojado  
+					+25% de daño con armas arrojadizas
+					33% de probabilidad de no consumir el objeto arrojado
 					Aumenta tus puntos máximos de técnica en 2
 					'''
 			}
@@ -17488,8 +17798,8 @@ Mods: {
 				DisplayName: Hoja de Bruja
 				Tooltip:
 					'''
-					Clic derecho para lanzarte hacia adelante  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Clic derecho para lanzarte hacia adelante
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17498,7 +17808,7 @@ Mods: {
 				DisplayName: Guirnalda
 				Tooltip:
 					'''
-					+10% de velocidad de proyectil arrojadizo  
+					+10% de velocidad de proyectil arrojadizo
 					+10% de velocidad de movimiento al sostener un objeto arrojadizo
 					'''
 			}
@@ -17517,8 +17827,8 @@ Mods: {
 				DisplayName: Pistola Bengala Mayor
 				Tooltip:
 					'''
-					'¡Apunta al cielo!'  
-					Requiere Bengalas de Tormenta para funcionar  
+					'¡Apunta al cielo!'
+					Requiere Bengalas de Tormenta para funcionar
 					Invoca a {$NPCs.TheGrandThunderBird.DisplayName}, pero solo durante el día en el desierto
 					'''
 			}
@@ -17557,11 +17867,11 @@ Mods: {
 				DisplayName: Agarre de Céfiro
 				Tooltip:
 					'''
-					'Incluso desde jóvenes, los Grandes Pájaros del Trueno son increíblemente poderosos...'  
-					Las crías se aferrarán al gancho completamente extendido cuando apuntes hacia arriba  
-					Las crías te permiten agarrarte en el aire y reducen temporalmente tu caída  
-					Mantén PRESIONADO ARRIBA para frenar más la caída, y ABAJO para cancelarla  
-					Solo una cría puede aferrarse hasta que toques el suelo  
+					'Incluso desde jóvenes, los Grandes Pájaros del Trueno son increíblemente poderosos...'
+					Las crías se aferrarán al gancho completamente extendido cuando apuntes hacia arriba
+					Las crías te permiten agarrarte en el aire y reducen temporalmente tu caída
+					Mantén PRESIONADO ARRIBA para frenar más la caída, y ABAJO para cancelarla
+					Solo una cría puede aferrarse hasta que toques el suelo
 					Los saltos extra y el tiempo de vuelo no se restablecen al usar el agarre aéreo
 					'''
 			}
@@ -17570,7 +17880,7 @@ Mods: {
 				DisplayName: Bumerán Titánico
 				Tooltip:
 					'''
-					Puedes lanzar hasta tres bumeranes a la vez  
+					Puedes lanzar hasta tres bumeranes a la vez
 					Los golpes críticos infligen daño adicional
 					'''
 			}
@@ -17584,7 +17894,7 @@ Mods: {
 				DisplayName: Coraza Titánica
 				Tooltip:
 					'''
-					'Infundida con energía primordial'  
+					'Infundida con energía primordial'
 					+8% de probabilidad de golpe crítico
 					'''
 			}
@@ -17593,7 +17903,7 @@ Mods: {
 				DisplayName: Grebas Titánicas
 				Tooltip:
 					'''
-					'Infundidas con energía primordial'  
+					'Infundidas con energía primordial'
 					+15% de velocidad de movimiento
 					'''
 			}
@@ -17607,9 +17917,9 @@ Mods: {
 				DisplayName: Casco de Hechicero Titánico
 				Tooltip:
 					'''
-					'Infundido con energía primordial'  
-					Aumenta la maná máxima en 80  
-					Reduce el consumo de maná en un 15%  
+					'Infundido con energía primordial'
+					Aumenta la maná máxima en 80
+					Reduce el consumo de maná en un 15%
 					Lanzar hechizos con menos de 75 de maná actual inflige más daño
 					'''
 				SetBonus: El daño infligido aumenta en {0}%
@@ -17619,9 +17929,9 @@ Mods: {
 				DisplayName: Yelmo Titánico
 				Tooltip:
 					'''
-					'Infundido con energía primordial'  
-					+12% de velocidad de ataque cuerpo a cuerpo  
-					Aumenta el tiempo de invulnerabilidad tras recibir daño  
+					'Infundido con energía primordial'
+					+12% de velocidad de ataque cuerpo a cuerpo
+					Aumenta el tiempo de invulnerabilidad tras recibir daño
 					Otorga inmunidad al retroceso
 					'''
 				SetBonus: El daño infligido aumenta en {0}%
@@ -17636,7 +17946,7 @@ Mods: {
 				DisplayName: Jabalina Titánica
 				Tooltip:
 					'''
-					Los golpes críticos infligen daño adicional  
+					Los golpes críticos infligen daño adicional
 					Después de cuatro golpes, cada golpe consecutivo será crítico
 					'''
 			}
@@ -17645,9 +17955,9 @@ Mods: {
 				DisplayName: Máscara Titánica
 				Tooltip:
 					'''
-					'Infundida con energía primordial'  
-					Tus ataques a distancia están encantados  
-					Reduce en un 25% la probabilidad de consumir munición  
+					'Infundida con energía primordial'
+					Tus ataques a distancia están encantados
+					Reduce en un 25% la probabilidad de consumir munición
 					Otorga visión de las posiciones enemigas
 					'''
 				SetBonus: El daño infligido aumenta en {0}%
@@ -17662,7 +17972,7 @@ Mods: {
 				DisplayName: Guadaña Titánica
 				Tooltip:
 					'''
-					Gira rápidamente una guadaña titánica a tu alrededor  
+					Gira rápidamente una guadaña titánica a tu alrededor
 					Los golpes críticos infligen daño adicional
 					'''
 			}
@@ -17671,7 +17981,7 @@ Mods: {
 				DisplayName: Espada Titánica
 				Tooltip:
 					'''
-					Lanza una onda de energía titánica al usar  
+					Lanza una onda de energía titánica al usar
 					Los golpes críticos infligen daño adicional
 					'''
 			}
@@ -17685,8 +17995,8 @@ Mods: {
 				DisplayName: Martillo Maldito
 				Tooltip:
 					'''
-					'El portador no es el destinatario de la maldición...'  
-					Golpear a aliados los impulsa hacia adelante y aumenta brevemente su resistencia al daño  
+					'El portador no es el destinatario de la maldición...'
+					Golpear a aliados los impulsa hacia adelante y aumenta brevemente su resistencia al daño
 					Los aliados propulsados infligen gran daño al impactar enemigos
 					'''
 			}
@@ -17695,7 +18005,7 @@ Mods: {
 				DisplayName: Caja Fuerte de Davy Jones
 				Tooltip:
 					'''
-					Invoca un cofre del tesoro que escupe dinero  
+					Invoca un cofre del tesoro que escupe dinero
 					Por cada 100, 1000 y 10,000 de daño infligido, el cofre escupirá una moneda correspondiente
 					'''
 			}
@@ -17704,7 +18014,7 @@ Mods: {
 				DisplayName: Gracia de la Drídera
 				Tooltip:
 					'''
-					Permite volar y caer lentamente  
+					Permite volar y caer lentamente
 					El tiempo de vuelo se multiplica por ocho al estar frente a una pared
 					'''
 			}
@@ -17713,9 +18023,9 @@ Mods: {
 				DisplayName: Crisálida Impecable
 				Tooltip:
 					'''
-					Al presionar la tecla 'Encapsular', te colocarás dentro de un frágil capullo  
-					Dentro del capullo, tu regeneración de vida aumenta considerablemente, pero tu reducción de daño disminuye mucho  
-					Si sobrevives, tu daño y velocidad de ataque aumentan un 30% por un corto tiempo  
+					Al presionar la tecla 'Encapsular', te colocarás dentro de un frágil capullo
+					Dentro del capullo, tu regeneración de vida aumenta considerablemente, pero tu reducción de daño disminuye mucho
+					Si sobrevives, tu daño y velocidad de ataque aumentan un 30% por un corto tiempo
 					El capullo puede activarse una vez por minuto
 					'''
 			}
@@ -17744,7 +18054,7 @@ Mods: {
 				DisplayName: Mirada Gélida
 				Tooltip:
 					'''
-					'¡Esta cosa te da escalofríos!'  
+					'¡Esta cosa te da escalofríos!'
 					Dispara un rayo de escarcha que ralentiza severamente a los enemigos no jefes al impactar
 					'''
 			}
@@ -17768,7 +18078,7 @@ Mods: {
 				DisplayName: Nimbo
 				Tooltip:
 					'''
-					'¡Los días felices están en el horizonte con este pequeño amigo!'  
+					'¡Los días felices están en el horizonte con este pequeño amigo!'
 					Invoca un Guiverno montable
 					'''
 			}
@@ -17782,7 +18092,7 @@ Mods: {
 				DisplayName: Bolsa del Cambiaarena
 				Tooltip:
 					'''
-					Canaliza una esfera de arena mística controlable después de un breve retraso  
+					Canaliza una esfera de arena mística controlable después de un breve retraso
 					Al terminar de canalizar, te teletransportas inmediatamente a la posición de la esfera
 					'''
 			}
@@ -17806,7 +18116,7 @@ Mods: {
 				DisplayName: La Espada Negra
 				Tooltip:
 					'''
-					Libera un tajo de viento oscuro  
+					Libera un tajo de viento oscuro
 					{$Common.Tooltips.TheBlackItem}
 					'''
 			}
@@ -17815,7 +18125,7 @@ Mods: {
 				DisplayName: El Arco Negro
 				Tooltip:
 					'''
-					Dispara una andanada de flechas multigolpe  
+					Dispara una andanada de flechas multigolpe
 					{$Common.Tooltips.TheBlackItem}
 					'''
 			}
@@ -17824,7 +18134,7 @@ Mods: {
 				DisplayName: El Bastón Negro
 				Tooltip:
 					'''
-					Invoca un par de armas sombrías que atacan a los enemigos  
+					Invoca un par de armas sombrías que atacan a los enemigos
 					Golpear enemigos acumula cargas, y a las 50 aplica marchitamiento
 					'''
 			}
@@ -17833,9 +18143,9 @@ Mods: {
 				DisplayName: La Daga Negra
 				Tooltip:
 					'''
-					Clic derecho para lanzar una andanada de dagas que se adhieren a los enemigos  
-					{$Common.Tooltips.TheBlackItem}  
-					El uso excesivo del arma te agota, reduciendo drásticamente su daño  
+					Clic derecho para lanzar una andanada de dagas que se adhieren a los enemigos
+					{$Common.Tooltips.TheBlackItem}
+					El uso excesivo del arma te agota, reduciendo drásticamente su daño
 					Matar enemigos recupera parte de tu agotamiento
 					'''
 			}
@@ -17844,8 +18154,8 @@ Mods: {
 				DisplayName: El Otamatone Negro
 				Tooltip:
 					'''
-					Crea hasta dos otamatones que se bombardean mutuamente con ruido  
-					Deben estar a una distancia cercana entre sí para funcionar  
+					Crea hasta dos otamatones que se bombardean mutuamente con ruido
+					Deben estar a una distancia cercana entre sí para funcionar
 					{$Common.Tooltips.TheBlackItem}
 					'''
 			}
@@ -17854,7 +18164,7 @@ Mods: {
 				DisplayName: La Guadaña Negra
 				Tooltip:
 					'''
-					Gira rápidamente una guadaña sombría a tu alrededor  
+					Gira rápidamente una guadaña sombría a tu alrededor
 					{$Common.Tooltips.TheBlackItem}
 					'''
 			}
@@ -17863,7 +18173,7 @@ Mods: {
 				DisplayName: El Bastón Negro
 				Tooltip:
 					'''
-					Dispara un pulso de oscura magia sombría reptante  
+					Dispara un pulso de oscura magia sombría reptante
 					{$Common.Tooltips.TheBlackItem}
 					'''
 			}
@@ -17877,7 +18187,7 @@ Mods: {
 				DisplayName: Invocador de Tótem
 				Tooltip:
 					'''
-					Invoca una torreta tótem elegida en la posición del cursor  
+					Invoca una torreta tótem elegida en la posición del cursor
 					Haz clic derecho para alternar entre cuatro elementos de tótem distintos
 					'''
 
@@ -17918,8 +18228,8 @@ Mods: {
 				DisplayName: Huevo Anfibio
 				Tooltip:
 					'''
-					Te transforma en una rana  
-					Al transformarte, eres más pequeño y puedes saltar increíblemente alto  
+					Te transforma en una rana
+					Al transformarte, eres más pequeño y puedes saltar increíblemente alto
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17928,8 +18238,8 @@ Mods: {
 				DisplayName: Recuerdo Coleóptero
 				Tooltip:
 					'''
-					Te transforma en un escarabajo  
-					Al transformarte, eres más pequeño y puedes volar brevemente  
+					Te transforma en un escarabajo
+					Al transformarte, eres más pequeño y puedes volar brevemente
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17938,8 +18248,8 @@ Mods: {
 				DisplayName: Esfera Cibernética
 				Tooltip:
 					'''
-					Te transforma en una esfera robótica  
-					Al transformarte, eres más pequeño y puedes adherirte a paredes y techos  
+					Te transforma en una esfera robótica
+					Al transformarte, eres más pequeño y puedes adherirte a paredes y techos
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17948,8 +18258,8 @@ Mods: {
 				DisplayName: Moneda Falsa
 				Tooltip:
 					'''
-					Te transforma en un mimeto baúl  
-					Al transformarte, eres más pequeño y reduces la agresividad enemiga al quedarte quieto  
+					Te transforma en un mimeto baúl
+					Al transformarte, eres más pequeño y reduces la agresividad enemiga al quedarte quieto
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17958,8 +18268,8 @@ Mods: {
 				DisplayName: Escama Dorada
 				Tooltip:
 					'''
-					Te transforma en un Pez Dorado  
-					Al transformarte, eres más pequeño y puedes nadar libremente  
+					Te transforma en un Pez Dorado
+					Al transformarte, eres más pequeño y puedes nadar libremente
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17968,8 +18278,8 @@ Mods: {
 				DisplayName: Amuleto de Magma
 				Tooltip:
 					'''
-					Te transforma en un Tardígrado Fundido  
-					Al transformarte, eres más pequeño y eres inmune al calor intenso  
+					Te transforma en un Tardígrado Fundido
+					Al transformarte, eres más pequeño y eres inmune al calor intenso
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17978,8 +18288,8 @@ Mods: {
 				DisplayName: Bellota Siniestra
 				Tooltip:
 					'''
-					Te transforma en una ardilla  
-					Al transformarte, puedes pasar por huecos de 1 bloque de altura  
+					Te transforma en una ardilla
+					Al transformarte, puedes pasar por huecos de 1 bloque de altura
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -17998,7 +18308,7 @@ Mods: {
 				DisplayName: Hacha Arrojadiza de Valadium
 				Tooltip:
 					'''
-					Inflige 50% más de daño y aplica maldición leve al caer en arco  
+					Inflige 50% más de daño y aplica maldición leve al caer en arco
 					Vuela más lejos según la distancia del cursor al jugador
 					'''
 			}
@@ -18012,8 +18322,8 @@ Mods: {
 				DisplayName: Coraza de Valadium
 				Tooltip:
 					'''
-					+2% de probabilidad de crítico a distancia  
-					+5% de velocidad de disparo  
+					+2% de probabilidad de crítico a distancia
+					+5% de velocidad de disparo
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
 			}
@@ -18032,8 +18342,8 @@ Mods: {
 				DisplayName: Grebas de Valadium
 				Tooltip:
 					'''
-					+2% de probabilidad de crítico a distancia  
-					+5% de daño a distancia  
+					+2% de probabilidad de crítico a distancia
+					+5% de daño a distancia
 					+7% de velocidad de movimiento
 					'''
 			}
@@ -18047,7 +18357,7 @@ Mods: {
 				DisplayName: Casco de Valadium
 				Tooltip:
 					'''
-					+6% de probabilidad de crítico a distancia  
+					+6% de probabilidad de crítico a distancia
 					+5% de daño a distancia
 					'''
 				SetBonus: Invierte la gravedad al presionar ARRIBA. Mientras estés invertido, el daño a distancia aumenta en {0}%
@@ -18067,7 +18377,7 @@ Mods: {
 				DisplayName: Cortador de Valadium
 				Tooltip:
 					'''
-					El daño bombardea a los enemigos con energía interdimensional  
+					El daño bombardea a los enemigos con energía interdimensional
 					Clic derecho para atraer a todos los enemigos cercanos hacia tu cursor
 					'''
 			}
@@ -18081,7 +18391,7 @@ Mods: {
 				DisplayName: Bastón de Valadium
 				Tooltip:
 					'''
-					Libera una singularidad que se mueve lentamente y absorbe materia a su alrededor  
+					Libera una singularidad que se mueve lentamente y absorbe materia a su alrededor
 					Los ataques bombardean brevemente a los enemigos con energía interdimensional
 					'''
 			}
@@ -18496,7 +18806,7 @@ Mods: {
 				DisplayName: Guadaña Murciélago
 				Tooltip:
 					'''
-					Gira rápidamente una guadaña de alas de murciélago a tu alrededor  
+					Gira rápidamente una guadaña de alas de murciélago a tu alrededor
 					Clic derecho para lanzarla
 					'''
 			}
@@ -18515,7 +18825,7 @@ Mods: {
 				DisplayName: Colmillo de Drácula
 				Tooltip:
 					'''
-					Lanza un colmillo ensangrentado a gran velocidad  
+					Lanza un colmillo ensangrentado a gran velocidad
 					Los golpes críticos liberan una salpicadura de sangre perforante
 					'''
 			}
@@ -18529,7 +18839,7 @@ Mods: {
 				DisplayName: Tirador de Guano
 				Tooltip:
 					'''
-					Convierte balas en proyectiles de desecho que ralentizan  
+					Convierte balas en proyectiles de desecho que ralentizan
 					Aumenta su velocidad cuanto más tiempo se dispare
 					'''
 			}
@@ -18538,7 +18848,7 @@ Mods: {
 				DisplayName: Cañón Sónico
 				Tooltip:
 					'''
-					Lanza un chillido de sonido resonante  
+					Lanza un chillido de sonido resonante
 					Entrar en contacto con su eco incrementa temporalmente tu daño sinfónico
 					'''
 			}
@@ -18547,8 +18857,8 @@ Mods: {
 				DisplayName: Catalizador del Vampiro
 				Tooltip:
 					'''
-					Te transforma en un murciélago capaz de volar  
-					Cuando estás transformado, eres más pequeño e inmune a la mayoría de murciélagos  
+					Te transforma en un murciélago capaz de volar
+					Cuando estás transformado, eres más pequeño e inmune a la mayoría de murciélagos
 					No puedes usar objetos convencionales mientras estás transformado
 					'''
 			}
@@ -18557,7 +18867,7 @@ Mods: {
 				DisplayName: Cetro Vampírico
 				Tooltip:
 					'''
-					Lanza una oleada mágica vampírica que roba vida al enemigo  
+					Lanza una oleada mágica vampírica que roba vida al enemigo
 					La vida robada se duplica si el lanzador tiene menos del 50% de vida
 					'''
 			}
@@ -18566,8 +18876,8 @@ Mods: {
 				DisplayName: Bastón del Vizconde
 				Tooltip:
 					'''
-					Invoca a un Bevedor de Sangre celoso que almacena hasta 20 'sangres' al atacar  
-					Cuando está calmado y a tu lado, el bevedor te curará según su almacenamiento de sangre  
+					Invoca a un Bevedor de Sangre celoso que almacena hasta 20 'sangres' al atacar
+					Cuando está calmado y a tu lado, el bevedor te curará según su almacenamiento de sangre
 					Ocupa dos espacios de súbdito
 					'''
 			}
@@ -18586,7 +18896,7 @@ Mods: {
 				DisplayName: Estatua Enojada
 				Tooltip:
 					'''
-					'Para fines de prueba'  
+					'Para fines de prueba'
 					Genera un 'Muñeco Agresivo' cuando recibe energía
 					'''
 			}
@@ -18595,7 +18905,7 @@ Mods: {
 				DisplayName: Espina Arcana
 				Tooltip:
 					'''
-					'¡Cuidado, globos!'  
+					'¡Cuidado, globos!'
 					Desata una andanada mágica de energía arcana
 					'''
 			}
@@ -18614,13 +18924,13 @@ Mods: {
 				DisplayName: Tejedor del Destino
 				Tooltip:
 					'''
-					'Lo infinito e inconcebible atraviesa todas las realidades, con la esperanza de experimentar finalmente la muerte'  
-					Libera el poder total de una realidad moribunda  
-					Causa más daño contra enemigos con defensa  
-					Cada ocho disparos lanza energía prismática hacia tu cursor  
-					Matar enemigos provoca una detonación creciente en su ubicación  
-					Infligir daño te protege con un escudo de 5 hasta un máximo de 50  
-					Infligir daño te cura un 1% del daño hecho  
+					'Lo infinito e inconcebible atraviesa todas las realidades, con la esperanza de experimentar finalmente la muerte'
+					Libera el poder total de una realidad moribunda
+					Causa más daño contra enemigos con defensa
+					Cada ocho disparos lanza energía prismática hacia tu cursor
+					Matar enemigos provoca una detonación creciente en su ubicación
+					Infligir daño te protege con un escudo de 5 hasta un máximo de 50
+					Infligir daño te cura un 1% del daño hecho
 					Clic derecho para lanzar una singularidad mágica
 					'''
 			}
@@ -18634,7 +18944,7 @@ Mods: {
 				DisplayName: Fragmento del Cielo
 				Tooltip:
 					'''
-					'Para fines de prueba'  
+					'Para fines de prueba'
 					Te vuelve invulnerable a casi todo el daño
 					'''
 			}
@@ -18643,8 +18953,8 @@ Mods: {
 				DisplayName: Estatua de Muñeco de Curación
 				Tooltip:
 					'''
-					Genera un 'Muñeco de Curación' al energizarse con cables  
-					El muñeco puede ser curado y muestra tu curación durante 5 segundos  
+					Genera un 'Muñeco de Curación' al energizarse con cables
+					El muñeco puede ser curado y muestra tu curación durante 5 segundos
 					Solo curación directa funciona (requiere ajustes)
 					'''
 			}
@@ -18673,7 +18983,7 @@ Mods: {
 				DisplayName: Vara del Pingüino
 				Tooltip:
 					'''
-					'Podría poner al Señor de la Luna de rodillas...'  
+					'Podría poner al Señor de la Luna de rodillas...'
 					Provoca algo catastrófico al usarse
 					'''
 			}
@@ -18682,7 +18992,7 @@ Mods: {
 				DisplayName: Piedra Azul Inofensiva
 				Tooltip:
 					'''
-					Te teletransporta a la ubicación de tu cursor  
+					Te teletransporta a la ubicación de tu cursor
 					Haz clic derecho para alejar la vista mientras sostienes la piedra
 					'''
 			}
@@ -18696,8 +19006,8 @@ Mods: {
 				DisplayName: Piedra Naranja Inofensiva
 				Tooltip:
 					'''
-					Ancla tu alma, salud y maná a tu posición actual  
-					Haz clic derecho para regresar a tu alma, restaurando salud y maná a sus valores originales  
+					Ancla tu alma, salud y maná a tu posición actual
+					Haz clic derecho para regresar a tu alma, restaurando salud y maná a sus valores originales
 					Alejarte demasiado hará que tu alma se disipe
 					'''
 			}
@@ -18716,7 +19026,7 @@ Mods: {
 				DisplayName: Piedra Amarilla Inofensiva
 				Tooltip:
 					'''
-					Intenta confundir a todos los enemigos del mundo y hacer que los aldeanos te den su dinero  
+					Intenta confundir a todos los enemigos del mundo y hacer que los aldeanos te den su dinero
 					Todas las tiendas son más baratas mientras sostienes la piedra
 					'''
 			}
@@ -18730,7 +19040,7 @@ Mods: {
 				DisplayName: Probador de Empoderamientos
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Te otorga empoderamientos experimentales
 					'''
 			}
@@ -18739,7 +19049,7 @@ Mods: {
 				DisplayName: Probador de Sangre
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Genera una textura de sangre experimental
 					'''
 			}
@@ -18748,7 +19058,7 @@ Mods: {
 				DisplayName: Probador de Proyectiles
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Dispara un proyectil experimental
 					'''
 			}
@@ -18757,7 +19067,7 @@ Mods: {
 				DisplayName: Probador de Pureza
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Intentará purificar una gran zona alrededor del jugador
 					'''
 			}
@@ -18766,7 +19076,7 @@ Mods: {
 				DisplayName: Probador de Estadísticas
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Elimina cualquier bonificación de inspiración y de Ola de Cristal
 					'''
 			}
@@ -18775,8 +19085,8 @@ Mods: {
 				DisplayName: Probador de Texto
 				Tooltip:
 					'''
-					'Para pruebas internas'  
-					Muestra una línea de texto experimental:  
+					'Para pruebas internas'
+					Muestra una línea de texto experimental:
 					[i:5340]|[i:5387]|[i:5393]|[i:5352]
 					'''
 			}
@@ -18785,7 +19095,7 @@ Mods: {
 				DisplayName: Probador de Baldosas
 				Tooltip:
 					'''
-					'Para pruebas internas'  
+					'Para pruebas internas'
 					Coloca una baldosa experimental
 					'''
 			}
@@ -18804,7 +19114,7 @@ Mods: {
 				DisplayName: La Verdadera Vara del Pingüino
 				Tooltip:
 					'''
-					'Ni siquiera un devorador de sueños que destruye realidades podría contra esto...'  
+					'Ni siquiera un devorador de sueños que destruye realidades podría contra esto...'
 					Desgarra el tejido de la realidad al usarse, se recomienda precaución
 					'''
 			}
@@ -18822,7 +19132,7 @@ Mods: {
 			RemovedItems: {
 				Tooltip:
 					'''
-					'Un objeto de una era muy lejana...'  
+					'Un objeto de una era muy lejana...'
 					Este objeto ya no existe en el juego. Si otro mod lo usa de alguna forma, contacta al desarrollador de ese mod
 					'''
 				DarksteelMace.DisplayName: Maza de Acero Oscuro
@@ -18843,6 +19153,7 @@ Mods: {
 				BeltoftheQuickResponse.DisplayName: Cinturón de respuesta rápida
 				DewCollector.DisplayName: Recolector de Rocío
 				SupportSash.DisplayName: Faja de Apoyo
+				BloomWeave.DisplayName: Tejido Florido
 			}
 
 			TrackPlayers: {
@@ -18852,7 +19163,7 @@ Mods: {
 				}
 
 				MusicPlayerDamage.PrefixName: Screamo
-				MusicPlayerDamageReduction.PrefixName: Punk
+				MusicPlayerDamageResistance.PrefixName: Punk
 				MusicPlayerLifeRegen.PrefixName: Soul
 				MusicPlayerMovementSpeed.PrefixName: Funk
 				MusicPlayerNotActivated.DisplayName: Reproductor de Melodías
@@ -18863,13 +19174,13 @@ Mods: {
 					DisplayName: Reproductor Musical de {0}
 					Tooltip:
 						'''
-						Aumenta la duración de tus potenciaciones sinfónicas en {0} {^0:segundo;segundos}  
+						Aumenta la duración de tus potenciaciones sinfónicas en {0} {^0:segundo;segundos}
 						Aumenta el nivel de {1} potenciaciones aplicadas a ti mismo y a los demás en {2}
 						'''
 				}
 
 				TunePlayerDamage.PrefixName: Metal
-				TunePlayerDamageReduction.PrefixName: Rock
+				TunePlayerDamageResistance.PrefixName: Rock
 				TunePlayerLifeRegen.PrefixName: Jazz
 				TunePlayerMovementSpeed.PrefixName: Disco
 			}
@@ -18883,7 +19194,7 @@ Mods: {
 				DisplayName: Botas Propulsoras
 				Tooltip:
 					'''
-					El portador puede correr súper rápido  
+					El portador puede correr súper rápido
 					Permite impulsarse hacia adelante en el aire hasta cuatro veces
 					'''
 			}
@@ -18892,7 +19203,7 @@ Mods: {
 				DisplayName: Sierra Ósea
 				Tooltip:
 					'''
-					Matar enemigos te otorga 2 "órganos", permitiéndote almacenar hasta 10  
+					Matar enemigos te otorga 2 "órganos", permitiéndote almacenar hasta 10
 					Clic derecho para lanzar un órgano almacenado a los enemigos
 					'''
 			}
@@ -18901,9 +19212,9 @@ Mods: {
 				DisplayName: Guadaña de la Ruina
 				Tooltip:
 					'''
-					Gira una guadaña demoníaca que genera furia al dañar enemigos  
-					Clic derecho con furia completa para transformarte brevemente en un demonio poderoso  
-					Durante la transformación, los clics izquierdo y derecho cambian efectos y obtienen robo de vida  
+					Gira una guadaña demoníaca que genera furia al dañar enemigos
+					Clic derecho con furia completa para transformarte brevemente en un demonio poderoso
+					Durante la transformación, los clics izquierdo y derecho cambian efectos y obtienen robo de vida
 					Además, recibes menos daño y te mueves más rápido
 					'''
 
@@ -18989,7 +19300,7 @@ Mods: {
 				DisplayName: Cerebro Fresco
 				Tooltip:
 					'''
-					Vuelve a invocar a una repugnante abominación remendada  
+					Vuelve a invocar a una repugnante abominación remendada
 					Solo usable durante una Luna Sangrienta
 					'''
 			}
@@ -18998,7 +19309,7 @@ Mods: {
 				DisplayName: Cristal Ilusorio
 				Tooltip:
 					'''
-					Vuelve a invocar a un hechicero engañoso  
+					Vuelve a invocar a un hechicero engañoso
 					Solo usable dentro de la Mazmorra
 					'''
 			}
@@ -19007,7 +19318,7 @@ Mods: {
 				DisplayName: Espora Podrida
 				Tooltip:
 					'''
-					Vuelve a invocar a una planta devoradora de hombres  
+					Vuelve a invocar a una planta devoradora de hombres
 					Solo usable en la Jungla Subterránea
 					'''
 			}
@@ -19196,7 +19507,7 @@ Mods: {
 				DisplayName: Cencerro de Paladio
 				Tooltip:
 					'''
-					'Justo lo necesario'  
+					'Justo lo necesario'
 					Golpea rápidamente el cencerro, lanzando chispas sonoras a tu alrededor
 					'''
 			}
@@ -19621,16 +19932,15 @@ Mods: {
 			}
 
 			HarpyStaff: {
-				FamiliarStage_Harpy: {
-					Return: Volver
-					Rally: Reunir
-					Target: Objetivo
-					Attack: Atacar
-					Ability: Habilidad
-				}
-
 				DisplayName: Bastón de arpía
-				Tooltip: ""
+				Tooltip:
+					'''
+					Invoca a una arpía joven como tu familiar controlable
+					La Arpía ataca automáticamente a los enemigos cercanos mientras sostengas esto como arma
+					[c/c87dff:Clic izquierdo] para disparar una gran flecha perforante
+					[c/c87dff:Clic central] para reunirse en la posición del cursor
+					[c/c87dff:Clic derecho]
+					'''
 			}
 
 			IronBeam: {
@@ -19798,44 +20108,29 @@ Mods: {
 				Tooltip: Cada cinco golpes libera una lluvia de llama maldita
 			}
 
-			ValadiumFoeBlaster: {
-				Tooltip: Las balas disparadas con esta arma bombardean temporalmente a los enemigos con energía interdimensional
-				DisplayName: Cañón Valadium
-			}
-
-			PalladiumSubmachineGun: {
+			FossilBrick: {
+				DisplayName: Ladrillo de Fósil
 				Tooltip: ""
-				DisplayName: Subfusil de Paladio
 			}
 
-			OrichalcumPelter: {
+			FossilBrickWall: {
+				DisplayName: Pared de Ladrillo de Fósil
 				Tooltip: ""
-				DisplayName: Lanzador de Oricalco
 			}
 
-			MyceliumGattlingGun: {
-				Tooltip: Probabilidad del {0}% de ahorrar munición
-				DisplayName: Ametralladora de Micelio
-			}
-
-			CobaltPopper: {
+			PolishedFossilBlock: {
+				DisplayName: Bloque de Fósil Pulido
 				Tooltip: ""
-				DisplayName: Reventador de Cobalto
 			}
 
-			Sanguine: {
-				Tooltip: Al golpear a un enemigo, puede liberarse una 'luz vital' teledirigida
-				DisplayName: Sanguíneo
+			PolishedFossilWall: {
+				DisplayName: Pared de Fósil Pulido
+				Tooltip: ""
 			}
 
-			Nocturnal: {
-				Tooltip: Al golpear a un enemigo, puede liberarse una 'luz negra' teledirigida
-				DisplayName: Nocturno
-			}
-
-			LodeStoneQuickDraw: {
-				Tooltip: El daño quebranta a los enemigos, aumentando en 10% el daño que reciben
-				DisplayName: Disparo Rápido de Piedra Imán
+			FossilRestingGround: {
+				DisplayName: Lugar de Reposo Fósil
+				Tooltip: ""
 			}
 		}
 
@@ -19964,6 +20259,25 @@ Mods: {
 					Vicktor: Vicktor
 					Wayland: Wayland
 					Kendall: Kendall
+				}
+
+				Dialogue: {
+					Tracker: ¡Ese bruto de {0} es más Bárbaro que Rastreador! ¿Tienes idea de cuántas veces me ha pedido el zoquete que le arregle esa hacha de batalla?
+
+					Default: {
+						Regular: {
+							Demolitionist: "{Demolitionist} y yo tenemos una pequeña rutina: él me trae metal para forjar y yo le doy un infarto fumando cerca de sus explosivos a propósito."
+							PartyGirl: Acabo de ver a {PartyGirl} hacer un cuchillo de chocolate que es mejor que la mitad de mis propias hojas...
+							Merchant: ¿Qué se cree ese estafador de {Merchant} ofreciendo su basura barata a la que llama "armas"? ¡Si quieres lo bueno, has venido al lugar correcto!
+							BloodMoon: "{?BloodMoon}¡No olvides limpiar tu hoja si piensas salir ahí fuera! No me importa lo mágica que sea, ¡la sangre de esos monstruos oxida cualquier metal!"
+							SpecialWeapons: ¿Conoces todas esas armas especiales que se encuentran desperdigadas por el mundo? Siempre me he preguntado cómo se forjaron en primer lugar. Ahora soy un viejo, pero todavía me queda un largo camino hacia la maestría...
+							BladePlace: Toda hoja tiene su lugar en el mundo: un arma insignia para un héroe, un cuchillo querido para un chef, o quizás solo una baratija chillona colgada de una pared.
+							Corral: Oye, mocoso, reúne a algunas personas para que me ayuden en la forja. Herrar no es tarea para un solo hombre, ¡y si lo intentas solo acabarás con basura de segunda!
+							# Should probably only appear upon first interaction, but I don't want people to miss it
+							FollowedYou: Claro que te seguí hasta aquí, mocoso. Te di un curso exprés de cómo forjar y fabricar tus propias armas antes de que llegaras, y que me parta un rayo si no me siento a ver los fuegos artificiales que vienen.
+							Welcome: ¡Bienvenido! Estoy ocupado con un encargo, ¡si tocas algo, considéralo vendido!
+						}
+					}
 				}
 			}
 
@@ -20163,6 +20477,7 @@ Mods: {
 
 				Census.SpawnCondition: Ten cualquier accesorio de calzado en tu inventario ([i/s1:Aglet][i/s1:HermesBoots][i/s1:RocketBoots][i/s1:WaterWalkingBoots], etc.)
 				Button2: Lustrar Zapatos
+				PolishedShoes: Ya está, {0}, como nuevos. No durarán mucho, pero quizás notes algo más de brío en tu paso. ¡Cuídate ahí fuera, héroe!
 
 				Names: {
 					Alfred: Alfred
@@ -20185,6 +20500,25 @@ Mods: {
 					Stanley: Stanley
 					Winston: Winston
 					Wyatt: Wyatt
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							PartyGirl: ¿Puedes creer que {PartyGirl} quiso organizarme una fiesta de cumpleaños? ¡Hacía tanto que no tenía una!
+							Wizard: Vaya... ¡creo que {Wizard} podría ser incluso más viejo que yo!
+							Guide: Ah, ¿así que {Guide} te ha estado aconsejando todo este tiempo? Siempre es agradable ver a un joven valorar sus estudios.
+							YoungerYears: En mi juventud yo mismo fui un héroe. Pero tras una mala caída, me retiré. Quizás si hubiera tenido mejores botas entonces, hoy seguiría siendo un héroe...
+							ProperFootwear: Tener un calzado adecuado no es ninguna broma, {PlayerName}. ¡Asegúrate siempre de que tus zapatos estén lustrados y listos para la aventura!
+							LearnAlot: Se aprende mucho caminando una milla con las botas de otro. Si tan solo algunos de estos vecinos caminaran una milla con las tuyas, entonces entenderían...
+							HowAreYou: ¿Cómo estás, {PlayerName}? ¿Te mantienes a salvo ahí fuera, en lo salvaje?
+						}
+
+						Gendered: {
+							M: No te preocupes, jovencito. Aunque el viaje sea duro, ¡tengo plena confianza en tu capacidad!
+							F: No te preocupes, jovencita. Aunque el viaje sea duro, ¡tengo plena confianza en tu capacidad!
+						}
+					}
 				}
 			}
 
@@ -20261,6 +20595,19 @@ Mods: {
 					Victor: Victor
 					Yikes: Yikes
 				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Guide: Apuesto a que {Guide} tiene un cerebro grande y jugoso... no es que quiera... eh... ¿necesitabas algo?
+							PartyGirl: El cerebro de {PartyGirl} seguro que sabe a caramelo... Oh, eh, ¡hola!
+							CantRemember: No recuerdo mucho de mi vida pasada... Creo que lo mío eran los productos químicos y esas cosas; solo me llegan fragmentos y pedazos de la verdad. A veces es triste...
+							LikeOthers: ¿Por qué no soy como los demás...? Ay, perdona, ¿necesitabas algo?
+							MostPeople: La mayoría de la gente no tiene estómago para lo que vendo. ¡El truco está en no tener estómago en absoluto!
+							ThankYou: Tengo que darte las gracias por dejarme quedarme. Salir solo de noche es bastante aburrido...
+						}
+					}
+				}
 			}
 
 			BlueHag: {
@@ -20307,6 +20654,7 @@ Mods: {
 
 				Census.SpawnCondition: Derrota al {$NPCName.KingSlime}
 				Button2: Entregar Ingredientes
+				NoIngredients: Parece que no tienes ningún ingrediente en tu bolsa. Si encuentras suficiente de algún ingrediente que busco, puedo ofrecerte nuevos platos a la venta. Algunos de estos platos serán mucho más potentes que mi mercancía habitual, ¡así que mantén los ojos abiertos por ingredientes únicos!
 				IngredientInterested: Es posible que al cocinero le interese esto: {0} / {1}
 
 				Names: {
@@ -20330,6 +20678,42 @@ Mods: {
 					Philip: Philip
 					Thomas: Thomas
 					Wolfgang: Wolfgang
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Angler: "{Angler} puede ser un mocoso insoportable a veces, pero mientras me siga trayendo pescado fresco, no me quejaré."
+							Dryad: Cocinar para {Dryad} no es tarea fácil. ¡Se niega a comer cualquier tipo de carne!
+							WitchDoctor: La última vez que {WitchDoctor} me pidió que cocinara para él, ¡pidió bichos! Este sí que es un lugar extraño...
+							Orders: Tengo muchos pedidos de los demás vecinos ahora mismo, ¡date prisa!
+							Survive: ¿Cómo sobrevivían todos ustedes antes de que yo llegara? ¿Qué podían estar comiendo, tierra?
+							Stuck: ¿Estoy atrapado con cuchillos romos mientras ustedes empuñan armas de un poder inimaginable? Vamos, hombre...
+							EmptyStomach: Nadie debería salir de aventuras con el estómago vacío. ¡Come bien, héroe!
+							SupplyMe: Tráeme los ingredientes adecuados y podré prepararte comidas realmente poderosas, ¡héroe!
+						}
+					}
+				}
+
+				QuestReward: {
+					ThoriumMod/BlueberryTart: ¡Qué maravilla, justo los arándanos necesarios para el trabajo! Gracias, y disfrútala, {PlayerName}.
+					ThoriumMod/GrilledShroom: Esta morilla crujiente pedía a gritos acabar en un plato. ¡Espero que sea de tu agrado!
+					ThoriumMod/PricklyJam: Las peras rosadas pueden ser problemáticas si no se preparan bien. ¡Menos mal que soy un profesional del encurtido de peras!
+					ThoriumMod/QuestionableStew: Bueno, eh... YO lo cociné, aunque no estoy del todo seguro de que debas comer esto.
+					# as of implementing it, "{$NPCs.Cook.QuestReward.ThoriumMod/QuestionableStew}" didn't work due to the /, so just duplicate the value from above
+					ThoriumMod/ObjectionableStock: Bueno, eh... YO lo cociné, aunque no estoy del todo seguro de que debas comer esto.
+					ThoriumMod/MeanGreenStew: Con la cantidad justa de verde, este plato se pone realmente malo. ¡Ten cuidado al comerlo!
+					ThoriumMod/GunkanMaki: Tuve que visitar una tierra lejana para aprender a preparar este plato. ¡Espero que lo aprecies!
+					ThoriumMod/MarigoldMintTea: Cuando era joven, mi madre siempre me recibía con un té de menta después de un día largo y duro... Echo de menos los tiempos más sencillos.
+					ThoriumMod/SkyBloomCocktail: ¿Sabes? No se llama "Flor Azul del Cielo" solo por su color. Algunos dicen que cayeron de las propias islas del cielo hace mucho tiempo.
+					ThoriumMod/BloodyKimchi: La última vez que probé esto, empecé a pensar que todo iba a por mí... pero, oye, ¿quizás eso es lo que buscas?
+					ThoriumMod/BlueCheese: ¡Ah, justo lo que necesito para ayudar a madurar este queso! Ojalá le dé un poco más de "chispa" a su sabor.
+					ThoriumMod/StuffedLifeFruit: Me honra que confíes en mí con mercancías tan raras. ¡Ojalá esta nueva receta sea de tu gusto!
+					ThoriumMod/ManaDelight: Yo mismo no sé mucho del Santificado, es un lugar bastante extraño... pero las bayas son bayas, ¿no?
+					Bacon: Así que las leyendas son ciertas... Los eruditos de la cocina creían que esta receta se había perdido en el tiempo, pero la tengo justo delante. ¡Apenas puedo contener la emoción por probarla!
+					ThoriumMod/EtherianGrog: Se nota que esto lo escribió un ogro... aun así, los dibujos me dan una idea clara de cómo prepararlo. ¡Ten cuidado con esto, es muy potente!
+					ThoriumMod/ChiTea: ¿Hojas? ¿Quieres que cocine algo... con hojas? Bueno, no creo que funcionen en una ensalada, así que ¿qué tal un té? Seguro que te calma si estás estresado.
+					ThoriumMod/HotChocolate: ¡Esto era justo lo que me faltaba para mi receta especial de chocolate caliente! Si piensas ir a algún lugar un poco frío, esto seguro que te hará entrar en calor.
 				}
 			}
 
@@ -20523,6 +20907,9 @@ Mods: {
 
 				Census.SpawnCondition: Derrota a [c/4dffb8:{$NPCs.TheGrandThunderBird.DisplayName}]
 				Button2: Tormenta de Arena ({^0:80 Plata;1 Oro})
+				NoMoney: Crear una tormenta de arena es un trabajo muy agotador. Preferiría recibir una compensación en forma de dinero, por favor.
+				AlreadySandstorm: Parece que ya se está gestando una tormenta de arena en el desierto, amigo mío. ¡Ten cuidado ahí fuera!
+				SpawnSandstorm: Aunque solo soy un acólito, una de las primeras cosas que aprendemos es a crear una tormenta de arena. Cuidado con las criaturas que acechan en su interior, eso sí...
 
 				Names: {
 					Ahmad: Ahmad
@@ -20545,6 +20932,21 @@ Mods: {
 					Sassan: Sassan
 					Yazata: Yazata
 					Zerzura: Zerzura
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							DyeTrader: "{DyeTrader} quería teñir mi atuendo, pero su elección de tinte vegetal era 'extraña', como mínimo."
+							ArmsDealer: ¡Mira a {ArmsDealer} allí! Tiene un arsenal entero de armas de fuego, ¿de verdad es seguro?
+							StrangePeople: Desde luego tenemos gente rara en este pueblo, ¿verdad...?
+							BirdShadows: No viste ninguna sombra gigante de ave mientras estabas en el desierto, ¿verdad?
+							RefillCanteen: Originalmente solo me detuve para rellenar mi cantimplora, ¡pero pareces alguien capaz de lidiar con una amenaza de verdad!
+							Tale: ¿Has oído hablar de las Aves del Trueno? Cuenta la leyenda que protegieron nuestro mundo de amenazas cataclísmicas durante mucho tiempo, hasta que un desacuerdo entre ellas y tres individuos llevó a su desaparición...
+							TechniqueScroll: Si te interesan los secretos de mi pueblo, no dejes de comprar un "Pergamino de Técnica en Blanco". Otorgan gran poder a quienes los usan bien...
+							SeenEvil: He visto tanta maldad en mis viajes... ¡solo espero que alguien pueda ponerle fin!
+						}
+					}
 				}
 			}
 
@@ -20576,6 +20978,8 @@ Mods: {
 
 				Census.SpawnCondition: Derrota a [c/4dffb8:{$NPCs.QueenJellyfish.DisplayName}]
 				Button2: Tanque de Aire
+				RefillTank: ¡Aquí tienes, amigo! Este tanque de aire se activará automáticamente cuando tu aliento llegue a nivel crítico. ¡Visítame después y te lo rellenaré gratis!
+				FullTank: Mmm, tu tanque de aire parece estar lleno... ¿Solo querías charlar? ¡Tengo todo tipo de historias que contar!
 
 				Names: {
 					Adin: Adin
@@ -20598,6 +21002,20 @@ Mods: {
 					Sam: Sam
 					Stephen: Stephen
 					Zane: Zane
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							SeaRift: "{?Homeless}Volver a visitar esa grieta marina no fue mi mejor idea... ¡esa medusa mutante casi me devora entero!"
+							VileCreature: "{?Homeless}Puaj... ¡esa criatura vil casi se sale con la suya y me come! Gracias por salvarme, héroe."
+							AdventuredDepths: "{?!Homeless}¿Ya te has aventurado en las profundidades acuáticas...? Su atmósfera asfixiante impide entrar a la mayoría de los exploradores, pero confío en que encontrarás la forma de sortearla..."
+							CollectedItems: "{?!Homeless}He reunido muchos objetos marinos en mis viajes, héroe. ¿Te gustaría comprar alguno?"
+							BottomOcean: "{?!Homeless}Pasar largos periodos en el fondo del océano me ha enseñado una cosa: ¡llega siempre preparado!"
+							BreathHelmet: "{?!Homeless}Pensarías que cuesta respirar con este casco, pero la verdad es que ya me he acostumbrado."
+							DrinkWater: "{?!Homeless}¿Alguna vez has intentado beberte una botella de agua mientras te ahogas para salvarte? ¡Yo sí!"
+						}
+					}
 				}
 			}
 
@@ -20645,6 +21063,25 @@ Mods: {
 					Viridis: Viridis
 					Yarrow: Yarrow
 					Zinnia: Zinnia
+				}
+
+				Dialogue: {
+					Cook: Me pregunto si podré convencer a {0} de que me prepare una ensalada.
+					BloodMoon0: ¿Por qué no vas tú mismo a buscar esas semillas, holgazán inútil...?
+					BloodMoon1: Apuesto a que ni siquiera te sientes culpable por destruir el mundo natural para adaptarlo a tus necesidades...
+
+					Default: {
+						Regular: {
+							WitchDoctor: Nuestro amigo de ahí, {WitchDoctor}, es bastante extraño, ¿no? Habla con acertijos...
+							GatheringSeeds: Recolectar semillas es más molesto de lo que crees. Casi ahogarse, casi derretirse, congelarse de... Ya te haces una idea.
+							VisitJungle: Visito la jungla a menudo. Entiendo la aversión a ese lugar, pero las criaturas de allí no parecen molestarme...
+							MotherHerbalist: Mi madre era una herbolaria muy conocida en su día. Aunque no habla de mi padre. ¿Me pregunto por qué?
+							HowToday: ¿Cómo te encuentra el día de hoy, {PlayerName}? ¡No olvides detenerte a oler las rosas!
+							SmallSeed: ¡Hasta una semilla pequeña puede convertirse en un roble poderoso! Ten eso presente, {PlayerName}...
+							PowerfulMonsters: Derrotar a monstruos poderosos hará más seguro que me aventure a otros biomas en busca de semillas. ¡Vuelve a verme con regularidad, {PlayerName}!
+							NaturalWorld: El mundo natural es una maravilla. Cada rincón tiene su propio encanto. ¡Algunos más que otros!
+						}
+					}
 				}
 			}
 
@@ -20931,6 +21368,7 @@ Mods: {
 				BestiaryFlavorText: Un espejo aparentemente ordinario, aunque elegante, en la Mazmorra. Seguro no pasa nada malo si te acercas un poquito, ¿verdad?
 				Button: Tocar
 				WarningFallback: ¡Algo se aproxima!
+				Interact: Ante ti hay un espejo bastante extraño. Parece que algo te llama desde su interior...
 			}
 
 			Aquaius: {
@@ -21094,6 +21532,10 @@ Mods: {
 
 				Census.SpawnCondition: Derrota al [c/4dffb8:{$NPCs.BuriedChampion.DisplayName}]
 				Button2: Ángel Guardián
+				HasRevivalExhaustion: Me temo que ahora mismo no puedo protegerte, amigo. Dale algo de tiempo a tu alma para sanar y luego vuelve a hablar conmigo.
+				GiveProtection: Con estos fragmentos te he imbuido de un escudo increíblemente potente. Si recibes daño mortal, tendrás mi protección durante todo el tiempo que pueda sostenerla. Cuídate ahí fuera, amigo mío.
+				NoPurifiedShards: No necesito dinero para velar por ti, amigo mío, pero mi protección es limitada sin Fragmentos Purificados. Cuando consigas 5, vuelve a visitarme.
+				AlreadyProtected: No hay nada que temer, amigo mío, mi poder ya te está protegiendo. Vuelve cuando mi poder se haya desvanecido.
 
 				Names: {
 					Algalon: Algalon
@@ -21116,6 +21558,21 @@ Mods: {
 					Yazata: Yazata
 					Yin: Yin
 					Zen: Zen
+				}
+
+				Dialogue: {
+					TheLostCross: ¿E-es esa mi cruz? ¿Cómo diablos lograste encontrarla? Llevaba perdida tanto tiempo...
+
+					Default: {
+						Regular: {
+							Angler: "{Angler} suele venir a verme en privado para hablar de cosas que le preocupan. Qué corta edad para estar en su posición..."
+							BloodMoon: "{?BloodMoon}Ten cuidado, amigo mío... el verdadero mal camina entre nosotros esta noche."
+							AWhile: Ah, ha pasado un tiempo, amigo. ¡Es bueno verte bien después de tanto!
+							GrowToday: Ya sea en cuerpo, mente o espíritu, piensa siempre en cómo puedes crecer hoy, amigo mío.
+							Energy: Energía, chi, espíritu... para mí es todo lo mismo. Hay poder en todas las cosas.
+							PhysicalPower: No dudo de tu poder físico, héroe. Pero a veces la adversidad se combate en una batalla de voluntad, no de fuerza.
+						}
+					}
 				}
 			}
 
@@ -21208,6 +21665,20 @@ Mods: {
 					Schneider: Schneider
 					Tristan: Tristan
 				}
+
+				Dialogue: {
+					TavernKeepWeaponMaster: "{0}, {1} y yo íbamos a montar un gimnasio juntos. ¿Te apuntas?"
+
+					Default: {
+						Regular: {
+							Stylist: ¿Crees que {Stylist} me cortaría el pelo incluso siendo un bruto como yo...?
+							InterestingBeasts: ¿Has visto alguna bestia interesante merodeando últimamente? ¿Minotauros? ¿Observadores? ¿Gorgonas?
+							Scars: Lleva tus cicatrices con orgullo, pues cada una tiene una historia que contar... ¿Qué dicen tus cicatrices de ti, héroe?
+							BeastsFallen: Muchas bestias han caído ante mí y mi hacha, pero siempre acechan otras nuevas. Mantén los ojos abiertos, chaval.
+							ShoulderPad: Te sorprendería lo eficaz que puede ser una sola hombrera.
+						}
+					}
+				}
 			}
 
 			UFO: {
@@ -21249,6 +21720,8 @@ Mods: {
 
 				Census.SpawnCondition: Derrota a [c/4dffb8:{$NPCs.FallenBeholder.DisplayName}]
 				Button2: Contratar Demonio ({^0:8 de oro;10 de oro})
+				DemonPresent: "{0} mira al vacío a través de ti, como si no estuviera del todo ahí..."
+				NoMoney: Veo que te falta dinero. Remedia eso y quizás te eche una mano...
 
 				Names: {
 					Bruzo: Bruzo
@@ -21272,6 +21745,23 @@ Mods: {
 					Targup: Targup
 					Viloth: Viloth
 					NoobMaher: Noob Ma'her
+				}
+
+				Dialogue: {
+					HiredDemon: "{$NPCs.WeaponMaster.DemonPresent}"
+					DemonTongue: *Así que... ¿has ganado la capacidad de hablar en lenguas, " + player.name + "? Muy fascinante...*
+					NoDemonTongue: Ie... oep'wl vmnjld hrl mfnbnho he iwlmc nj hejvpli, " + player.name + "? Wlgo zmisnjmhnjv...
+
+					Default: {
+						Regular: {
+							Guide: "{Guide} no deja de lanzarme miradas hostiles... Como si yo mismo llevara un muñeco."
+							LongAgo: Hace mucho, cuando este mundo empezaba a tomar forma, mi raza reinaba suprema. Parece que ese tiempo ha pasado...
+							IdleChatter: No soy de charlas ociosas. Si me necesitas, que sea rápido.
+							Obsession: La obsesión de mi raza por los muñecos vudú solo se ha desatado hace poco. Es una moda que ha salido realmente mal...
+							HaveCoin: Si tienes las monedas, estaría dispuesto a acompañarte en tus empresas...
+							Warrior: Un guerrero sin su arma no tiene ninguna oportunidad contra las amenazas cada vez más poderosas que debe enfrentar...
+						}
+					}
 				}
 			}
 
@@ -21324,8 +21814,6 @@ Mods: {
 			AncientSparkPro.DisplayName: Chispa Antigua Pro
 			AncientSparkPro2.DisplayName: Chispa Antigua
 			AphrodisiacVialPro.DisplayName: Frasco Afrodisíaco Pro
-			AquaBoom.DisplayName: Explosión Acuática
-			AquaBoomDamage.DisplayName: Daño de Explosión Acuática
 			AquamarineHookPro.DisplayName: Garfio de Aguamarina Pro
 			AquamarineStaffPro.DisplayName: Bastón de Aguamarina Pro
 			AquaPelterPro.DisplayName: Lanza-Aguas Pro
@@ -21656,10 +22144,11 @@ Mods: {
 			OldGodSpit.DisplayName: Saliva del Dios Antiguo
 			OldGodSpit2.DisplayName: Saliva del Dios Antiguo
 			QueenTorrent.DisplayName: Remolino
-			RagFinish.DisplayName: Golpe Final
-			RagFinish2.DisplayName: Golpe Final
+			RagFinish.DisplayName: Final
+			RagFinish2.DisplayName: Final
 			RagFinish3.DisplayName: Gran Final
 			RagFinish4.DisplayName: Gran Final
+			RagFinish5.DisplayName: Final
 			SoulRenderLich.DisplayName: Devastador de Almas
 			SoulSteal.DisplayName: Pulso de Alma
 			ThunderBirdScreech.DisplayName: Chillido
@@ -22239,7 +22728,8 @@ Mods: {
 			LootRangPro.DisplayName: Lanzador de Botín
 			LovegunPro.DisplayName: Pistola del Amor Pro
 			MageHandPro.DisplayName: Mano Mágica Pro
-			MagicThorHammerPro.DisplayName: Martillo Mágico de Thor Pro
+			MagicThorHammerPro.DisplayName: Martillo de Thor - Mágico
+			MagicThorHammerPro2.DisplayName: Martillo de Thor - Mágico
 			MantisPunchPro.DisplayName: Puño de Camarón Mantis
 			MantisPunchPro2.DisplayName: Puño de Camarón Mantis
 			MarineCatcherBobber.DisplayName: Flotador de Captura Marina
@@ -22657,7 +23147,8 @@ Mods: {
 			SpringHookPro.DisplayName: Garfio de Resorte
 			Spud.DisplayName: Patata
 			Spud2.DisplayName: Patata 2
-			SSDevastatorPro.DisplayName: Devastador S.S. Pro
+			SSDevastatorPro.DisplayName: Devastador S. S.
+			SSDevastatorPro2.DisplayName: Devastador S. S.
 			StalagmitePro.DisplayName: Estalagmita Pro
 			StalagmitePro2.DisplayName: Estalagmita Pro 2
 			StarTrailPro.DisplayName: Estela Estelar
@@ -22883,8 +23374,7 @@ Mods: {
 			TitaniumStaffPro.DisplayName: Bastón de Titanio Pro
 			TitaniumStaffPro2.DisplayName: Bastón de Titanio Pro2
 			TitanJavelinPro.DisplayName: Jabalina Titánica Pro
-			TitanPulse.DisplayName: Pulso Titánico
-			TitanPulse2.DisplayName: Pulso Titánico 2
+			TitanSwordPro.DisplayName: Espada de Titán
 			ToothOfTheConsumerPro.DisplayName: Diente del Consumidor Pro
 			TorpedoPro.DisplayName: Torpedo Pro
 			TorpedoPro2.DisplayName: Torpedo Pro2
@@ -22950,7 +23440,6 @@ Mods: {
 			OmegaBlasterPro3.DisplayName: Megacañón Omega Pro3
 			OmegaBlasterPro2.DisplayName: Megacañón Omega Pro2
 			OmegaBlasterPro.DisplayName: Megacañón Omega Pro
-			OmegaBlast.DisplayName: Explosión Omega
 			InfernoLordsFocusPro.DisplayName: Foco del Señor del Infierno Pro
 			ThunderstruckPro2.DisplayName: Impacto de Trueno
 			ThunderstruckPro.DisplayName: Impacto de Trueno
@@ -23049,21 +23538,10 @@ Mods: {
 			OmniCannonPro2.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro3.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro4.DisplayName: "{$Items.OmniCannon.DisplayName}"
-			OmegaPro2.DisplayName: Omega Pro2
+			OmegaPro2.DisplayName: Omega
 			LodestoneSluggerPro.DisplayName: Escopeta de Piedra Imán
-			Shockwave.DisplayName: Onda de Choque
-			SanguinePro.DisplayName: Sanguinario Pro
-			PlasmaShot.DisplayName: Disparo de Plasma
-			PlasmaBlast.DisplayName: Explosión de Plasma
-			OmniBurstDamage.DisplayName: Daño Ráfaga Omni
-			OmniBurst.DisplayName: Ráfaga Omni
-			OmniBoom.DisplayName: Estallido Omni
-			OmegaBoom.DisplayName: Estallido Omega
-			NocturnalPro.DisplayName: Nocturno Pro
-			MagickStaffPro.DisplayName: Bastón Mágico Pro
-			LifeLight.DisplayName: Luz Vital
-			CorruptionSpark.DisplayName: Chispa de Corrupción
-			CinderShot.DisplayName: Disparo de Ceniza
+			DraconicMagmaStaffPro2.DisplayName: Bastón de Magma Dracónico
+			HarpyStaffPro3.DisplayName: Bastón de Arpía Pro3
 		}
 
 		Tiles: {
@@ -23233,8 +23711,8 @@ Mods: {
 				ShoulderGuardianLimit: Solo se puede invocar un guardián de hombro a la vez
 				BigInstrument:
 					'''
-					Golpes fuera de ritmo reducirán enormemente estas bonificaciones y costarán 5 de inspiración  
-					Estas bonificaciones se mantienen al cambiar de arma, pero se desvanecen gradualmente si no es tu arma activa  
+					Golpes fuera de ritmo reducirán enormemente estas bonificaciones y costarán 5 de inspiración
+					Estas bonificaciones se mantienen al cambiar de arma, pero se desvanecen gradualmente si no es tu arma activa
 					El arma apunta automáticamente al enemigo más cercano
 					'''
 
@@ -23296,7 +23774,7 @@ Mods: {
 				DisplayName: Loto Sangriento
 				Description:
 					'''
-					Detente en el lugar y lanza una ráfaga de cuchillas hacia el enemigo más cercano  
+					Detente en el lugar y lanza una ráfaga de cuchillas hacia el enemigo más cercano
 					Cada cuchilla te cura hasta un 10% del daño infligido
 					'''
 			}
@@ -23305,7 +23783,7 @@ Mods: {
 				DisplayName: Mordida de Cobra
 				Description:
 					'''
-					Lanza una ráfaga de colmillos tóxicos que envenenan a los enemigos dañados  
+					Lanza una ráfaga de colmillos tóxicos que envenenan a los enemigos dañados
 					Golpe crítico garantizado contra enemigos envenenados
 					'''
 			}
@@ -23314,7 +23792,7 @@ Mods: {
 				DisplayName: Señuelo
 				Description:
 					'''
-					Llama a un señuelo enemigo  
+					Llama a un señuelo enemigo
 					El señuelo intentará atraer la atención de los enemigos cercanos
 					'''
 			}
@@ -23333,7 +23811,7 @@ Mods: {
 				DisplayName: Última Resistencia
 				Description:
 					'''
-					Se activa automáticamente al recibir daño letal, otorgándote {0} {^0:segundo;segundos} de invulnerabilidad  
+					Se activa automáticamente al recibir daño letal, otorgándote {0} {^0:segundo;segundos} de invulnerabilidad
 					Mientras eres invulnerable, obtienes {1}% de velocidad y daño de lanzamiento, pero mueres al terminar el efecto
 					'''
 			}
@@ -23342,7 +23820,7 @@ Mods: {
 				DisplayName: Pisotón Meteórico
 				Description:
 					'''
-					Lánzate hacia abajo, repeliendo a los enemigos a tu paso  
+					Lánzate hacia abajo, repeliendo a los enemigos a tu paso
 					Previene daño por caída si aterrizas en un bloque
 					'''
 			}
@@ -23425,12 +23903,17 @@ Mods: {
 				}
 
 				ShowDRShieldIcon: {
-					Label: Mostrar Icono de Reducción de Daño
-					Tooltip: Alterna la visualización del icono de reducción de daño
+					Label: Mostrar Icono de Resistencia al Daño
+					Tooltip: Alterna la visualización del icono de resistencia al daño
+				}
+
+				DRShieldDisplayStyle: {
+					Label: Estilo de Visualización del Icono de Resistencia al Daño
+					Tooltip: Define si el icono de resistencia al daño muestra el daño recibido o la resistencia al daño total
 				}
 
 				DRShieldOffsetY: {
-					Label: Desplazamiento Y del Icono de Reducción de Daño
+					Label: Desplazamiento Y del Icono de Resistencia al Daño
 					Tooltip: ""
 				}
 
@@ -23611,6 +24094,20 @@ Mods: {
 					ToggleAllOff: Desactivar Todo
 				}
 			}
+
+			DRShieldDisplayStyle: {
+				Tooltip: ""
+
+				DamageTaken: {
+					Label: Daño Recibido
+					Tooltip: ""
+				}
+
+				TotalDamageResistance: {
+					Label: Resistencia al Daño Total
+					Tooltip: ""
+				}
+			}
 		}
 
 		RecipeGroups.Any: "{0} {1}"
@@ -23629,7 +24126,6 @@ Mods: {
 			Normal: Normal
 			HibernationCharm: Amuleto de Hibernación
 			SoundDevice: Dispositivo de Sonido
-			OmniShield: Escudo Omni
 			SpearTip: Punta de Lanza
 			SoulStorage: Contenedor de Almas
 			LifeGuard: Guardián Vital
@@ -23686,25 +24182,28 @@ Mods: {
 			Tracker.ContractCompletedNotification: Contrato de Tracker completado: {0}
 
 			InformationalIcons: {
-				Endurance: {
+				DamageResistance: {
 					Text:
 						'''
-						Total: {0}% de reducción de daño  
-						Vanilla: {1}%  
-						Thorium: {2}%
+						{0}x de Daño Recibido
+						El daño se reduce un {1}%, luego se divide entre {2}%
 						'''
-					Extra: ({0}% antes del límite)
+					TextAlt:
+						'''
+						{0}% de Resistencia al Daño Total
+						El daño se reduce un {1}%, luego se divide entre {2}%
+						'''
 				}
 
 				Healer: {
 					Header: Estadísticas de Sanador
 					Text:
 						'''
-						Bono de curación actual: {0}  
-						Mejor racha de curaciones: {1}  
-						Curación total realizada: {2}  
-						Daño mitigado: {3}  
-						Vidas salvadas: {4}  
+						Bono de curación actual: {0}
+						Mejor racha de curaciones: {1}
+						Curación total realizada: {2}
+						Daño mitigado: {3}
+						Vidas salvadas: {4}
 						Casos críticos: {5}
 						'''
 				}
@@ -23713,10 +24212,10 @@ Mods: {
 					Header: Estadísticas de Bardo
 					Text:
 						'''
-						Duración extra: {0} {^0:segundo;segundos}  
-						Duración máxima de uso: {1}%  
-						Inspiración base: {2}  
-						Inspiración extra: {3}  
+						Duración extra: {0} {^0:segundo;segundos}
+						Duración máxima de uso: {1}%
+						Inspiración base: {2}
+						Inspiración extra: {3}
 						Golpes a tiempo: {4}
 						'''
 				}
@@ -23848,6 +24347,68 @@ Mods: {
 			HealStreak: "{0} racha de curación"
 			CloseCall: A un pelo
 			Freebie: ¡Gratis!
+		}
+
+		GlobalDialogue: {
+			Merchant0_M: ¡Ah, un hombre de música! ¿Qué tal llevas el compás?
+			Merchant0_F: ¡Ah, una mujer de música! ¿Qué tal llevas el compás?
+			Merchant1: Sabes, la gente pagaría bien por música de calidad como la tuya. ¿Te interesa oír mi propuesta de negocio...?
+			Merchant2: ¡En mi juventud yo también fui un bardo bastante experimentado! Aunque eso ya lo dejé atrás.
+			Nurse0: ¿Seguro que de verdad necesitas mi ayuda para curarte a ti y a tus aliados? Parece que lo tienes bajo control...
+			Nurse1: ¿Otro sanador en el pueblo? Ugh, esto será malo para el negocio...
+			Mechanic0: Oye, si vas a explorar el calabozo, estate atento a un espejo extraño. Solo lo vislumbré mientras estaba atada, ¡pero me dio escalofríos de verdad...
+			Mechanic1: ¿Que cómo acabé secuestrada en primer lugar? ¡Uno de sus tipos tenía una magia de ilusión increíble y me hizo creer que me llevaban para ayudar a instalar unas luces nuevas!
+			Pirate0: Arr, así que las leyendas son ciertas... Una bestia grande y terrible acecha bajo las profundidades, grumete. Mejor que vayas y te encargues, ¿eh?
+			Pirate1: Arr, una vez vi a un demonio marino alzarse de esas profundidades. Algo oscuro, algo antiguo, algo... eh... ¿Vas a comprar algo?
+			SkeletonMerchant0: Tengo una oferta especial para ti, directamente de estos pobres desdichados que se aventuraron en la guarida de aquel viejo Murciélago sin ir preparados.
+			SkeletonMerchant1: Se ve mucho vagando por estas cavernas, ¿sabes? ¡El otro día me topé con una cámara completamente empapada de sangre! ¡Esa visión me heló hasta los huesos, te lo aseguro!
+			Angler0: ¡No podía creer lo que veían mis ojos cuando {0} entró en el pueblo! ¡Ahora puedo tumbarme y dejar que ÉL se encargue de toda la cocina!
+
+			DreamEater: {
+				Angler0: Sí, sí, todo el mundo está loco con lo tuyo de "salvar el mundo". Pero ¿has salvado a los 200 peces elegantes que te pedí? Si no, ¡a trabajar, secuaz!
+				Angler1: ¿'Esencias Oceánicas', eh? ¿Crees que si tengo suficientes me convertiré en el Supremo Dios-Emperador de todos los Peces? ¡Tengo una nueva misión para ti, Supremo Secuaz Ayudante! ¡Tráeme 100 MILLONES de esas cosas oceánicas, ya!
+				ArmsDealer: La paz está muy bien, ¡pero ahora qué se supone que voy a usar de blanco para practicar puntería!
+				Blacksmith: Je, te lo dije desde el primer día, mocoso: vine aquí a ver los fuegos artificiales, y vaya si los has dado.
+				Clothier: Desde que me liberaste de mi maldición, supuse que estabas hecho a medida para todo este asunto de ser un héroe.
+				Cobbler: No me lo puedo creer, ni en un millón de años... Pero mírate, ahí de pie, tan triunfante. ¡Ja, ja, ja! Felicidades, pero más importante aún: gracias, de todo corazón, héroe. Gracias a tu increíble valentía, un viejo amigo mío puede descansar en paz ahora...
+				ConfusedZombie: Apenas recuerdo nada de antes de morir, pero eso no significa que no pueda crear nuevos recuerdos. ¡Recordaré tu victoria mientras este cuerpo siga moviéndose!
+				Cook: Pude ver la batalla desde aquí. Pensar que arriesgarías tu vida para salvarnos de algo tan abrumador como... eso. Siéntate, chaval, te cocinaré tu comida favorita; va por la casa.
+				Cyborg: Simplemente increíble. Había calculado tus probabilidades de supervivencia en menos del 0,001% contra esas criaturas y, sin embargo, aquí estás. Verdaderamente, la voluntad del hombre es una maravilla.
+				Demolitionist: ¡Menuda sucesión de fuegos artificiales soltó ese tipo morado! No puedo evitar tomármelo como un desafío; un espectáculo pirotécnico que te volará los calcetines, ¡marchando!
+				DesertAcolyte: Parece que hice bien en depositar mi confianza en ti, amigo mío. Nos has protegido de cada amenaza que surgió, y por eso te estoy realmente agradecido. Quizás ahora por fin pueda relajarme un poco.
+				Diverman: Nada mal, chaval... Nada mal. Espero que te hayas divertido en todas tus aventuras ahí fuera. Podría decirse que siempre te he estado vigilando.
+				Druid: Normalmente diría algo como "la naturaleza se abre camino", pero ni siquiera estoy seguro de que la Madre Naturaleza hubiera sobrevivido si no hubieras detenido la matanza de esos espíritus... ¡Por favor, acepta estos lirios en agradecimiento por tu valentía!
+				Dryad: Pensar que existía ahí fuera una amenaza aún más peligrosa que el Señor de la Luna... Me hace preguntarme qué más hay más allá de lo que vemos. Pero no nos preocupemos por eso por ahora, {PlayerName}, ¡deberíamos celebrar tu victoria!
+				DyeTrader: Ah... ¿tienes que mantener esa corona sobre tu cabeza, querido? Los colores son ricos, pero su estética es... chillona.
+				GoblinTinkerer: Estaba seguro de que estábamos todos condenados cuando esas criaturas emergieron, así que me adelanté con una confesión mía. Al final salió bien, ¡así que quizás me alegro de que casi muriéramos todos!
+				Golfer: Diría que esa batalla me pareció un hoyo en uno, {PlayerName}. Quizás por fin puedas relajarte tras tanta lucha incesante y jugar al golf conmigo; ¿qué dices?
+				Guide: ¡Felicidades por tu victoria! Seguro que ya lo notaste, pero cada uno de los espíritus primordiales dejó parte de su esencia sobre el dominio que controlaba tras derrotarlos. Son tan poderosos como suenan, y puedes fabricar equipo extremadamente potente con ellas. ¡Como siempre, puedo ayudarte a ver qué puedes fabricar con ellas!
+				Mechanic: Parece que las cosas van a estar mucho más tranquilas de ahora en adelante. Quizás por fin pueda concentrarme en mis máquinas... y quizás en alguien especial para mí.
+				Merchant: ¡Excelente trabajo, amigo! Vendí toda mi mercancía de "fin del mundo", ¡y ahora, gracias a ti, puedo vivir lo suficiente para sentarme a disfrutar de los beneficios!
+				Nurse: Supongo que no tendrás demasiadas heridas de ahora en adelante, ¿no? Qué pena, ahí se va mi mayor fuente de ingresos.
+				OldMan: Veo que eres una persona bastante curiosa... ¿Pensabas que diría algo interesante, eh? Pues saborea tu victoria por ahora. Nuestro verdadero amo regresará algún día, y cuando lo haga, este mundo conocerá la muerte una vez más.
+				Painter: ¡Ni una palabra más, {PlayerName}! Ya estoy empezando mi nueva obra maestra: ¡una captura de tu estupenda batalla!
+				PartyGirl_M: ¡Esa corona! ¿Significa eso que ahora eres el REY DEL UNIVERSO?! ¿Sabes lo que esto requiere?! ¡La mayor fiesta de coronación DE LA HISTORIA!!
+				PartyGirl_F: ¡Esa corona! ¿Significa eso que ahora eres la REINA DEL UNIVERSO?! ¿Sabes lo que esto requiere?! ¡La mayor fiesta de coronación DE LA HISTORIA!!
+				Pirate: Seguro que navegar por los siete mares será más suave que el culito de un recién nacido ahora que la Dama Marea Alta ha sido sofocada... ¡Y probablemente ya era hora de que este viejo bucanero zarpara hacia una nueva aventura!
+				Princess: Gracias, {PlayerName}, de todo corazón. Gracias a ti, mis súbditos y yo podemos disfrutar de paz y prosperidad una vez más. ¡Eres mi caballero de brillante armadura!
+				SantaClaus_M: Si salvar el mundo no te convierte en un buen chico, no sé qué lo hará. ¡Este año no hay carbón para ti!
+				SantaClaus_F: Si salvar el mundo no te convierte en una buena chica, no sé qué lo hará. ¡Este año no hay carbón para ti!
+				SkeletonMerchant: ¡Échale un vistazo a esa corona sobre tu cabeza! ¿A qué pobre incauto se la quitaste?
+				Spiritualist: Desde el momento en que hablamos por primera vez, sentí algo especial en ti. Tu espíritu irradia una energía increíble, y me honra haberla presenciado. Mantente radiante, amigo mío.
+				Steampunker: ¿Dices que de esas criaturas caía una fuente interminable de fuego y agua? ¡Eh, suena a una gran forma de generar algo de vapor!
+				Stylist: No sabía que las fuerzas primordiales de Terraria tuvieran sentido del humor. "Salvé el mundo y lo único que me dieron fue esta corona chillona" y todo eso, ¿verdad, cariño?
+				DD2Bartender: Vaya, vaya. Ni siquiera en Etheria había visto a un héroe defender su hogar con tanta valentía y tenacidad. Quizás sí estás a la altura, después de todo.
+				TaxCollector: Sí, veo esa corona elegante sobre tu cabeza. ¡Bah! Ya actuabas como un déspota, ahora tienes el aspecto para respaldarlo. Solo sepárame de mi preciado oro y lárgate.
+				Tracker: ¿Una entidad de pesadilla que acaba con la realidad, chaval? Desde luego no te andas con chiquitas, ¡no hay forma de que yo supere eso!
+				TravellingMerchant: ¡Oye, he vuelto al pueblo! ¿Me perdí algo emocionante...?
+				Truffle: Nunca habría visto lo que he visto últimamente si me hubiera quedado bajo tierra, ¡así que gracias por ese espectáculo maravilloso, y para nada aterrador!
+				WeaponMaster0: Fui exiliado de mi pueblo cuando elegí ponerme del lado de los tuyos. Me consideraron un necio por confiar en quienes vivían arriba. Seguro que ahora se sienten bastante necios después de lo que acabas de lograr. Bien hecho, {PlayerName}.
+				WeaponMaster1: "{0} mira al vacío a través de ti... aunque juras que tiene una pequeña sonrisa..."
+				WitchDoctor: La heroicidad inspira leyendas, las leyendas inspiran heroicidad.
+				Wizard: ¡Todos están muy animados ahora mismo! ¡Me alegra tanto que todos recordaran que hoy era mi cumpleaños!
+				BestiaryGirl: Vale, o sea, espera. Una vez más. ¿Dices que había tres? Vale sí, ¿y cómo eran exactamente? ¿De verdad? Esta entrada del bestiario va a poner a prueba mis habilidades de dibujo, ¿eh?
+			}
 		}
 	}
 }
