@@ -8419,10 +8419,7 @@ Mods: {
 					Aplica quemadura helada a los enemigos y dispara un proyectil helado dentro de los confines del inframundo
 					'Solo quedan espinas en esta rosa'
 					'''
-				ShortTooltip:
-					'''
-"'Solo quedan las espinas de esta rosa'"
-					'''
+				ShortTooltip: '''"'Solo quedan las espinas de esta rosa'"'''
 				DisplayName: Persephone
 			}
 
@@ -8570,10 +8567,7 @@ Mods: {
 					[c/F3E63E:Lección del Ciervo] aumenta el Daño a Distancia en 18% y la probabilidad crítica en 8%
 					'¡Que comience la lección!'
 					'''
-				ShortTooltip:
-					'''
-"'¡Que comience la lección!'"
-					'''
+				ShortTooltip: '''"'¡Que comience la lección!'"'''
 				DisplayName: Cielo Desgarrado
 			}
 
@@ -10202,9 +10196,9 @@ Mods: {
 			GaleflameFeather: {
 				Tooltip:
 					'''
-Obtén 5% de daño incrementado en el aire
-Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño incrementado y Celeridad
-'Algunos dirán que está sobreutilizado'
+					Obtén 5% de daño incrementado en el aire
+					Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño incrementado y Celeridad
+					'Algunos dirán que está sobreutilizado'
 					'''
 				DisplayName: Pluma Ígneogalerna
 			}
@@ -10768,34 +10762,22 @@ Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño increme
 			}
 
 			StarBitBlue: {
-				Tooltip:
-					'''
-[c/F1AF42:No debería estar en tu inventario.]
-					'''
+				Tooltip: "[c/F1AF42:No debería estar en tu inventario.]"
 				DisplayName: Fragmento de Estrella
 			}
 
 			StarBitGreen: {
-				Tooltip:
-					'''
-[c/F1AF42:No debería estar en tu inventario.]
-					'''
+				Tooltip: "[c/F1AF42:No debería estar en tu inventario.]"
 				DisplayName: Fragmento de Estrella
 			}
 
 			StarBitOrange: {
-				Tooltip:
-					'''
-[c/F1AF42:No debería estar en tu inventario.]
-					'''
+				Tooltip: "[c/F1AF42:No debería estar en tu inventario.]"
 				DisplayName: Fragmento de Estrella
 			}
 
 			StarBitPurple: {
-				Tooltip:
-					'''
-[c/F1AF42:No debería estar en tu inventario.]
-					'''
+				Tooltip: "[c/F1AF42:No debería estar en tu inventario.]"
 				DisplayName: Fragmento de Estrella
 			}
 
@@ -10809,10 +10791,7 @@ Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño increme
 			}
 
 			StarBitYellow: {
-				Tooltip:
-					'''
-[c/F1AF42:No debería estar en tu inventario.]
-					'''
+				Tooltip: "[c/F1AF42:No debería estar en tu inventario.]"
 				DisplayName: Fragmento de Estrella
 			}
 
@@ -11705,10 +11684,7 @@ Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño increme
 			}
 
 			EnigmaticDust: {
-				Tooltip:
-					'''
-					El residuo de un individuo misterioso
-					'''
+				Tooltip: El residuo de un individuo misterioso
 				DisplayName: Polvo Enigmático
 			}
 
@@ -11818,18 +11794,12 @@ Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño increme
 			}
 
 			DustyCartridge: {
-				Tooltip:
-					'''
-					Invoca al Pato y al Perro de Caza
-					'''
+				Tooltip: Invoca al Pato y al Perro de Caza
 				DisplayName: Cartucho Polvoriento
 			}
 
 			FerryLikeness: {
-				Tooltip:
-					'''
-					Invoca a un ferry agitado
-					'''
+				Tooltip: Invoca a un ferry agitado
 				DisplayName: Efigie del Ferry
 			}
 
@@ -18762,17 +18732,17 @@ Los fotogramas de inmunidad en el aire otorgan un 18% adicional de daño increme
 			}
 
 			RogueLastResortCooldown: {
-				DisplayName: "Reutilización de {$Mods.StarsAbove.Items.RogueLastResort.DisplayName}"
+				DisplayName: Reutilización de {$Mods.StarsAbove.Items.RogueLastResort.DisplayName}
 				Description: ""
 			}
 
 			MoonblossomAstrolabeCooldown: {
-				DisplayName: "Reutilización de {$Mods.StarsAbove.Items.MoonblossomAstrolabe.DisplayName}"
+				DisplayName: Reutilización de {$Mods.StarsAbove.Items.MoonblossomAstrolabe.DisplayName}
 				Description: ""
 			}
 
 			TimestruckHeartCooldown: {
-				DisplayName: "Reutilización de {$Mods.StarsAbove.Items.TimestruckHeart.DisplayName}"
+				DisplayName: Reutilización de {$Mods.StarsAbove.Items.TimestruckHeart.DisplayName}
 				Description: ""
 			}
 

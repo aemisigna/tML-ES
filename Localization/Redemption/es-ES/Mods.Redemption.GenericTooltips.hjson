@@ -21,14 +21,8 @@ Bonuses: {
 	WaterBonus: Mayor daño a demonios y puede electrificar objetivos robóticos
 	WindBonus: Inflige mayor retroceso a objetivos en el aire
 	AccBonus: Total de estadísticas elementales de {0}:
-	DmgIncrease:
-		'''
-"[c/c8c8c8:* {0}% más de daño]"
-		'''
-	ResistIncrease:
-		'''
-"[c/c8c8c8:* {0}% más de resistencia]"
-		'''
+	DmgIncrease: '''"[c/c8c8c8:* {0}% más de daño]"'''
+	ResistIncrease: '''"[c/c8c8c8:* {0}% más de resistencia]"'''
 }
 
 DaggerSpiritScale: "{0}% de escala de extracción de espíritus"
@@ -45,8 +39,8 @@ ArmorSetBonus: {
 		Damage: "{0}% más de daño en armas del tipo {1}"
 		SolarCelestial:
 			'''
-Estrellas del bono {0} arden con mayor intensidad, explotando en pequeños estallidos poco después de aparecer.
-Los estallidos infligen daño de {1} basado en la defensa del usuario.
+			Estrellas del bono {0} arden con mayor intensidad, explotando en pequeños estallidos poco después de aparecer.
+			Los estallidos infligen daño de {1} basado en la defensa del usuario.
 			'''
 	}
 
@@ -88,10 +82,7 @@ Los estallidos infligen daño de {1} basado en la defensa del usuario.
 		'''
 
 	Hardlight: {
-		Support:
-			'''
-			Pulsa {0} para recibir apoyo de la Nave del Matador
-			'''
+		Support: Pulsa {0} para recibir apoyo de la Nave del Matador
 		Casque: Invoca un dron que absorbe espíritus de los enemigos cercanos
 		Cowl: Invoca un dron que proporciona un suministro continuo de maná durante 10 segundos
 		Helm: Invoca 2 mini naves espaciales que orbitan alrededor tuyo y disparan láseres cada vez que atacas con un arma cuerpo a cuerpo

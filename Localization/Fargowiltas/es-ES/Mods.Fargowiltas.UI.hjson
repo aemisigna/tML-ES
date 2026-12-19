@@ -104,7 +104,7 @@ LumberJack: {
 
 		Jungle: {
 			Name: Selva
-			Description: "¡Ten 'abeja' cuidado ahí en la Selva! Dicen que si tumbas la caoba equivocada, sus inquilinos te dirán 'hola-mena', ¡ja, ja! ¡Y no creas que estás a salvo de que te 'murciélaguen' el ojo durante la noche! Vamos, mi humor no era tan malo, ¿'avispa'?"
+			Description: ¡Ten 'abeja' cuidado ahí en la Selva! Dicen que si tumbas la caoba equivocada, sus inquilinos te dirán 'hola-mena', ¡ja, ja! ¡Y no creas que estás a salvo de que te 'murciélaguen' el ojo durante la noche! Vamos, mi humor no era tan malo, ¿'avispa'?
 		}
 
 		Mushroom: {
@@ -165,8 +165,8 @@ ChizardItemInsert: Colocar objetos en cofres cercanos
 PotionCooler: {
 	EmptyInfo: ¡Inserta una poción!
 	Maxed: ¡Esta poción ya está al máximo!
-	Enabled: "El efecto [c/9999FF:{0}] está actualmente [c/77FF77:activado]."
-	Disabled: "El efecto [c/9999FF:{0}] está actualmente [c/FF7777:desactivado]."
+	Enabled: El efecto [c/9999FF:{0}] está actualmente [c/77FF77:activado].
+	Disabled: El efecto [c/9999FF:{0}] está actualmente [c/FF7777:desactivado].
 	Progress: Progreso ({0}%)
 	MaxEffect: Con la pila máxima, otorga el efecto [c/9999FF:{0}].
 	FlaskWarn: "[c/FFFF99:Advertencia:] ¡Solo puede haber un frasco activo a la vez! (Frasco activo: {0})"

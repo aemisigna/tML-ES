@@ -437,7 +437,7 @@ SpiritRyoganLady: {
 
 Ragnos: {
 	A: '''"¿Buscas a alguien?"'''
-	B: "¿El amigo de {0}?"
+	B: ¿El amigo de {0}?
 	C: No lo he visto
 	D: Adiós
 	A0: "{$Mods.Redemption.DialogueBox.AboutYou}"

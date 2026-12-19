@@ -1281,7 +1281,7 @@ ShadyDemon: {
 	5: ¿Qué dices,[0.1] socio?[0.5] ¿Te apuntas?
 	Good0: ¿De dónde has salido?[0.5] No creo que esto sea una entrada,[0.1] colega.
 	Good1: ¿Qué,[0.2] has volado hasta aquí para intentar colarte por detrás?[1] Sí,[0.1] mala suerte.[1] Thoth'toz tiene este sitio blindado.
-	Good2: "Aunque tienes pinta de tramposo,[0.1] lo admito.[1] Si logras entrar,[0.2] te haré un trato,[0.4] si quieres."
+	Good2: Aunque tienes pinta de tramposo,[0.1] lo admito.[1] Si logras entrar,[0.2] te haré un trato,[0.4] si quieres.
 	Good3: "[@a]Te lo digo claro:[0.5] tú me das fichas,[0.5] yo te doy dinero.[1] Dinero anglónico de verdad,[0.2] nada de esa basura falsa de la Iglesia de las Cenizas."
 	Good4: ¿Qué dices,[0.1] socio?[0.5] ¿Crees que te atreves?
 }
@@ -1337,7 +1337,7 @@ HollowfireSmith: {
 	2: Hubo un tiempo en el que un viejo pelotón de demonios construyó y protegió este lugar,[1] partieron hace décadas.[0.5] Ya solo quedo yo.
 	3: Sigue adelante,[0.1] aventurero.[0.5] No seré yo quien te detenga
 	4: Una palabra,[0.1] {0}.
-	5: "Supongo que mereces una advertencia justa y todo eso,[0.1] si piensas volver."
+	5: Supongo que mereces una advertencia justa y todo eso,[0.1] si piensas volver.
 	6: ¡Este lugar no estará abandonado mucho más tiempo,[0.1] ya verás!
 	7: Nuestra estimada Noza está haciendo preparativos para tomar el mando.[1] No sé decirte cuándo será,[0.1] eso sí.
 	8: Bueno,[0.2] ya lo has oído.[0.5] Sigue con lo tuyo,[0.2] seguro que nos volveremos a ver.

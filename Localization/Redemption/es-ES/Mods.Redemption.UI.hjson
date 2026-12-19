@@ -138,25 +138,19 @@ Chalice: {
 SpiritWalker: {
 	Name: -Caminata Espiritual-
 	Keybind: Mantén {0} durante 1 segundo para asomarte al Reino espiritual
-	ColoredName:
-		'''
-		[c/60D0D7:Caminata Espiritual]
-		'''
+	ColoredName: "[c/60D0D7:Caminata Espiritual]"
 	Description:
 		'''
-Otorga interacciones sin restricciones con los espíritus y te permite golpear a los enemigos del Reino Espiritual usando cualquier arma.
-Mientras estés en el Reino Espiritual, pueden aparecer Corrientes Espirituales, lo que te da una forma de transportar restos casi
-llenos de alma a la [i:Redemption/DeadRinger]Campana difunta.
+		Otorga interacciones sin restricciones con los espíritus y te permite golpear a los enemigos del Reino Espiritual usando cualquier arma.
+		Mientras estés en el Reino Espiritual, pueden aparecer Corrientes Espirituales, lo que te da una forma de transportar restos casi
+		llenos de alma a la [i:Redemption/DeadRinger]Campana difunta.
 		'''
 }
 
 Stardash: {
 	Name: -Carrera estelar-
 	Keybind: Pulsa dos veces cualquier dirección para realizar una carrera estelar
-	ColoredName:
-		'''
-		"[c/F8DEFB:Carrera estelar]"
-		'''
+	ColoredName: '''"[c/F8DEFB:Carrera estelar]"'''
 	Description:
 		'''
 		Pulsa dos veces cualquier dirección para realizar una carrera estelar, otorgando invulnerabilidad mientras corres.
@@ -167,10 +161,7 @@ Stardash: {
 Truesight: {
 	Name: -Visión verdadera-
 	Keybind: Te permite sumergirte más en el Reino espiritual mientras caminas por los espíritus
-	ColoredName:
-		'''
-		"[c/8160E6:Visión verdadera]"
-		'''
+	ColoredName: '''"[c/8160E6:Visión verdadera]"'''
 	Description: Traduce automáticamente el idioma de los sin almas y otorga la capacidad de sumergirte más en el Reino espiritual.
 }
 
@@ -427,7 +418,7 @@ BlackjackUI: {
 	Double: Duplicar
 	AceChoice: ¿Quieres que este As valga (1) u (11)?
 	JackChoice: ¿Quieres que esta J (reduzca a la mitad) o (duplique) tu valor actual?
-	PlayerCards: "Cartas de {0}"
+	PlayerCards: Cartas de {0}
 	DealerCards: Cartas del crupier
 }
 

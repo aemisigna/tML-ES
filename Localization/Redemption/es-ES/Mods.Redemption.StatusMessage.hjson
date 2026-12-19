@@ -24,7 +24,7 @@ Progression: {
 	GoldenGateway: ¡Al abrirse el portal, seres poderosos de Epidotra inundan la isla!
 	GGShinkite: La ceniza del inframundo se agita...
 	GGTemplars: ¡Los Templarios han llegado!
-	Departed: "¡{0} se ha marchado!"
+	Departed: ¡{0} se ha marchado!
 	DemonPortalOpen: ¡Se ha abierto un portal demoníaco en el Bastión!
 	AncientSmelteryLit: ¡La antigua maquinaria del reino se ha reactivado!
 	GirusTransmission: Transmisión entrante...
@@ -45,7 +45,7 @@ Death: {
 	Nuclear5: "{0} salió con una explosión"
 	Nuclear6: "{0} no encontró un refrigerador a tiempo"
 	DoorStuck: "{0} experimentó un atascamiento"
-	BoilingBlood: "La carne de {0} entró en erupción"
+	BoilingBlood: La carne de {0} entró en erupción
 	Wanderer1: "{0} perdió su identidad"
 	Wanderer2: "{0} se fundió con las sombras"
 	CoffinSkeleton0: "{0} asistió a su propio funeral"
@@ -108,7 +108,7 @@ Other: {
 	BloodLoss: ¡PERDIDA DE SANGRE!
 	GuardBroken: ¡Blindaje roto!
 	Vanished: "{0} desapareció de la vista..."
-	Destroyed: "¡{0} fue destruido!"
+	Destroyed: ¡{0} fue destruido!
 	NewTemplars: ¡Han llegado nuevos templarios!
 	NewTemplars2: ¡Ha llegado una unidad de templarios!
 	OmegaCallFail: Nadie responde a la llamada...

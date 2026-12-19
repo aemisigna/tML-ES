@@ -172,10 +172,7 @@ Daerel: {
 		Eymen: Algunos templarios han tomado las viejas ruinas como base de operaciones. Algo sobre "demonios" bajo tierra. Parecen capaces, pero no estaría de más preguntarles si necesitan ayuda.
 		Noza: Los rumores de actividad demoníaca se han extendido bastante, lo suficiente para atraer la atención de templarios de Anglon. Has estado muchas veces en las profundidades de estas tierras, pero quizá deberías revisarlo con más atención.
 		Elements: Las armas o los enemigos pueden tener elementos asociados. Algunos son más efectivos contra otros, como {0} contra {1}. Tenlo en cuenta al elegir tus armas preferidas. Tienes un bestiario, ¿verdad? Te mostrará a qué elementos es débil o resistente un enemigo.
-		ElementsBook:
-			'''
-No lo sé todo, así que cuando descubras cosas nuevas sobre los elementos, escríbelas en este libro. Si lo completas, te recompensaré con algo que valdrá la pena.
-			'''
+		ElementsBook: No lo sé todo, así que cuando descubras cosas nuevas sobre los elementos, escríbelas en este libro. Si lo completas, te recompensaré con algo que valdrá la pena.
 		FoolLeft: Vi a ese tipo raro marcharse por una especie de portal oscuro, ni idea de adónde va. Tenía una expresión muy severa.
 		DemonFort: Encontré un mapa antiguo en el Sagrado, muestra la ubicación de un fuerte en ruinas muy por debajo de la tierra marcada con una 'X'. Pondré una chincheta en tu mapa para que lo revises.
 	}
@@ -238,10 +235,7 @@ Zephos: {
 		Eymen: Algunos templarios han tomado las viejas ruinas como base de operaciones. Algo de "demonios" bajo tierra. Parecen buena gente, pero no estaría de más preguntarles si necesitan ayuda.
 		Noza: Hay rumores de actividad demoníaca en las profundidades de estas tierras, lo bastante como para atraer la atención de algunos templarios. Has estado muchas veces en las profundidades de estas tierras, pero quizá deberías revisarlo con más atención.
 		Elements: Las armas o los enemigos pueden tener elementos asociados. Algunos son más efectivos contra otros, como {0} contra {1}. Tenlo en cuenta al elegir tus armas preferidas. Tienes un bestiario, ¿verdad? Te mostrará a qué elementos es débil o resistente un enemigo.
-		ElementsBook:
-			'''
-No sé todo, así que toma este libro y escribe tus descubrimientos sobre lo que hacen todos esos elementos. ¡Si lo llenas todo, te daré algo genial como recompensa!
-			'''
+		ElementsBook: No sé todo, así que toma este libro y escribe tus descubrimientos sobre lo que hacen todos esos elementos. ¡Si lo llenas todo, te daré algo genial como recompensa!
 		FoolLeft: Vi a ese tipo chiflado marcharse por una especie de portal oscuro, ni idea de adónde va. Tenía una expresión muy severa.
 		DemonFort: Encontré un mapa cualquiera en el Sagrado, muestra la ubicación de un fuerte en ruinas bajo tierra marcado con una 'X'. ¡Pondré una chincheta en tu mapa para que lo revises!
 	}
@@ -327,10 +321,7 @@ ForestNymph: {
 	HomeNeedWaterDialogueAggressive: Pedí un estanque de agua, ¿no? Haz uno y aceptaré este lugar como mi hogar.
 	HomeNeedWaterDialogue: Si puedo conseguir un estanque de agua cerca de mi nuevo hogar, lo aceptaré.
 	HomeNeedWaterDialogueStart: "Es adecuado. Puedo verme a mí misma, poniéndome cómoda aquí por ahora; sin embargo, no veo charcos de agua cerca. "
-	NeedWaterRequirement:
-		'''
-({0}/20 Bloques de agua)
-		'''
+	NeedWaterRequirement: ({0}/20 Bloques de agua)
 	HasHomeDialogueCalm: Este es un lugar agradable. Estoy agradecida por ello y por todo lo que has hecho. Si tan solo los demás humanos fueran tan amables...
 	HasHomeDialogueShy: Este lugar es cálido y acogedor, estaba muy nerviosa cerca de la mayoría de los humanos, pero parece que mi miedo estaba fuera de lugar...
 	HasHomeDialogueJolly: ¡Oh, es hermoso! Una pequeña morada maravillosa para mí. No puedo agradecerte lo suficiente, pensar que un ser humano podría ser tan generoso...
@@ -708,14 +699,8 @@ Calavia: {
 	HelmetLineB: " Oh, ¿y además es un diseño antiguo? La malla es un buen privilegio."
 	ShieldLine: Umgor'ye. Me siento mucho más segura con escudo.
 	RequirementsLine: Un nuevo [i:Redemption/PureIronHelmet]Casco de Puro-hierro, y algo de [i/s6:Redemption/PureIronAlloy]Aleación Puro-hierro para rehacer mi escudo. Es todo lo que te pido
-	RequirementsLineB:
-		'''
-Me has dado el casco. No dudo que será suficiente, pero me sentiría mucho más segura con un escudo también.
-		'''
-	RequirementsLineC:
-		'''
-Me has dado el escudo. No dudo que será suficiente, pero me sentiría mucho más segura con mi cabeza cubierta también
-		'''
+	RequirementsLineB: Me has dado el casco. No dudo que será suficiente, pero me sentiría mucho más segura con un escudo también.
+	RequirementsLineC: Me has dado el escudo. No dudo que será suficiente, pero me sentiría mucho más segura con mi cabeza cubierta también
 	MistfallLine: Ese tomo encantado que sostienes es bastante débil, ¿te gustaría que se pareciera más al mío?
 	ZweihanderLine: ¿Llevas un Zweihander? Es una espada famosa del Reino de Hierro, y también fue la forma original de la Espada de la Montaña - un arma de un guerrero poderoso que, lamentablemente, cayó ante una gran bestia. Ahora soy su nueva portadora. ¿Te gustaría que hiciera una réplica de ella?
 	FurnaceLine: Sí, coloca un [i:Redemption/GathicCryoFurnace]Crio-Horno Gáthico cerca de mí y te ofreceré forjar equipo para ti.
@@ -1123,7 +1108,7 @@ Ragnos: {
 	YummersLarva: ¡Ooo, un cruasán! He oído que son bastante populares en Ricusa, pero nunca he probado uno. ¡Gracias!
 	YummersLarva2: Oh... eh, creo que estoy bien. Gracias.
 	Guess0: ¿Crees que has conocido al que busco? Por favor, dime cualquier suposición que tengas.
-	Guess1: "¿{0}? El nombre no coincide, y menos aún su aspecto juvenil. De hecho, podría ser tan joven como yo."
+	Guess1: ¿{0}? El nombre no coincide, y menos aún su aspecto juvenil. De hecho, podría ser tan joven como yo.
 	Guess2: Eh... Es una broma, ¿verdad? Perdona mi grosería si era una respuesta sincera, pero di la descripción de un rostro "firme", no... lo que sea eso.
 	Guess2B: "¿El tipo que desenterré bajo el portal? "
 	Guess3: ¡¿Tienes a un C-Caído viviendo en tu pueblo?! ¿Y tus otros residentes lo toleran? Caray, yo.. nunca me he encontrado cara a cara con uno, ¡pero he oído historias escalofriantes de esas amenazas no muertas!
@@ -1287,7 +1272,7 @@ TemplarSmith: {
 	Chat3B: A decir verdad, me has inspirado. Me quedaré por aquí a forjar para ti, suponiendo que tengas Hikarite para mí.
 	Chat4: He visto que has estado ayudando al viejo Jacob. El pobre tiene que lidiar con todos nosotros, yo no querría estar en su lugar, ¿me oyes? Me alegra que le eches una mano.
 	Chat5: ¡Vaya, vaya! ¿De qué tumba sacaste ese traje? Supongo que es un testimonio de las habilidades de mis compañeros, que aún aguante tanto.
-	Chat6: "¡Eh, hola! ¡Como muestra de mi gratitud por tu trabajo en equipo templario, tengo algo para ti! Es el núcleo de ese viejo fragmento de Hikarite, ¿lo quieres?"
+	Chat6: ¡Eh, hola! ¡Como muestra de mi gratitud por tu trabajo en equipo templario, tengo algo para ti! Es el núcleo de ese viejo fragmento de Hikarite, ¿lo quieres?
 	AcceptGift: ¡Si algún fragmento del cielo vuelve a caer, avísame! Los Templarios nunca desaprovecharán una oportunidad por ese metal, ¡así que iré a buscar a algunos templarios cercanos para que te ayuden a minarlo!
 	RequestTemplars: ¡¿Ya cayó un fragmento?! ¡Menuda suerte tiene esta isla! Bueno, buscaré ayuda digna para ti. ¡Ten cuidado, eso sí: aunque la Domadora del mal se haya ido, aún hay muchos demonios espiando con sus ojos malvados por aquí!
 }
@@ -1836,7 +1821,7 @@ ShadyDemon: {
 	A1: No soy de preguntas, socio. Te lo digo claro. Mi negocio con mis fichas es entre yo, Thoth'toz y quien sea que lleve la ruleta. Mientras Noza me quiera fuera de este local y lejos de las mesas de póquer, y mientras Thoth'toz esté ansioso por ser mi sustituto, tendré que guardarme mis hazañas.
 	B0: Bueno, escucha, y esto queda entre nosotros, ¿vale? Resulta que hay mucha gente por ahí que pagará por casi cualquier cosa, ¿entiendes? Da la casualidad de que unos conocidos en Anglon están interesados en conseguir dinero de Swaylonic. Nunca oí hablar del sitio, pero conozco a otros que pagan con eso. Buen tipo de cambio, además, y estoy más que feliz de pagar a los buenos anglónicos su parte. Todo eso va para ti, siempre que aparezcas con mis fichas. Sistema eficiente, ¿no? Un negocio como es debido.
 	C0: Bueno, digamos que hay una buena razón para que haga negocios aquí y no en casa. Allí la gente es mucho menos como tú y yo, y mucho más como ese tipo de la iglesia que grita en el Bazar. Seguro que puedes imaginar que no ayuda a un ambiente 'tolerante'. Si me preguntas, la mayoría de la buena gente de aquí busca irse de aquí, por cualquier medio necesario.
-	C1: "Supongo que aún no has causado gran impresión en esos, siendo epidotrano y todo. El Bastión atrae a la clase de buena gente que a la Iglesia de las Cenizas no le cae nada bien, para su disgusto, seguro. Según la reputación de la buena Señora, al menos. ¿No es así, Thoth'toz? No imagino que fueras muy popular en casa."
+	C1: Supongo que aún no has causado gran impresión en esos, siendo epidotrano y todo. El Bastión atrae a la clase de buena gente que a la Iglesia de las Cenizas no le cae nada bien, para su disgusto, seguro. Según la reputación de la buena Señora, al menos. ¿No es así, Thoth'toz? No imagino que fueras muy popular en casa.
 	D0: Sí, ese es mi nombre. ¿Qué, has estado hablando con mi hermana? ¿O, cielos, con mi querida tía Popsie con sus peluches personalizados de precio precioso y hechos con cariño? ¿Cuál es la palabra, una tienda Pop-up? No pasa nada, no hace falta que te rías. Veo que sonríes por dentro.
 	D1: Pshhhhh, ¿qué significa? Es una letra guay. Supongo que en demoníaco correcto es fonéticamente más cercano a zaʌɽɽni'ɽ'ʈiʣnʈiʌi'ʌazʈʈ'ɽ'ɽʣnʈɽɽiʣ'z. Ya sabes, un pequeño adorno al final. La Z es mejor para los negocios. Cabe en las tarjetas de visita y cosas así.
 	D2: ¿Almas gemelas, eh? Preguntarle esas cosas a un tipo, eso es lo que me gusta de ti, y también odio porque me pones las cosas difíciles. El caso es que nunca me quedé el tiempo suficiente para encontrar mi otra mitad, suponiendo que exista. Hoy en día parece cada vez más que es Thoth'toz.

@@ -471,10 +471,7 @@ KS3WallDatalog: {
 }
 
 ThankYouLetter: {
-	Missed:
-		'''
-Cosas que no hiciste en esta partida, pero que puedes hacer en la siguiente:
-		'''
+	Missed: Cosas que no hiciste en esta partida, pero que puedes hacer en la siguiente:
 	HoldShift: Mantén [Shift] para ver de lo que te has perdido
 	SpiritWalker: -Adquirir una habilidad espiritual
 	Chalice: -Adquirir un importante objeto del juicio

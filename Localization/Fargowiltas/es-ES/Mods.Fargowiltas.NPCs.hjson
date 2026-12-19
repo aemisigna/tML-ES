@@ -419,7 +419,7 @@ Mutant: {
 		// Don't let the ragabash scare you, he's pretty caring when you get to know him!
 		LoveNPC_Fargowiltas/Deviantt: ¡Mi hermana Devi puede parecer débil, pero te sorprendería lo que es capaz de hacer! A pesar de ser un miembro más reciente de la familia, nuestro vínculo ya se ha vuelto algo especial. Tengo grandes esperanzas de que algún día pueda igualarme en combate.
 		LoveNPC_Fargowiltas/Abominationn: Mi hermano Abom es importante para mí, hemos derrotado a muchos rivales juntos a lo largo de los años, y es el único que puede seguirme el ritmo en combate hoy en día. No dejes que el ragabash te asuste, ¡en el fondo es bastante cariñoso cuando lo conoces!
-		LikeNPC_Princess: "¡{NPCName} es tan amable! ¡Hace un momento se ofreció a alisarme las arrugas del cerebro!"
+		LikeNPC_Princess: ¡{NPCName} es tan amable! ¡Hace un momento se ofreció a alisarme las arrugas del cerebro!
 		LikeNPC_Cyborg: "{NPCName} entiende dos cosas que la mayoría de la gente no entiende. Una es la dificultad de mantener piezas mecánicas. La segunda es que ser azul es genial."
 		LikeNPC_Clothier: "{NPCName} manejaba poderes parecidos a los míos, es impresionante. ¡Y me dio una naranja de chocolate!"
 		DislikeNPC_Fargowiltas/LumberJack: ¡¿P-por qué está {NPCName} aquí?! Tranquilo, Mutant, solo no lo mires a los ojos y no podrá asustarte…

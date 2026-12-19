@@ -291,12 +291,12 @@ Newb: {
 		LikeBiome: Me gusta {BiomeName}. El verde es bonito.
 		DislikeBiome: ¡Qué aburrido es esto, odio la arena!
 		HateBiome: ...{BiomeName} me entristece, no sé por qué.
-		LoveNPC: "¡{NPCName} sabe magia como yo!"
+		LoveNPC: ¡{NPCName} sabe magia como yo!
 		LikeNPC: ¡Me gusta {NPCName}!
 		DislikeNPC: Siento maldad en {NPCName}, ¡muy mal!
 		HateNPC: Mi odio hacia {NPCName} supera tu comprensión mortal.
-		LikeNPC_Princess: "¡{NPCName} me recuerda a... a mí, de algún modo! Me gusta ella."
-		Princess_LovesNPC: "¡{NPCName} es bobo, me gusta!"
+		LikeNPC_Princess: ¡{NPCName} me recuerda a... a mí, de algún modo! Me gusta ella.
+		Princess_LovesNPC: ¡{NPCName} es bobo, me gusta!
 	}
 
 	Census.SpawnCondition: Desenterrar un montículo de tierra, que se encuentra debajo del portal de la superficie
@@ -353,7 +353,7 @@ TBot: {
 		HateBiome: De todos los lugares para instalarme... Reubícame lo antes posible, por favor.
 		LoveNPC: "{NPCName} me pide a menudo una segunda opinión. Me alegra ayudar."
 		LikeNPC: "{NPCName} y yo tenemos habilidad para trastear con lo mecánico. Nos llevamos bien."
-		DislikeNPC: "La fisiología de {NPCName} me confunde."
+		DislikeNPC: La fisiología de {NPCName} me confunde.
 		HateNPC: Esa... cosa. El Cyborg. Me perturba hasta lo más hondo.
 		LikeNPC_Princess: "{NPCName} me pide piruletas tras sus chequeos. Me recuerda a alguien a quien estimé. Je."
 		Princess_LovesNPC: Me gusta {NPCName}.
@@ -400,10 +400,10 @@ Zephos: {
 		LikeBiome: Creo que {BiomeName} es agradable, oigo cantar a los pájaros y florecer las flores.
 		DislikeBiome: ¡Aquí hace tanto frío que tiemblo hasta las botas!
 		HateBiome: ¡Este sitio es un asco!
-		LoveNPC: "¡{NPCName} y yo somos grandes amigos, así que vivir cerca es genial!"
-		LikeNPC: "¡{NPCName} es genial! ¡Me encanta verlo HACER VOLAR COSAS EN PEDAZOS!"
-		DislikeNPC: "¡{NPCName} trae recuerdos desagradables, y mal olor!"
-		HateNPC: "¡{NPCName} nunca me quitará mi dinero! ¡NUNCA!"
+		LoveNPC: ¡{NPCName} y yo somos grandes amigos, así que vivir cerca es genial!
+		LikeNPC: ¡{NPCName} es genial! ¡Me encanta verlo HACER VOLAR COSAS EN PEDAZOS!
+		DislikeNPC: ¡{NPCName} trae recuerdos desagradables, y mal olor!
+		HateNPC: ¡{NPCName} nunca me quitará mi dinero! ¡NUNCA!
 		LikeNPC_Princess: Me gusta {NPCName}.
 		Princess_LovesNPC: Me gusta {NPCName}.
 	}
@@ -680,10 +680,7 @@ KS3_Revival.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
 
 SpaceMech: {
 	DisplayName: Cargador orbital Mk.II
-	RightClick:
-		'''
-Haz clic derecho para pilotar
-		'''
+	RightClick: Haz clic derecho para pilotar
 	PingText: Haz clic derecho para señalar la ubicación de las bases de asteroides
 }
 
@@ -823,7 +820,7 @@ DemonDealer.DisplayName: Crupier demonio
 
 DemonBarGoer: {
 	DisplayName: Parroquiano demonio
-	DisplayName2: '''Parroquiano "demonio"'''
+	DisplayName2: Parroquiano "demonio"
 }
 
 DemonBartender: {

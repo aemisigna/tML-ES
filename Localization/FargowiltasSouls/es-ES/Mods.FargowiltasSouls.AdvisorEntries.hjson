@@ -132,7 +132,7 @@ EmpressOfLightEntry: {
 
 LunaticCultistEntry: {
 	EntryName: "{$NPCName.CultistBoss}"
-	DeviTip: "No sé cómo lo hicieron, pero el Cultista lunático descubrió cómo hacer clones más fuertes de sí mismo. Todos tienen los mismos patrones de ataque, pero solo el real recibe daño, ¡así que apunta a ese!"
+	DeviTip: No sé cómo lo hicieron, pero el Cultista lunático descubrió cómo hacer clones más fuertes de sí mismo. Todos tienen los mismos patrones de ataque, pero solo el real recibe daño, ¡así que apunta a ese!
 	SummonMethod: Se invoca matando a los 4 cultistas de la Mazmorra
 }
 
