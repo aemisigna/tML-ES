@@ -70,6 +70,8 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Fargo's Mutant Mod | ✅ | v3.4.0.1
 | Fargo's Souls Mod | ✅ | v2.0.0.3
 | Fargo's Souls DLC - Calamity | ✅ | v1.3
+| Fargo's Music Mod | ✅ | v0.1.8
+| Fargo's Best of Both Worlds | ✅ | v1.0.2
 | Calamity Overhaul | ✅ | v0.9209
 | Catalyst Mod | ✅ | v1.1.8
 | Calamity: Wrath of the Machines | ✅ | v1.0.5

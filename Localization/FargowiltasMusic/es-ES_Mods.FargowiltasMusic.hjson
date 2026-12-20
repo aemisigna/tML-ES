@@ -1,0 +1,76 @@
+Items: {
+	BaronP1MusicBox: {
+		DisplayName: Caja de música (Barón Desterrado - Fase 1)
+		Tooltip: zentaque & Azathoth 'Will of the Waves'
+	}
+
+	BaronP2MusicBox: {
+		DisplayName: Caja de música (Barón Desterrado - Fase 2)
+		Tooltip: zentaque & Azathoth 'Will of the Waves'
+	}
+
+	TrojanMusicBox: {
+		DisplayName: Caja de música (Ardilla Troyana)
+		Tooltip: ScubaDrivur & ProduceVGM 'Nuts and Bolts (Reinvented)'
+	}
+
+	AbominationnP1MusicBox: {
+		DisplayName: Caja de música (Abominationn - Fase 1)
+		Tooltip: Yuri O 'Laevateinn'
+	}
+
+	AbominationnP2MusicBox: {
+		DisplayName: Caja de música (Abominationn - Fase 2)
+		Tooltip: Yuri O 'Laevateinn'
+	}
+
+	CoffinMusicBox: {
+		DisplayName: Caja de música (Ataúd Maldito)
+		Tooltip: ScubaDrivur 'Spirited Sands'
+	}
+
+	SquirrelWorkshopMusicBox: {
+		DisplayName: Caja de música (Taller de Ardillas)
+		Tooltip: ScubaDrivur 'Acorns 'n Maintenance'
+	}
+
+	EridanusMusicBox: {
+		DisplayName: Caja de música (Eridanus)
+		Tooltip: Yuri O 'Platinum Star'
+	}
+
+	LifelightMusicBox: {
+		DisplayName: Caja de música (Lifelight)
+		Tooltip: ProduceVGM 'Illustrious Illuminescence'
+	}
+
+	MainMenuMusicBox: {
+		DisplayName: Caja de música (Menú principal)
+		Tooltip: Yuri O, zentaque & ScubaDrivur 'That Which Never Ends'
+	}
+
+	ChampionMusicBox: {
+		DisplayName: Caja de música (Campeones)
+		Tooltip: Sakuzyo 'Ordeal'
+	}
+
+	DeviMusicBox: {
+		DisplayName: Caja de música (Deviantt)
+		Tooltip: Yuri O 'Sparkly Strawberry Sunrise'
+	}
+
+	MutantMusicBox: {
+		DisplayName: Caja de música (Mutante)
+		Tooltip: Sakuzyo 'Steel Red'
+	}
+
+	RePrologueMusicBox: {
+		DisplayName: Caja de música (???)
+		Tooltip: Sakuzyo 'rePrologue'
+	}
+
+	StoriaMusicBox: {
+		DisplayName: Caja de música (???)
+		Tooltip: Xi vs Sakuzyo 'Storia'
+	}
+}

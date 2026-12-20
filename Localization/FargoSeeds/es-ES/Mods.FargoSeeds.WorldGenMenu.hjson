@@ -1,0 +1,219 @@
+StandardSetting: Ajustes de mundo estándar
+ModSetting: Ajustes de mundo con mods
+EmodeTag: ¡Recomendado para el Modo Eternidad!
+
+Header: {
+	NewFeatures: Novedades
+	Overhauls: Reformas
+	VanillaFeatures: Características de vanilla
+	Frequency: Frecuencia
+	Experimental: Experimental
+}
+
+Next: Siguiente
+Reset: Restablecer categoría
+
+FishingShacks: {
+	Label: Chozas de pesca
+	Tooltip: Añade nuevas estructuras de chozas de pesca por todo el subsuelo.
+}
+
+Mineshafts: {
+	Label: Barrancos
+	Tooltip: Añade nuevas estructuras de barrancos por todo el subsuelo.
+}
+
+GrandCaverns: {
+	Label: Grandes cavernas
+	Tooltip: Añade nuevas estructuras de grandes cavernas por todo el subsuelo. ¡Ideal para farmear y combatir!
+}
+
+Graveyard: {
+	Label: Cementerio
+	Tooltip: Añade una nueva estructura de cementerio en algún lugar de la superficie.
+}
+
+BothEvils: {
+	Label: Ambos males
+	Tooltip: Genera tanto la Corrupción como el Carmesí en el mismo mundo, en lados opuestos. (De la semilla Drunk)
+}
+
+BothOres: {
+	Label: Ambos minerales
+	Tooltip: Genera ambos conjuntos de minerales durante la creación del mundo y al destruir altares. (De la semilla Drunk)
+}
+
+WavyCaves: {
+	Label: Reforma de cuevas
+	Tooltip: Las cuevas tienen más aberturas y caminos largos y sinuosos. ¡Menos excavar, más explorar! (La semilla The Constant)
+}
+
+RemixUnderworld: {
+	Label: Reforma del Inframundo
+	Tooltip: Genera un gran Bosque de Fresnos en el centro y traslada las casas de obsidiana a las afueras. ¡Muy adecuado para combatir al Muro carnoso! (De la semilla Remix)
+}
+
+LivingTrees: {
+	Label: Más árboles vivientes
+	Tooltip: Genera más árboles vivientes por todo el mundo.
+}
+
+SurfaceMushroom: {
+	Label: Champiñones en la superficie
+	Tooltip: Genera un pequeño bioma de Champiñones brillantes en algún lugar de la superficie.
+}
+
+SurfaceMarble: {
+	Label: Mármol en la superficie
+	Tooltip: Genera algunas manchas de Mármol con estatuas en la superficie o cerca de ella. (De la semilla The Constant)
+}
+
+SurfaceSpiders: {
+	Label: Arañas en la superficie
+	Tooltip: Genera pequeños Nidos de arañas en algún lugar de la superficie. (De la semilla The Constant)
+}
+
+BigHives: {
+	Label: Grandes colmenas
+	Tooltip: Aumenta drásticamente el tamaño de las Colmenas de abejas. (De la semilla Drunk)
+}
+
+PyramidEntrance: {
+	Label: Pirámide garantizada
+	Tooltip: Garantiza que se genere una Pirámide en la entrada del Desierto subterráneo.
+}
+
+HugeTemple: {
+	Label: Templo de la jungla enorme
+	Tooltip: Aumenta drásticamente el tamaño del Templo de la jungla.
+}
+
+SecondShimmer: {
+	Label: Dos Shimmers
+	Tooltip: Genera un segundo bioma de Shimmer en el lado opuesto del mundo.
+}
+
+MarbleMultiplier: {
+	Label: Mármol
+	Tooltip: Multiplica la cantidad de biomas de Mármol que aparecen por todo el mundo.
+}
+
+GraniteMultiplier: {
+	Label: Granito
+	Tooltip: Multiplica la cantidad de biomas de Granito que aparecen por todo el mundo.
+}
+
+LifeCrystalMultiplier: {
+	Label: Cristales de vida
+	Tooltip: Multiplica la cantidad de Cristales de vida que aparecen por todo el mundo.
+}
+
+StatueMultiplier: {
+	Label: Estatuas
+	Tooltip: Multiplica la cantidad de Estatuas que aparecen por todo el mundo.
+}
+
+ChestMultiplier: {
+	Label: Cofres
+	Tooltip: Multiplica la cantidad de Cofres que aparecen por todo el mundo.
+}
+
+SpiderMultiplier: {
+	Label: Cuevas de arañas
+	Tooltip: Multiplica la cantidad de Cuevas de arañas que aparecen por todo el mundo.
+}
+
+PotMultiplier: {
+	Label: Macetas
+	Tooltip: Multiplica la cantidad de Macetas que aparecen por todo el mundo.
+}
+
+TrapMultiplier: {
+	Label: Trampas
+	Tooltip: Multiplica la cantidad de Trampas que aparecen por todo el mundo.
+}
+
+CaveMultiplier: {
+	Label: Cuevas
+	Tooltip: Multiplica la cantidad de Cuevas que aparecen por todo el mundo.
+}
+
+GemMultiplier: {
+	Label: Gemas
+	Tooltip: Multiplica la cantidad de Gemas que aparecen por todo el mundo.
+}
+
+HiveMultiplier: {
+	Label: Colmenas de abejas
+	Tooltip: Multiplica la cantidad de biomas de Colmenas de abejas que aparecen por todo el mundo.
+}
+
+FloatingIslandMultiplier: {
+	Label: Islas flotantes
+	Tooltip: Multiplica la cantidad de Islas flotantes que aparecen por todo el mundo.
+}
+
+OreMultiplier: {
+	Label: Minerales
+	Tooltip: Multiplica la cantidad de Minerales estándar que aparecen por todo el mundo.
+}
+
+TreeMultiplier: {
+	Label: Árboles
+	Tooltip: Multiplica la cantidad de Árboles que aparecen por todo el mundo.
+}
+
+MicroMultiplier: {
+	Label: Microbiomas
+	Tooltip: Multiplica la cantidad de Microbiomas (vías de vagoneta, santuarios de espadas y más) que aparecen por todo el mundo.
+}
+
+OceanCaves: {
+	Label: Cuevas oceánicas garantizadas
+	Tooltip: Garantiza que se genere una Cueva oceánica en uno de los océanos. (De la semilla Drunk)
+}
+
+SurfaceTemple: {
+	Label: Templo en la superficie
+	Tooltip: Genera el Templo en la superficie en lugar del subsuelo. (De la semilla Remix)
+}
+
+EvilSurface: {
+	Label: Superficie maligna
+	Tooltip: Cubre toda la superficie con el bioma de Corrupción o Carmesí. (De la semilla Remix)
+}
+
+NoTraps: {
+	Label: Trampas "inexistentes"
+	Tooltip: Aumenta drásticamente la cantidad de trampas por todo el mundo. (De la semilla No Traps)
+}
+
+MushroomLayer: {
+	Label: Capa de champiñones
+	Tooltip: Genera una capa del bioma de Champiñones brillantes sobre el Inframundo. (De la semilla Remix)
+}
+
+RainbowCabins: {
+	Label: Cabañas arcoíris
+	Tooltip: Pinta las cabañas subterráneas de arcoíris con pintura o con Ladrillos multicolores. (De la semilla Celebration Mk 10)
+}
+
+PaintEverything: {
+	Label: Pintarlo todo
+	Tooltip: Lo pinta todo. (De la semilla Celebration Mk 10)
+}
+
+MahoganyTrees: {
+	Label: Caoba en cualquier lugar
+	Tooltip: Los árboles de caoba viviente pueden aparecer en cualquier parte de las cavernas. (De la semilla Drunk)
+}
+
+UndergroundDungeon: {
+	Label: Mazmorra subterránea
+	Tooltip: Genera la Mazmorra de modo que se acceda a ella a través de un árbol viviente en descomposición, en lugar de estar en la superficie. (De la semilla Drunk)
+}
+
+MarbleGraniteSwapped: {
+	Label: Mármol y granito intercambiados
+	Tooltip: Intercambia las posiciones y formas de los biomas de Mármol y Granito. (De la semilla Drunk)
+}

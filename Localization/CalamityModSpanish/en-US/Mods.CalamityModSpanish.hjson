@@ -54,6 +54,16 @@ Configs: {
 			Tooltip: Activa/Desactiva la traducción de Calamity - Fargo's Souls DLC.
 		}
 
+		FargowiltasMusicLocalization: {
+			Label: Fargo's Music Mod
+			Tooltip: Activa/Desactiva la traducción de Fargo's Music Mod.
+		}
+
+		FargoSeedsLocalization: {
+			Label: Fargo's Best of Both Worlds
+			Tooltip: Activa/Desactiva la traducción de Fargo's Best of Both Worlds.
+		}
+
 		CalamityOverhaulLocalization: {
 			Label: Calamity Overhaul
 			Tooltip: Activa/Desactiva la traducción de Calamity Overhaul.

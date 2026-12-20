@@ -1,0 +1,188 @@
+WorldConfig: {
+	DisplayName: Configuración de Best of Both Worlds
+	HeaderToggles: Interruptores
+
+	DungeonToggle: {
+		Label: "[i:134] Interruptor de Mazmorra"
+		Tooltip: ""
+	}
+
+	EvilToggle: {
+		Label: "[i:86] Interruptor del mal del mundo"
+		Tooltip: ""
+	}
+
+	OceanToggle: {
+		Label: "[i:2625] Interruptor de Océano"
+		Tooltip: ""
+	}
+
+	DesertToggle: {
+		Label: "[i:276] Interruptor de Desierto"
+		Tooltip: ""
+	}
+
+	JungleToggle: {
+		Label: "[i:208] Interruptor de Jungla"
+		Tooltip: ""
+	}
+
+	IceToggle: {
+		Label: "[i:2358] Interruptor de Hielo"
+		Tooltip: ""
+	}
+
+	CavesToggle: {
+		Label: "[i:315] Interruptor de Cuevas"
+		Tooltip: ""
+	}
+
+	MushroomToggle: {
+		Label: "[i:183] Interruptor de Champiñones brillantes"
+		Tooltip: ""
+	}
+
+	UnderworldToggle: {
+		Label: "[i:318] Interruptor de Inframundo"
+		Tooltip: ""
+	}
+
+	AetherToggle: {
+		Label: "[i:5340] Interruptor de Éter"
+		Tooltip: ""
+	}
+
+	HeaderExtras: Extras
+
+	SecondDungeon: {
+		Label: "[i:1169] Dos Mazmorras"
+		Tooltip: ""
+	}
+
+	EarlyHardMode: {
+		Label: "[i:3335] Empezar en modo Difícil"
+		Tooltip: ""
+	}
+
+	HardModeOreMulti: {
+		Label: "[i:364] Multiplicador de minerales del modo Difícil"
+		Tooltip: ""
+	}
+
+	liquidReplace: {
+		Label: "[i:3031][i:4820][i:5302][i:5364] Reemplazar todos los líquidos por"
+		Tooltip: ""
+	}
+
+	spawnLocation: {
+		Label: "[i:267] Lugar de aparición"
+		Tooltip: ""
+	}
+
+	startingNPC: {
+		Label: "[i:267] NPC inicial"
+		Tooltip: ""
+	}
+
+	BothEvilsSpawnSafety: {
+		Label: Mantener el punto de aparición a salvo de ambos males
+		Tooltip: ""
+	}
+}
+
+LiquidReplace: {
+	Tooltip: ""
+
+	None: {
+		Label: Ninguno
+		Tooltip: ""
+	}
+
+	Water: {
+		Label: Agua
+		Tooltip: ""
+	}
+
+	Lava: {
+		Label: Lava
+		Tooltip: ""
+	}
+
+	Honey: {
+		Label: Miel
+		Tooltip: ""
+	}
+
+	Shimmer: {
+		Label: Shimmer
+		Tooltip: ""
+	}
+
+	Random: {
+		Label: Aleatorio
+		Tooltip: ""
+	}
+}
+
+SpawnLocation: {
+	Tooltip: ""
+
+	Normal: {
+		Label: Normal
+		Tooltip: ""
+	}
+
+	Ocean: {
+		Label: Océano
+		Tooltip: ""
+	}
+
+	Underworld: {
+		Label: Inframundo
+		Tooltip: ""
+	}
+
+	Random: {
+		Label: Aleatorio
+		Tooltip: ""
+	}
+}
+
+StartingNPC: {
+	Tooltip: ""
+
+	Guide: {
+		Label: Guía
+		Tooltip: ""
+	}
+
+	PartyGirl: {
+		Label: Chica fiestera
+		Tooltip: ""
+	}
+
+	Merchant: {
+		Label: Mercader
+		Tooltip: ""
+	}
+
+	Demolitionist: {
+		Label: Demoledor
+		Tooltip: ""
+	}
+
+	PartyGroup: {
+		Label: Grupo de fiesta
+		Tooltip: ""
+	}
+
+	TaxCollector: {
+		Label: Recaudador de impuestos
+		Tooltip: ""
+	}
+
+	Angler: {
+		Label: Pescador
+		Tooltip: ""
+	}
+}
