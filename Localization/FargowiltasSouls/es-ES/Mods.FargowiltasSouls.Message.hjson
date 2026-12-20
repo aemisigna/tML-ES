@@ -25,10 +25,6 @@ WorldGen: {
 }
 
 Revived: ¡Has sido revivido!
-NoMusic1: ¡No se encontró el Fargo's Music Mod!
-NoMusic2: ¡Instala el Fargo's Music Mod para disfrutar de la experiencia completa!
-NoDLC1: Detectamos que estás jugando Fargo's Souls Mod junto con {0}.
-NoDLC2: ¡Se recomienda usar el mod «Fargo's Souls DLC» para obtener compatibilidad y contenido entre estos mods!
 Wiki: ¡Consulta la Wiki oficial de Fargo en [c/3989FF:https://fargosmods.wiki.gg]!
 PatreonNameEffect: Tus efectos especiales de Patreon están activos
 MoonsDeathPenalty: El progreso de la ola ha regresado!

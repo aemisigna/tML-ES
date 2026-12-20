@@ -299,6 +299,7 @@ Conditions: {
 	DownedErthelOrTemplarsLeft: Tras derrotar a Erthel o la marcha de los Templarios
 	NeverTrue: Solo con el brillo
 	AlwaysTrue: Siempre
+	MoRTomorrow: El 18 de diciembre
 }
 
 BossChecklistIntegration: {

@@ -67,8 +67,8 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Calamity Mod | ✅ | v2.2.4
 | Infernum Mode | ✅ | v2.0.1.35
 | Calamity: Wrath of the Gods | ✅ | v1.2.31
-| Fargo's Mutant Mod | ✅ | v3.4
-| Fargo's Souls Mod | ✅ | v2.0
+| Fargo's Mutant Mod | ✅ | v3.4.0.1
+| Fargo's Souls Mod | ✅ | v2.0.0.3
 | Fargo's Souls DLC - Calamity | ✅ | v1.3
 | Calamity Overhaul | ✅ | v0.9209
 | Catalyst Mod | ✅ | v1.1.8
@@ -87,7 +87,7 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Ancients Awakened: Classic | ✅ | v1.0.28
 | Calamity: Community Remix | ✅ | v1.3.14
 | Deterministic Chaos | ✅ | v1.14.95
-| Mod of Redemption | ✅ | v0.8.0.5000
+| Mod of Redemption | ✅ | v0.8.0.5010
 | Calamity Mod Music | ✅ | v2.1
 | Infernum Mode Music | ✅ | v2.0.1.8
 | AlchemistNPC Lite | ✅ | v1.9.9.3
@@ -101,7 +101,7 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Calamity Simple Whip Addon | ✅ | v1.20.3
 | Calamity: War Machine Invasion | ✅ | v0.1.6.2
 | Enchanted Moons | ✅ | v2.0.2.2
-| Thorium Helheim | ✅ | v1.6.7
+| Thorium Helheim | ✅ | v1.6.9
 | Consolaria | ✅ | v2.3.5
 | Unofficial Calamity Bard & Healer | ✅ | v0.14.1
 | Unofficial SOTS Bard, Thrower and Healer | ✅ | v0.3.4

@@ -14013,3 +14013,18 @@ AncientStatue_TimeMother: {
 	DisplayName: Estatua de la Madre del Tiempo
 	Tooltip: ""
 }
+
+TriheadBracelet: {
+	DisplayName: Brazalete de tres cabezas
+	Tooltip: Las Cartas Crux infligen daño de invocación y se benefician de los efectos de etiqueta de los látigos
+}
+
+MoRTomorrowPainting: {
+	DisplayName: MoR del mañana
+	Tooltip: "'A. Tied'"
+}
+
+ChummyChudPainting: {
+	DisplayName: Chummy Chud
+	Tooltip: "'M. John'"
+}

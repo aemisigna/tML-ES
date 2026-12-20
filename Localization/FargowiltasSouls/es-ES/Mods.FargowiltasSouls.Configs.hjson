@@ -79,7 +79,7 @@ ClientConfig: {
 
 	WikiNotification: {
 		Label: Notificación de Wiki
-		Tooltip: Se envía una notificación de la Wiki al entrar en el mundo
+		Tooltip: Cuando está activado, se envía una notificación de la Wiki en el chat al entrar en el mundo
 	}
 
 	CooldownBarInformationStyle: {
@@ -113,6 +113,11 @@ ClientConfig: {
 			Si se permite o no que ocurran efectos de cámara, como paneos y acercamientos
 			[c/FF232C:Ten en cuenta que esto no afectará al temblor de pantalla]
 			'''
+	}
+
+	MusicModNotification: {
+		Label: Notificación del mod de música
+		Tooltip: Cuando está activado, se envía una notificación en el chat sobre el mod de música al entrar en el mundo
 	}
 }
 

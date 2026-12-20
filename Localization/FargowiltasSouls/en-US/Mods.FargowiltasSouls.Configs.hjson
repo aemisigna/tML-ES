@@ -21,7 +21,7 @@ ClientConfig: {
 
 	RainbowHealThreshold: {
 		Label: "[i:FargowiltasSouls/ConcentratedRainbowMatter] Automatic Heal Threshold (%)"
-		Tooltip: Adjusts the automatic healing threshold when using Concetrated Rainbow Matter
+		Tooltip: Adjusts the automatic healing threshold when using Concentrated Rainbow Matter
 	}
 
 	PrecisionSealIsHold: {
@@ -58,7 +58,7 @@ ClientConfig: {
 		Label: Skill Menu X
 		Tooltip:
 			'''
-			The x-position of the Active Kill Menu UI
+			The x-position of the Active Skill Menu UI
 			Measured from the right side of the screen
 			'''
 	}
@@ -79,7 +79,7 @@ ClientConfig: {
 
 	WikiNotification: {
 		Label: Wiki Notification
-		Tooltip: A notification for the Wiki is sent on entering the world
+		Tooltip: When enabled, a chat notification for the wiki is sent on entering the world
 	}
 
 	CooldownBarInformationStyle: {
@@ -93,7 +93,7 @@ ClientConfig: {
 			'''
 			Controls how many custom particles can exist at once in the world
 			Adjust this if you are experiencing performance issues
-			[c/FF232C:Lowering this value too much will cause affect gameplay, like making certain enemy attacks unnoticeable]
+			[c/FF232C:Lowering this value too much will affect gameplay, like making certain enemy attacks unnoticeable]
 			'''
 	}
 
@@ -113,6 +113,11 @@ ClientConfig: {
 			Whether or not camera effects are allowed to occur, such as camera pans and zooming in
 			[c/FF232C:Note that this will not affect screenshaking]
 			'''
+	}
+
+	MusicModNotification: {
+		Label: Music Mod Notification
+		Tooltip: When enabled, a chat notification for the music mod is sent on entering the world
 	}
 }
 
