@@ -30,7 +30,7 @@ BrainOfCthulhuEntry: {
 
 EaterOfWorldsEntry: {
 	EntryName: "{$NPCName.EaterofWorldsHead}"
-	DeviTip: ¡Los segmentos de este gusano tienen una coordinación sospechosamente buena, casi como si tuvieran una mente colmena! Fíjate en las formaciones que adoptan antes de atacar; si no, te sorprenderán con llamas malditas y saliva repugnante. Al menos casi nada va dirigido directamente a ti, así que a veces puedes salirte con la tuya moviéndote despacio.
+	DeviTip: ¡Los segmentos de este gusano tienen una coordinación sospechosamente buena, casi como si tuvieran una mente colmena! Lleva la pelea a la superficie y fíjate en las formaciones que adoptan antes de atacar; si no, te sorprenderán con llamas malditas y saliva repugnante.
 	SummonMethod: Se invoca destruyendo 3 Orbes de sombra en la Corrupción, o usando [i:70]
 }
 

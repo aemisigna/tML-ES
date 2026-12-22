@@ -1435,3 +1435,8 @@ FoolBoss_P2_Emerald_SlabF.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P
 WatcherImpPet.DisplayName: Mascota diablillo vigía
 ObsidianWatcher_Fireball.DisplayName: Bola de fuego
 TimeArtifact.DisplayName: Artefacto temporal
+HostileBloodBeckoner.DisplayName: Invocador de sangre
+HostileBloodBeckonerMinion_Fist.DisplayName: Puño del Invocador de sangre
+HostileBloodBeckonerMinion_Tendril.DisplayName: Zarcillo del Invocador de sangre
+HostileBloodBeckonerTelegraph.DisplayName: Aviso del Invocador de sangre
+HolyBible_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.HolyBible_Proj.DisplayName}"

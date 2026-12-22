@@ -1,6 +1,13 @@
 RedeConfigClient: {
 	DisplayName: Personal Config
 
+	Headers: {
+		UI: UI
+		Camera: Camera
+		Visual: Visual
+		Misc: Misc
+	}
+
 	NoBossIntroText: {
 		Label: Disable Zelda-Styled Boss Titles
 		Tooltip: Disables the Legend of Zelda-style boss introduction text for bosses.
@@ -48,6 +55,11 @@ RedeConfigClient: {
 	BuffTooltipsDisable: {
 		Label: Disable Buff Tooltip Extensions
 		Tooltip: Disables the extra tooltips for buffs in items.
+	}
+
+	LessHarshSpiritWalkerOverlay: {
+		Label: Less Harsh Spirit Realm Overlay
+		Tooltip: Darkens the Spirit Realm's screen overlay.
 	}
 }
 

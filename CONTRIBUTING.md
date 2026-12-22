@@ -67,8 +67,8 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Calamity Mod | ✅ | v2.2.4
 | Infernum Mode | ✅ | v2.0.1.35
 | Calamity: Wrath of the Gods | ✅ | v1.2.31
-| Fargo's Mutant Mod | ✅ | v3.4.0.1
-| Fargo's Souls Mod | ✅ | v2.0.0.3
+| Fargo's Mutant Mod | ✅ | v3.4.0.2
+| Fargo's Souls Mod | ✅ | v2.0.0.6
 | Fargo's Souls DLC - Calamity | ✅ | v1.3
 | Fargo's Music Mod | ✅ | v0.1.8
 | Fargo's Best of Both Worlds | ✅ | v1.0.2
@@ -89,14 +89,14 @@ Antes de empezar, consulta en Discord qué archivos o mods están disponibles pa
 | Ancients Awakened: Classic | ✅ | v1.0.28
 | Calamity: Community Remix | ✅ | v1.3.14
 | Deterministic Chaos | ✅ | v1.14.95
-| Mod of Redemption | ✅ | v0.8.0.5010
+| Mod of Redemption | ✅ | v0.8.0.5030
 | Calamity Mod Music | ✅ | v2.1
 | Infernum Mode Music | ✅ | v2.0.1.8
 | AlchemistNPC Lite | ✅ | v1.9.9.3
 | Progression Journal | ✅ | v2.2.5
 | Quality of Terraria | ✅ | v1.8.3
 | LuiAFK Reborn | ✅ | v1.2.5
-| Revengeance+ | ✅ | v0.6.1
+| Revengeance+ | ✅ | v0.6.3
 | Thrower Unification | ✅ | v0.3.15.6
 | Infernum SOTS Sanctuary WorldGen Adjuster | ✅ | v1.2
 | Unofficial Calamity Whips | ✅ | v1.2.2

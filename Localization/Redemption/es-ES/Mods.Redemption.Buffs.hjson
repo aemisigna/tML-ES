@@ -1600,3 +1600,8 @@ WatcherImpPetBuff: {
 	DisplayName: Diablillo de fuego acorazado
 	Description: Vestido con armadura fundida
 }
+
+ScarletSkullDebuff: {
+	DisplayName: Mirada escarlata
+	Description: Algo te observa...
+}

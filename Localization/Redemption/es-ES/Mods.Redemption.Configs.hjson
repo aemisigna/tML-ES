@@ -1,6 +1,13 @@
 RedeConfigClient: {
 	DisplayName: Redemption config. del Cliente
 
+	Headers: {
+		UI: Interfaz
+		Camera: Cámara
+		Visual: Visual
+		Misc: Varios
+	}
+
 	NoBossIntroText: {
 		Label: Desactivar titulos de jefes
 		Tooltip: Desactiva el texto de introducción al estilo 'The Legend of Zelda' de los jefes.
@@ -48,6 +55,11 @@ RedeConfigClient: {
 	BuffTooltipsDisable: {
 		Label: Desactivar extensiones de descripción de mejoras
 		Tooltip: Desactiva las descripciones adicionales de mejoras en los objetos.
+	}
+
+	LessHarshSpiritWalkerOverlay: {
+		Label: Superposición menos intensa del Reino espiritual
+		Tooltip: Oscurece la superposición de pantalla del Reino espiritual.
 	}
 }
 

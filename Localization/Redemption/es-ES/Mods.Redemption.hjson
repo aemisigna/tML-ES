@@ -327,6 +327,11 @@ BossChecklistIntegration: {
 		SpawnInfo: Usa un [i:Redemption/SpookyPopper] antes de medianoche. Ocurre de forma natural la 6.ª noche. Después, tiene 1/8 de probabilidad de ocurrir una vez cada 3 noches, a partir de la 10.ª noche. Deja de ocurrir en Hardmode.
 		EntryName: Camposanto
 	}
+
+	GoldenGateway: {
+		SpawnInfo: Abre el portal en el cielo con cualquier ofrenda. [i:Redemption/GoldenOfferingADD] [i:Redemption/GoldenOfferingPZ] [i:Redemption/GoldenOfferingWarden]
+		EntryName: Portal Dorado
+	}
 }
 
 Origins: {

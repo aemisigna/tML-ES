@@ -42,7 +42,8 @@ AshWoodFireballs: Bolas de fuego de ceniza
 WillHeader: "{$Mods.FargowiltasSouls.Items.WillForce.DisplayName}"
 GladiatorSpears: Lanzas de gladiador
 GladiatorBanner: Zona de gladiador
-GoldEffect: Moneda de la suerte de oro
+GoldEffect: Midas de oro
+GoldExplosionEffect: Estallido de monedas de oro
 GoldToPiggy: Oro a la hucha
 HuntressEffect: Habilidad de cazadora
 RedRidingEffect: Lluvia de flechas de Caperucita

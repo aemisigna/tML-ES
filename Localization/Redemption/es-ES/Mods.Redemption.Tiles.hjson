@@ -334,7 +334,11 @@ DemonSkullRemainsTile: {
 	Inspect: El espíritu que reside en ella rechaza tu llamada...
 }
 
-GodslayerChestTile.MapEntry: Cofre del Matadioses
+GodslayerChestTile: {
+	MapEntry0: Cofre del Matadioses
+	MapEntry1: Cofre del Matadioses cerrado
+}
+
 WardenAltarTile.MapEntry: Altar del Guardián
 DreamRoseTile.MapEntry: Baldosa de Rosa del sueño
 ShadowTree.MapEntry: Árbol sombrío
@@ -543,7 +547,7 @@ SoullessAutomatonCorpseTile.MapEntry: Cadáver de autómata sin almas
 EvergoldPortcullisClose.MapEntry: Rastrillo de Evergold
 EvergoldPortcullisClose_Unlocked.MapEntry: Rastrillo de Evergold
 EvergoldPortcullisOpen.MapEntry: Rastrillo de Evergold
-KeepStardashTabletTile.Inspect: Pulsa dos veces cualquier dirección para realizar una carrera invencible.
+KeepStardashTabletTile.Inspect: Pulsa dos veces ARRIBA, ABAJO, IZQUIERDA o DERECHA para realizar una carrera invencible.
 KeepSwordTabletTile.Inspect: Una hoja irrompible capaz de resistir engranajes y sierras.
 EvergoldCogLeverTile.MapEntry: Palanca de engranaje de Evergold
 BewitchedFoxgloveTile.MapEntry: Dedalera hechizada

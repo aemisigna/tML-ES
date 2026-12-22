@@ -26,6 +26,8 @@ Bonuses: {
 }
 
 DaggerSpiritScale: "{0}% de escala de extracción de espíritus"
+DaggerTooltip: Extrae espíritu para alimentar los Ritos
+RiteTooltip: Golpea enemigos con dagas para subir el Nivel de espíritu
 RodOfHarmonyLine: Provoca el estado de caos mientras un jefe de Mod of Redemption está activo
 AuraSentry:
 	'''
