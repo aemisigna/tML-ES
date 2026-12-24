@@ -5,11 +5,11 @@ CrackedSandstoneBricks.MapEntry: Ladrillos de Arenisca Agrietados
 CursedUrn.MapEntry: Urna maldita
 CursedUrnTile.MapEntry: Urna maldita
 BigBounshroomTile.MapEntry: Bounshroom grande
-PlanksDresserTile.MapEntry: Cómoda de tablones de madera viviente
+PlanksDresserTile.MapEntry: Cómoda de taller
 
 PlanksChestTile: {
-	MapEntry0: Cofre de tablones de madera viviente
-	MapEntry1: Cofre de tablones de madera viviente
+	MapEntry0: Cofre de taller
+	MapEntry1: Cofre de taller
 }
 
 MysteriousMonolithTile.MapEntry: Monolito misterioso

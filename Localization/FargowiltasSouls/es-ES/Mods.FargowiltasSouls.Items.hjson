@@ -3909,7 +3909,7 @@ TungstenSkewer: {
 }
 
 PlanksPlatform: {
-	DisplayName: Plataforma de tablones de madera viviente
+	DisplayName: Plataforma de taller
 	Tooltip: ""
 }
 
@@ -3956,97 +3956,97 @@ DesertEagle: {
 CycleStyle: Pulsa Arriba/Abajo para cambiar de estilo
 
 PlanksTable: {
-	DisplayName: Mesa de tablones de madera viviente
+	DisplayName: Mesa de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksBookcase: {
-	DisplayName: Estantería de tablones de madera viviente
+	DisplayName: Estantería de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksChair: {
-	DisplayName: Silla de tablones de madera viviente
+	DisplayName: Silla de taller
 	Tooltip: ""
 }
 
 PlanksDresser: {
-	DisplayName: Cómoda de tablones de madera viviente
+	DisplayName: Cómoda de taller
 	Tooltip: ""
 }
 
 PlanksPiano: {
-	DisplayName: Piano de tablones de madera viviente
+	DisplayName: Piano de taller
 	Tooltip: ""
 }
 
 PlanksSink: {
-	DisplayName: Fregadero de tablones de madera viviente
+	DisplayName: Fregadero de taller
 	Tooltip: ""
 }
 
 PlanksSofa: {
-	DisplayName: Sofá de tablones de madera viviente
+	DisplayName: Sofá de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksWorkbench: {
-	DisplayName: Mesa de trabajo de tablones de madera viviente
+	DisplayName: Mesa de trabajo de taller
 	Tooltip: ""
 }
 
 PlanksLamp: {
-	DisplayName: Lámpara de tablones de madera viviente
+	DisplayName: Lámpara de taller
 	Tooltip: ""
 }
 
 PlanksLantern: {
-	DisplayName: Farol de tablones de madera viviente
+	DisplayName: Farol de taller
 	Tooltip: ""
 }
 
 PlanksBathtub: {
-	DisplayName: Bañera de tablones de madera viviente
+	DisplayName: Bañera de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksCandelabra: {
-	DisplayName: Candelabro de tablones de madera viviente
+	DisplayName: Candelabro de taller
 	Tooltip: ""
 }
 
 PlanksCandle: {
-	DisplayName: Vela de tablones de madera viviente
+	DisplayName: Vela de taller
 	Tooltip: ""
 }
 
 PlanksChest: {
-	DisplayName: Cofre de tablones de madera viviente
+	DisplayName: Cofre de taller
 	Tooltip: ""
 }
 
 PlanksClock: {
-	DisplayName: Reloj de tablones de madera viviente
+	DisplayName: Reloj de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksDoor: {
-	DisplayName: Puerta de tablones de madera viviente
+	DisplayName: Puerta de taller
 	Tooltip: ""
 }
 
 PlanksToilet: {
-	DisplayName: Inodoro de tablones de madera viviente
+	DisplayName: Inodoro de taller
 	Tooltip: ""
 }
 
 PlanksBed: {
-	DisplayName: Cama de tablones de madera viviente
+	DisplayName: Cama de taller
 	Tooltip: "{$CycleStyle}"
 }
 
 PlanksChandelier: {
-	DisplayName: Ventilador de techo de tablones de madera viviente
+	DisplayName: Ventilador de techo de taller
 	Tooltip: ""
 }
 
@@ -4088,7 +4088,7 @@ DeviQuestToggle: {
 }
 
 PlanksPanel: {
-	DisplayName: Panel de tablones de madera viviente
+	DisplayName: Panel de taller
 	Tooltip: ""
 }
 
@@ -4142,12 +4142,12 @@ EternalMonolith: {
 }
 
 PlanksPanelWallItem: {
-	DisplayName: Pared de panel de tablones de madera viviente
+	DisplayName: Pared de panel de taller
 	Tooltip: ""
 }
 
 Planks: {
-	DisplayName: Tablones de madera viviente
+	DisplayName: Tablones de taller
 	Tooltip: "'Producido en masa para uso de máquinas'"
 }
 
@@ -4167,7 +4167,7 @@ AcornPile: {
 }
 
 PlanksWall: {
-	DisplayName: Pared de tablones de madera viviente
+	DisplayName: Pared de tablones de taller
 	Tooltip: ""
 }
 
@@ -4212,7 +4212,7 @@ TrojanSquirrelTrophy: {
 }
 
 PlanksFence: {
-	DisplayName: Valla de tablones de madera viviente
+	DisplayName: Valla de taller
 	Tooltip: ""
 }
 
@@ -4222,12 +4222,12 @@ FlonxMountItem: {
 }
 
 PlanksPanelFence: {
-	DisplayName: Valla de panel de tablones de madera viviente
+	DisplayName: Valla de panel de taller
 	Tooltip: ""
 }
 
 PlanksBeam: {
-	DisplayName: Viga de tablones de madera viviente
+	DisplayName: Viga de taller
 	Tooltip: ""
 }
 
@@ -4283,7 +4283,7 @@ VagrantSoulBanner: {
 }
 
 PlanksSwitch: {
-	DisplayName: Interruptor de tablones de madera viviente
+	DisplayName: Interruptor de taller
 	Tooltip: <right> al colocarlo para enviar una señal
 }
 
